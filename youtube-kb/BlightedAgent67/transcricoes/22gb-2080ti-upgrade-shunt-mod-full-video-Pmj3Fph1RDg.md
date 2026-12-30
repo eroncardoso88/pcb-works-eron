@@ -1,0 +1,209 @@
+# 22GB 2080ti Upgrade + Shunt Mod Full Video
+
+- **Canal:** BlightedAgent67
+- **URL:** https://www.youtube.com/watch?v=Pmj3Fph1RDg
+
+---
+
+- **[00:00](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=0s)** Today, I'm upgrading a 2080 Ti to 22 GB.
+- **[00:05](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=5s)** I have it in the PC here running a
+- **[00:07](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=7s)** memory test.
+- **[00:09](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=9s)** And as you can see, there's some
+- **[00:10](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=10s)** artifacts showing and it fails.
+- **[00:14](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=14s)** Now, I'm in Windows still using 2080 Ti
+- **[00:17](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=17s)** and opening a primary report, we can see
+- **[00:19](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=19s)** that there are errors on B0.
+- **[00:22](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=22s)** And then opening device manager,
+- **[00:27](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=27s)** yeah, we have code 43.
+- **[00:30](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=30s)** B0 is the closest memory chip to the
+- **[00:33](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=33s)** PCIE hook. That means that when there's
+- **[00:37](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=37s)** GPU sag or shipping damage or an impact,
+- **[00:40](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=40s)** that's the first chip to go.
+- **[00:44](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=44s)** I marked it here.
+- **[00:47](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=47s)** Then I clean off the thermal paste off
+- **[00:49](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=49s)** the core here.
+- **[00:50](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=50s)** And then we'll get into the upgrade.
+- **[00:52](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=52s)** So, I'm going to be replacing all 11 1
+- **[00:55](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=55s)** GB chips with 11 2 GB chips.
+- **[00:59](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=59s)** Once the board is up to temperature on
+- **[01:01](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=61s)** the preheater, I'm using hot air to
+- **[01:03](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=63s)** desolder all the chips on the board.
+- **[01:06](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=66s)** Before I remove a chip, I tap it to make
+- **[01:08](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=68s)** sure the solder is molten underneath.
+- **[01:11](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=71s)** I'm turning it around here so I don't
+- **[01:12](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=72s)** have to reach over.
+- **[01:14](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=74s)** If not all the solder is melted, then
+- **[01:17](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=77s)** you can risk pulling pads off the board
+- **[01:19](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=79s)** or the chip or both.
+- **[01:21](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=81s)** Now, I need to prep the board for the
+- **[01:23](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=83s)** new chips.
+- **[01:25](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=85s)** I need to clean off all the residual
+- **[01:26](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=86s)** unleaded solder from the pads. So, I'm
+- **[01:29](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=89s)** using some leaded solder and mixing it
+- **[01:31](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=91s)** so it'll be easier to wick flat.
+- **[01:37](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=97s)** You want to get the pads on the board as
+- **[01:39](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=99s)** flat as possible to decrease the chance
+- **[01:41](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=101s)** that you'll have some errors when you're
+- **[01:42](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=102s)** soldering your new chips on.
+- **[01:55](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=115s)** Once everything's wicked, I'm using a
+- **[01:57](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=117s)** Q-tip here to clean off all the flux
+- **[01:59](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=119s)** residue.
+- **[02:01](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=121s)** Depending on your temperatures and what
+- **[02:03](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=123s)** kind of flux you're using, it can get
+- **[02:04](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=124s)** burned on the board.
+- **[02:06](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=126s)** You can use more flux and heat and it
+- **[02:09](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=129s)** should be able to wick some of that up.
+- **[02:13](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=133s)** I'm applying new flux for the new chips
+- **[02:16](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=136s)** here.
+- **[02:19](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=139s)** Using the Blackhorse Repair Omega 559.
+- **[02:23](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=143s)** I've used that one cuz it cleans the
+- **[02:25](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=145s)** best for me.
+- **[02:26](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=146s)** I don't always use an ultrasonic
+- **[02:28](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=148s)** cleaner. I usually use alcohol and
+- **[02:30](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=150s)** compressed air and that cleans the flux
+- **[02:33](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=153s)** out from under these chips.
+- **[02:35](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=155s)** Have to make sure that all the chips are
+- **[02:36](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=156s)** facing the right direction and that
+- **[02:38](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=158s)** they're centered.
+- **[02:41](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=161s)** I think the third chip here was a little
+- **[02:43](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=163s)** off to the left, but it popped into
+- **[02:46](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=166s)** place. I'm also using a dental pick
+- **[02:49](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=169s)** to uh
+- **[02:51](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=171s)** bump the chips to make sure they're
+- **[02:53](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=173s)** soldered. If you tap them, they should
+- **[02:56](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=176s)** bounce back a little bit.
+- **[02:58](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=178s)** You can see me doing that.
+- **[03:06](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=186s)** Then I turn it around again.
+- **[03:08](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=188s)** I don't know if you're supposed to do
+- **[03:09](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=189s)** that, but whatever.
+- **[03:12](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=192s)** Put a heat sink on while it cooled off.
+- **[03:15](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=195s)** I'm going to go ahead and measure all
+- **[03:16](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=196s)** the coils. Make sure you got no shorts
+- **[03:18](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=198s)** anywhere.
+- **[03:20](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=200s)** I'm really only worried about 1.8 V and
+- **[03:22](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=202s)** memory.
+- **[03:24](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=204s)** And they're both good, so
+- **[03:27](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=207s)** should be good to go.
+- **[03:29](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=209s)** Here's the B0 chips. You can see in the
+- **[03:31](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=211s)** top right corner, there's four ripped
+- **[03:33](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=213s)** pads.
+- **[03:34](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=214s)** That's why we had errors earlier.
+- **[03:37](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=217s)** Going to do a memory test here. I don't
+- **[03:40](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=220s)** have the card fully assembled yet, just
+- **[03:42](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=222s)** with that small heat sink.
+- **[03:44](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=224s)** Don't want to see any artifacts here.
+- **[03:49](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=229s)** Everything's looking good so far.
+- **[03:51](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=231s)** We should pass.
+- **[03:55](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=235s)** Yep.
+- **[03:57](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=237s)** Now we need to change the strap resistor
+- **[03:59](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=239s)** configuration on the board.
+- **[04:01](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=241s)** The Samsung 1 GB is a 000,
+- **[04:05](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=245s)** so it straps two, one, and zero.
+- **[04:08](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=248s)** For Samsung 2 GB, we need 110.
+- **[04:12](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=252s)** So, strap two and strap one are one, and
+- **[04:14](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=254s)** strap zero is zero.
+- **[04:17](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=257s)** And of course, I
+- **[04:19](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=259s)** dropped the resistor, so I had to get
+- **[04:20](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=260s)** one off the donor.
+- **[04:22](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=262s)** If you don't change the straps, it won't
+- **[04:24](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=264s)** recognize your new memory configuration,
+- **[04:26](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=266s)** and the drivers won't load.
+- **[04:28](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=268s)** If you change them wrong,
+- **[04:30](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=270s)** it might not even post at all.
+- **[04:33](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=273s)** Back in Windows with the test heat sink,
+- **[04:35](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=275s)** I just want to do a quick check on
+- **[04:37](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=277s)** Heaven
+- **[04:38](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=278s)** to make sure that there's no errors with
+- **[04:40](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=280s)** the core and no flashing artifacts.
+- **[04:44](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=284s)** And as you can see, it's reading out 22
+- **[04:45](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=285s)** GB. Drivers look like they loaded.
+- **[04:49](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=289s)** Looking like a successful upgrade.
+- **[04:51](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=291s)** Need to run Heaven quickly, make sure
+- **[04:53](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=293s)** the core is alive,
+- **[04:55](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=295s)** since we couldn't test it beforehand.
+- **[05:02](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=302s)** Nothing crazy going on, so I got to shut
+- **[05:04](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=304s)** it off before it overheats too much.
+- **[05:08](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=308s)** We're going to shut down and then do the
+- **[05:10](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=310s)** power mod.
+- **[05:12](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=312s)** The shunt mod works because the power
+- **[05:14](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=314s)** monitoring IC is calibrated for the
+- **[05:16](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=316s)** resistor that's on the board. So, in
+- **[05:18](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=318s)** this case, it's a 5 mΩ resistor.
+- **[05:21](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=321s)** What I'm doing here is I'm stacking
+- **[05:22](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=322s)** another 5 mΩ resistor, putting them in
+- **[05:25](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=325s)** parallel.
+- **[05:26](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=326s)** This drops the resistance to 2.5 mΩ.
+- **[05:29](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=329s)** So, whatever the power reading is in
+- **[05:31](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=331s)** GPU-Z or hardware info, it will be
+- **[05:34](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=334s)** double that. I'm only modding the shunt
+- **[05:36](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=336s)** resistors that correspond with the 12-V
+- **[05:39](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=339s)** PCIe 8-pin connectors.
+- **[05:42](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=342s)** This way, I'm not overloading the
+- **[05:43](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=343s)** motherboard slot.
+- **[05:45](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=345s)** The benefit of doing a power mod is
+- **[05:47](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=347s)** removing the power limit from the GPU.
+- **[05:50](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=350s)** The 20 series was very power limited.
+- **[05:53](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=353s)** So, doing this will just make it voltage
+- **[05:56](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=356s)** limited. We should see perf cap reason
+- **[05:59](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=359s)** as voltage or the blue
+- **[06:02](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=362s)** in the GPU-Z reader.
+- **[06:05](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=365s)** This 2080 Ti has 14 phases just for the
+- **[06:08](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=368s)** core
+- **[06:09](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=369s)** and each have a 60 amp driver on them.
+- **[06:13](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=373s)** So, that's capable of powering 840
+- **[06:15](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=375s)** watts. Not that we're going to do that,
+- **[06:17](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=377s)** but
+- **[06:19](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=379s)** with the shunt mod, you want to make
+- **[06:20](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=380s)** sure your cooler is capable of
+- **[06:22](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=382s)** dissipating the heat cuz you don't want
+- **[06:24](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=384s)** your board heating up. That's when you
+- **[06:25](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=385s)** can get component failures. Ideally,
+- **[06:28](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=388s)** you'd put this on a water block. I think
+- **[06:30](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=390s)** this cooler will handle it just fine,
+- **[06:32](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=392s)** but we definitely need to lock the
+- **[06:34](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=394s)** voltage, make sure we're not pulling any
+- **[06:35](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=395s)** unnecessary power.
+- **[06:38](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=398s)** I always do the X pattern when
+- **[06:39](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=399s)** tightening down the screws around the
+- **[06:40](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=400s)** core.
+- **[06:42](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=402s)** Now with everything assembled, I'm
+- **[06:43](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=403s)** running Superposition.
+- **[06:45](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=405s)** See what kind of a score we can get.
+- **[06:54](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=414s)** So, this is similar to RTX 4070 stock in
+- **[06:58](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=418s)** the same system with
+- **[07:00](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=420s)** with the i7 7700K.
+- **[07:03](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=423s)** Running Blacksmith Wukong benchmark.
+- **[07:07](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=427s)** Think I'm using the high preset with RT
+- **[07:09](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=429s)** off.
+- **[07:11](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=431s)** And as you can see, the 8-pin power one
+- **[07:13](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=433s)** and two
+- **[07:15](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=435s)** were around 60 watts. So, it's doubled,
+- **[07:18](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=438s)** so it's 120.
+- **[07:20](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=440s)** So, that should be below the stock power
+- **[07:22](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=442s)** limit in 1080p.
+- **[07:24](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=444s)** I did this upgrade for another YouTuber,
+- **[07:26](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=446s)** Crueman.
+- **[07:28](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=448s)** So, he's going to be doing a full video
+- **[07:30](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=450s)** on this GPU doing all sorts of
+- **[07:32](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=452s)** benchmarks. So, I'll link his channel in
+- **[07:35](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=455s)** the description. Check out that video.
+- **[07:38](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=458s)** Let me know you guys think about this
+- **[07:39](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=459s)** mod, and the shunt mod, memory upgrade
+- **[07:41](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=461s)** mod,
+- **[07:42](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=462s)** what else I could have done? Did I do
+- **[07:44](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=464s)** anything wrong? Let me know in the
+- **[07:46](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=466s)** comments. Trying to do every VRAM
+- **[07:48](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=468s)** upgrade that's possible and worth doing.
+- **[07:52](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=472s)** So, that would be 3070 to 16 gig, 3080
+- **[07:55](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=475s)** to 20 gig, 4080 or 4080 super to 32 gig,
+- **[08:00](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=480s)** and then 4090 to 48 gig. I don't have
+- **[08:03](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=483s)** the boards or the chips to do the 5090
+- **[08:05](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=485s)** yet. I'm assuming China's working on a
+- **[08:08](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=488s)** 5080 probably.
+- **[08:10](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=490s)** Um but I don't have access to that stuff
+- **[08:12](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=492s)** right now.
+- **[08:14](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=494s)** I have the parts to do a 4090 upgrade, a
+- **[08:16](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=496s)** 3080 upgrade, and a 3070 upgrade. So,
+- **[08:19](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=499s)** stay tuned for those videos.
+- **[08:21](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=501s)** So, let me know you guys think what I do
+- **[08:23](https://www.youtube.com/watch?v=Pmj3Fph1RDg&t=503s)** next, and thanks for watching.

@@ -1,0 +1,95 @@
+# Craziest RTX 3090 Scam I've Seen.
+
+- **Canal:** BlightedAgent67
+- **URL:** https://www.youtube.com/watch?v=Bs7d0cBpIrQ
+
+---
+
+- **[00:00](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=0s)** I got this RTX 3090 Founders Edition off
+- **[00:03](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=3s)** of Facebook Marketplace for $50.
+- **[00:06](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=6s)** Right away, I saw that the PCB was shiny
+- **[00:09](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=9s)** instead of a matte finish like the
+- **[00:11](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=11s)** Founders Edition usually has.
+- **[00:13](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=13s)** And Gigabyte PCBs normally look like
+- **[00:16](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=16s)** that.
+- **[00:17](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=17s)** So, that was the first red flag. The
+- **[00:19](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=19s)** seller had listed it that it was
+- **[00:20](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=20s)** probably one of those no core, no VRAM
+- **[00:22](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=22s)** ones.
+- **[00:24](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=24s)** So, I was interested cuz I wanted to
+- **[00:26](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=26s)** build a 3080 20 GB on this board.
+- **[00:30](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=30s)** But, it's not looking good so far. And
+- **[00:32](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=32s)** also, the NVLink cover is glued in
+- **[00:35](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=35s)** there.
+- **[00:37](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=37s)** It's nice little hot glue or super glue
+- **[00:41](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=41s)** or something.
+- **[00:43](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=43s)** So, the scammer put that in there so it
+- **[00:45](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=45s)** didn't fall out.
+- **[00:47](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=47s)** Cuz there is not a 3090 PCB in there,
+- **[00:50](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=50s)** just empty space.
+- **[00:52](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=52s)** Same with the display ports and HDMIs,
+- **[00:54](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=54s)** there's just nothing in there.
+- **[00:57](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=57s)** And I didn't show the 12-volt high-power
+- **[01:00](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=60s)** connector, but obviously there was no
+- **[01:02](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=62s)** power connector either.
+- **[01:04](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=64s)** Now, I need to open this thing up and
+- **[01:06](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=66s)** see what's waiting for us on the inside.
+- **[01:08](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=68s)** At least the scammer didn't glue these
+- **[01:11](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=71s)** screw covers down cuz they're already
+- **[01:13](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=73s)** hard to get out as is. They're held in
+- **[01:16](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=76s)** with a magnet
+- **[01:18](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=78s)** and they're very, very tight tolerances,
+- **[01:21](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=81s)** so
+- **[01:22](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=82s)** you got to kind of pry it out or use a
+- **[01:25](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=85s)** strong tape.
+- **[01:26](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=86s)** You can see the board is like already
+- **[01:28](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=88s)** flexed in this position looking from the
+- **[01:30](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=90s)** top down.
+- **[01:32](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=92s)** Got to undo a few more screws and then
+- **[01:34](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=94s)** we can finally see what's inside.
+- **[01:37](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=97s)** These Founders Edition heatsinks just
+- **[01:38](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=98s)** look so clean with all the screws
+- **[01:40](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=100s)** covered. It's a little annoying to take
+- **[01:42](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=102s)** apart, but
+- **[01:44](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=104s)** not too bad.
+- **[01:46](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=106s)** And
+- **[01:48](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=108s)** what is that?
+- **[01:52](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=112s)** This thing was chopped on both sides, it
+- **[01:55](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=115s)** looks like.
+- **[01:58](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=118s)** Half of it's missing.
+- **[02:01](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=121s)** It's definitely a Gigabyte card.
+- **[02:05](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=125s)** Just absolute Yeah, what is that?
+- **[02:10](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=130s)** All the display ports have been pried
+- **[02:12](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=132s)** off. I think there was a VGA port there
+- **[02:14](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=134s)** as well.
+- **[02:15](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=135s)** It's been cut, I think with tin snips or
+- **[02:18](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=138s)** some sort of shears.
+- **[02:21](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=141s)** And then we can see Gigabyte is a R9 280
+- **[02:25](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=145s)** 3 GB.
+- **[02:27](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=147s)** So, this thing's a little old.
+- **[02:31](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=151s)** It's from 2013. That's when it was
+- **[02:34](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=154s)** officially released.
+- **[02:36](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=156s)** And
+- **[02:38](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=158s)** yeah, we have what's left of it here.
+- **[02:41](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=161s)** We're missing five memory chips because
+- **[02:44](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=164s)** we should have 3 GB of memory, and I
+- **[02:46](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=166s)** believe these are 256 MB modules. 256 MB
+- **[02:51](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=171s)** * 4 is 1 GB, and then * 3, so 3 GB.
+- **[02:58](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=178s)** No, I'm not going to repair this.
+- **[03:01](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=181s)** Um
+- **[03:02](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=182s)** it's just more of a awareness video.
+- **[03:04](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=184s)** Make sure you guys test or have some
+- **[03:07](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=187s)** sort of buyer protection
+- **[03:09](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=189s)** when you go into buy a 3090, 4090, 5090,
+- **[03:13](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=193s)** anything that's high value. I mean,
+- **[03:17](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=197s)** there's some low lives out there just
+- **[03:18](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=198s)** trying to scam people.
+- **[03:21](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=201s)** If there's a deal that's too good to be
+- **[03:22](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=202s)** true,
+- **[03:24](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=204s)** it might be too good to be true, but if
+- **[03:27](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=207s)** you can test it in person, you should.
+- **[03:30](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=210s)** Well, that's it for today. Hopefully, we
+- **[03:32](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=212s)** can fix something next time. Should have
+- **[03:35](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=215s)** another episode of the Soldering Up
+- **[03:37](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=217s)** Challenge coming out tomorrow, so
+- **[03:38](https://www.youtube.com/watch?v=Bs7d0cBpIrQ&t=218s)** subscribe so you won't miss that one.

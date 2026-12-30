@@ -1,0 +1,298 @@
+# I Sold This RTX 3080… It Came Back Dead — Soldering Up Challenge S1E4
+
+- **Canal:** BlightedAgent67
+- **URL:** https://www.youtube.com/watch?v=kfUkQNH8r2s
+
+---
+
+- **[00:00](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=0s)** This is the 3080 that I sold on Facebook
+- **[00:02](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=2s)** Marketplace a few days ago.
+- **[00:04](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=4s)** The one that I bought broken and there
+- **[00:06](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=6s)** was nothing wrong with it, or so I
+- **[00:08](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=8s)** thought.
+- **[00:09](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=9s)** The buyer messaged me a day after I sold
+- **[00:12](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=12s)** it to him and said it worked fine the
+- **[00:14](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=14s)** day of and then the next day there was
+- **[00:17](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=17s)** no picture, no display.
+- **[00:19](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=19s)** And when I got it back, there was indeed
+- **[00:21](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=21s)** no display and it was also not detected
+- **[00:24](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=24s)** and the fans were going full speed.
+- **[00:26](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=26s)** Taking resistance measurements,
+- **[00:27](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=27s)** everything seems to check out. So, I
+- **[00:30](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=30s)** went ahead and powered it.
+- **[00:32](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=32s)** See if we're missing any voltages here.
+- **[00:34](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=34s)** 5, 1.8, MSVDD, NVVDD, memory, and PECs
+- **[00:39](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=39s)** are all present. Going to use an
+- **[00:41](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=41s)** oscilloscope to check all the phases.
+- **[00:45](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=45s)** And so far, so good.
+- **[00:48](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=48s)** They're all present. Looking into a
+- **[00:50](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=50s)** thermal camera, everything's heating up
+- **[00:52](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=52s)** evenly. So, we don't have anything wrong
+- **[00:54](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=54s)** with voltages.
+- **[00:57](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=57s)** Now, I need to check first data pair.
+- **[01:00](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=60s)** Reading correctly, reading the same.
+- **[01:02](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=62s)** And then on the back, I need to check
+- **[01:04](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=64s)** clock reference plus and minus,
+- **[01:07](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=67s)** which are the first two,
+- **[01:10](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=70s)** or I guess it's the second and third
+- **[01:12](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=72s)** from the notch,
+- **[01:15](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=75s)** which are connected. Then I need to
+- **[01:16](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=76s)** check the other side of the capacitors
+- **[01:18](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=78s)** on the back. This is the other side of
+- **[01:21](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=81s)** the first data pair.
+- **[01:23](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=83s)** They're also connected and reading the
+- **[01:25](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=85s)** same.
+- **[01:26](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=86s)** Then I need to check for continuity
+- **[01:28](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=88s)** between the pins and the capacitors,
+- **[01:31](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=91s)** which that one's connected.
+- **[01:33](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=93s)** And
+- **[01:36](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=96s)** they're both connected. So, there
+- **[01:37](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=97s)** shouldn't be any issues there.
+- **[01:39](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=99s)** Then I'll check if PECs reset's
+- **[01:41](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=101s)** connected,
+- **[01:42](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=102s)** which it is. So, if any of these are not
+- **[01:45](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=105s)** connected,
+- **[01:46](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=106s)** then we'll get our no detect. So, they
+- **[01:48](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=108s)** all are.
+- **[01:50](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=110s)** So, that's leading me to believe that
+- **[01:51](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=111s)** this is a BGA issue.
+- **[01:53](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=113s)** And how you fix that is reballing the
+- **[01:55](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=115s)** core.
+- **[01:56](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=116s)** So, the bottom left corner of the core
+- **[01:59](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=119s)** connects to
+- **[02:01](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=121s)** the oscillator, which gives the clock
+- **[02:03](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=123s)** for the core.
+- **[02:05](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=125s)** And I believe the fan PWM signals are in
+- **[02:08](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=128s)** that corner as well.
+- **[02:11](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=131s)** Got the core reballed. Going to go ahead
+- **[02:13](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=133s)** and run the memory test.
+- **[02:15](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=135s)** Immediate fail.
+- **[02:17](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=137s)** The VBIOS. So,
+- **[02:19](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=139s)** maybe something's wrong with the BIOS.
+- **[02:21](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=141s)** Maybe that's our problem.
+- **[02:22](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=142s)** Going to go ahead, use this as a
+- **[02:24](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=144s)** secondary into Windows and try and
+- **[02:26](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=146s)** flash.
+- **[02:28](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=148s)** And our GPU is not detected, even though
+- **[02:31](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=151s)** it is in the device manager.
+- **[02:34](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=154s)** Now, I'm going to try and read the BIOS
+- **[02:36](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=156s)** with GPU-Z. It's not giving us a BIOS
+- **[02:38](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=158s)** version.
+- **[02:40](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=160s)** And it's not letting us read the BIOS.
+- **[02:43](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=163s)** So, now I'm thinking
+- **[02:45](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=165s)** that the BIOS chip's dead or it's not
+- **[02:47](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=167s)** connected. And as you can see there,
+- **[02:49](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=169s)** there's two cold solder joints under the
+- **[02:52](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=172s)** core. So, I didn't put enough heat or
+- **[02:55](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=175s)** the board is warped or something.
+- **[02:58](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=178s)** I think at least one of those pads is
+- **[03:00](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=180s)** connected directly to the BIOS chip, so
+- **[03:03](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=183s)** the GPU can't actually read the BIOS.
+- **[03:06](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=186s)** Went ahead and reflowed the core.
+- **[03:08](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=188s)** And everything looks good in this
+- **[03:09](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=189s)** corner.
+- **[03:10](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=190s)** So, I'm going to go ahead and run the
+- **[03:11](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=191s)** memory test again.
+- **[03:13](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=193s)** We are getting a fail. It's a different
+- **[03:15](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=195s)** error, but still a fail. Now, I'm
+- **[03:18](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=198s)** thinking the BIOS chip is dead for some
+- **[03:20](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=200s)** reason cuz it's connected to the core.
+- **[03:23](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=203s)** Or at least I think it is.
+- **[03:25](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=205s)** So, I didn't get the removal on camera,
+- **[03:27](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=207s)** but I'm just wicking the pads flat.
+- **[03:30](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=210s)** Measuring in diode mode.
+- **[03:32](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=212s)** This one's connected. Connected.
+- **[03:34](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=214s)** Connected. Those three go to the core.
+- **[03:37](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=217s)** This one's ground.
+- **[03:39](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=219s)** These two in the top left are the BIOS
+- **[03:41](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=221s)** selector. This board only has one BIOS.
+- **[03:45](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=225s)** So, those are not connected.
+- **[03:47](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=227s)** And these bottom two are 1.8 V.
+- **[03:50](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=230s)** Flipping around the probes can sometimes
+- **[03:52](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=232s)** give you a reading. I was getting OL
+- **[03:55](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=235s)** measuring with the positive probe. And
+- **[03:57](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=237s)** then flipping them around I was getting
+- **[03:58](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=238s)** a reading there. It doesn't matter cuz
+- **[04:01](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=241s)** this one's only a single BIOS.
+- **[04:03](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=243s)** I wicked the pads flat so there's no
+- **[04:06](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=246s)** solder on there so that I can solder on
+- **[04:08](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=248s)** this new chip or used chip with just a
+- **[04:11](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=251s)** soldering iron and no hot air. Put
+- **[04:14](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=254s)** plenty of flux on there.
+- **[04:16](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=256s)** And then just going to come in and tap
+- **[04:18](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=258s)** each pin.
+- **[04:20](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=260s)** It should be very easy this way.
+- **[04:25](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=265s)** And it looks good and everything's
+- **[04:26](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=266s)** clean.
+- **[04:31](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=271s)** This is much easier with then hot air in
+- **[04:33](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=273s)** my experience. If you're doing like a
+- **[04:35](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=275s)** larger chip like a SIO or EC chip, it's
+- **[04:39](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=279s)** probably best to use hot air but there's
+- **[04:41](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=281s)** only eight legs on here so
+- **[04:43](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=283s)** I'm a big fan of using the soldering
+- **[04:45](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=285s)** iron.
+- **[04:46](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=286s)** Bridged a little but that's easy to
+- **[04:49](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=289s)** clean up.
+- **[04:53](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=293s)** All right, looking good. Everything's
+- **[04:55](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=295s)** soldered nicely.
+- **[04:56](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=296s)** Cleaned it up real quick. Going to
+- **[04:58](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=298s)** download a new BIOS.
+- **[05:01](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=301s)** Make sure that
+- **[05:03](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=303s)** it wasn't the BIOS getting corrupted or
+- **[05:05](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=305s)** something.
+- **[05:06](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=306s)** So this is just on TechPowerUp. 30
+- **[05:09](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=309s)** series seems to have lots of BIOS
+- **[05:10](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=310s)** available. I'm also using the NVFlash K.
+- **[05:14](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=314s)** This is like a cracked NVFlash. It
+- **[05:17](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=317s)** allows you to flash any Nvidia BIOS onto
+- **[05:20](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=320s)** any graphics card. So if you don't know
+- **[05:22](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=322s)** what you're doing,
+- **[05:24](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=324s)** you can kind of get screwed here.
+- **[05:26](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=326s)** That one didn't work for some reason.
+- **[05:28](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=328s)** Said nothing changed.
+- **[05:29](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=329s)** So just going to try again.
+- **[05:33](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=333s)** And it worked. So going to restart. See
+- **[05:36](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=336s)** if we get a picture out.
+- **[05:38](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=338s)** Which we did not. Running mods with the
+- **[05:41](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=341s)** GPU as a secondary and there are no
+- **[05:43](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=343s)** errors. We have no errors. We are
+- **[05:48](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=348s)** and we have no picture, no display. So,
+- **[05:50](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=350s)** where do you go from here?
+- **[05:52](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=352s)** BIOS seems to be working properly cuz
+- **[05:54](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=354s)** the memory test ran. I'm going to check
+- **[05:57](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=357s)** the NVMT report to see if there's
+- **[05:59](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=359s)** anything there.
+- **[06:02](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=362s)** This is like a secondary test that
+- **[06:04](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=364s)** sometimes mods will give you no errors
+- **[06:07](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=367s)** or an error, and then you can check NVMT
+- **[06:09](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=369s)** to confirm.
+- **[06:11](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=371s)** And it's saying everything is a fail,
+- **[06:14](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=374s)** which is weird.
+- **[06:16](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=376s)** This secondary report doesn't matter for
+- **[06:19](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=379s)** the GDDR6X. Just checking our BIOS strap
+- **[06:22](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=382s)** configuration's correct.
+- **[06:25](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=385s)** Um
+- **[06:26](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=386s)** yeah.
+- **[06:28](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=388s)** This is really, really strange.
+- **[06:31](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=391s)** Got no no errors.
+- **[06:34](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=394s)** All the channels are trading correctly.
+- **[06:37](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=397s)** So,
+- **[06:39](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=399s)** maybe BIOS is still bad, the BIOS chip
+- **[06:43](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=403s)** is bad.
+- **[06:45](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=405s)** I'm not sure at this point. We just
+- **[06:46](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=406s)** replaced it, we just flashed a new BIOS.
+- **[06:49](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=409s)** I don't know what this could be. I
+- **[06:50](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=410s)** decided to take measurements of our
+- **[06:52](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=412s)** voltages while plugged into the PC,
+- **[06:55](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=415s)** and we did not have core voltage. So, we
+- **[06:58](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=418s)** had MSVDD, but we had no core.
+- **[07:01](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=421s)** And that's because the core was shorted.
+- **[07:04](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=424s)** The board was warped like a dome shape,
+- **[07:07](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=427s)** so the middle of the core was the
+- **[07:09](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=429s)** highest point. So, it's essentially like
+- **[07:11](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=431s)** high-centered, and the core was sitting
+- **[07:13](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=433s)** flat and bridged the solder balls on
+- **[07:16](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=436s)** that point. So,
+- **[07:19](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=439s)** that sucks.
+- **[07:21](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=441s)** That's why earlier the BIOS chip wasn't
+- **[07:24](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=444s)** being recognized, and
+- **[07:27](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=447s)** the corners weren't soldered properly.
+- **[07:30](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=450s)** So,
+- **[07:31](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=451s)** yeah.
+- **[07:32](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=452s)** We need to reball the core again.
+- **[07:35](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=455s)** And I don't really want to waste a bunch
+- **[07:38](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=458s)** of time
+- **[07:39](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=459s)** messing around trying to flatten the
+- **[07:41](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=461s)** board. So, I had a donor board on hand.
+- **[07:45](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=465s)** We're just going to swap the chips over.
+- **[07:47](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=467s)** This is the old board.
+- **[07:49](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=469s)** We're just going to swap the chips.
+- **[07:51](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=471s)** It's not worth it trying to mess around
+- **[07:54](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=474s)** with three reballs, getting everything
+- **[07:57](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=477s)** flat, just to have the core shorted
+- **[07:59](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=479s)** again,
+- **[08:00](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=480s)** messing around with different solder
+- **[08:01](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=481s)** ball sizes, putting smaller solder balls
+- **[08:04](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=484s)** in the center, so they don't bridge
+- **[08:06](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=486s)** together.
+- **[08:07](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=487s)** I mean,
+- **[08:08](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=488s)** what's 10 more chips when you got to
+- **[08:10](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=490s)** reball the core anyway, right?
+- **[08:12](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=492s)** So, get everything soldered to the new
+- **[08:14](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=494s)** board.
+- **[08:16](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=496s)** Same process, just nudging the chips,
+- **[08:18](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=498s)** making sure they're all soldered.
+- **[08:20](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=500s)** Then coming in with the hot air on the
+- **[08:22](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=502s)** core,
+- **[08:24](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=504s)** tapping it,
+- **[08:25](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=505s)** making sure we're all good, everything's
+- **[08:27](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=507s)** molten underneath.
+- **[08:30](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=510s)** Checking resistances.
+- **[08:32](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=512s)** What I should have done after the first
+- **[08:33](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=513s)** reball is power the card with my bench
+- **[08:36](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=516s)** power supply, making sure we had all the
+- **[08:37](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=517s)** voltages.
+- **[08:39](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=519s)** And that would have saved me a lot of
+- **[08:41](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=521s)** trouble, because I would have known
+- **[08:43](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=523s)** immediately that the core was shorted.
+- **[08:45](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=525s)** Anyway, boot it as a secondary,
+- **[08:48](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=528s)** flashing the BIOS.
+- **[08:50](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=530s)** Surely it works this time.
+- **[08:53](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=533s)** There we go. Going to restart, see if we
+- **[08:55](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=535s)** get the picture out of the card.
+- **[08:58](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=538s)** And we do.
+- **[09:01](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=541s)** Great.
+- **[09:02](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=542s)** So, core is alive.
+- **[09:04](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=544s)** Just run a quick heaven, make sure we're
+- **[09:06](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=546s)** not artifacting.
+- **[09:08](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=548s)** Good. Now we got to clean it all up,
+- **[09:10](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=550s)** clean out all the flux out from under
+- **[09:12](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=552s)** the chips.
+- **[09:13](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=553s)** Just using alcohol and the
+- **[09:16](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=556s)** handheld blower. I had this exact same
+- **[09:19](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=559s)** situation happen to me. I bought the
+- **[09:21](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=561s)** same card on eBay broken.
+- **[09:24](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=564s)** Couldn't find anything wrong with it,
+- **[09:25](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=565s)** then I sold it to my friend. It worked
+- **[09:28](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=568s)** fine for a month, and then he messaged
+- **[09:31](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=571s)** me, like, "Hey, it's not posting."
+- **[09:34](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=574s)** So, I guess lesson learned there.
+- **[09:36](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=576s)** When you buy stuff broken then it works,
+- **[09:39](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=579s)** you got to be a little bit suspicious of
+- **[09:41](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=581s)** why.
+- **[09:42](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=582s)** Can't be user error on their part all
+- **[09:45](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=585s)** the time.
+- **[09:46](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=586s)** So, I guess every time I buy something
+- **[09:49](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=589s)** that's as broken and it works, you just
+- **[09:51](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=591s)** got to reball the core. So.
+- **[09:54](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=594s)** Anyway, FurMark's looking good.
+- **[09:57](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=597s)** All the power monitoring is correct.
+- **[10:00](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=600s)** Going to run [snorts] Superposition.
+- **[10:03](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=603s)** Score's looking good as expected.
+- **[10:06](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=606s)** And Blacksmith Wukong to finish it off.
+- **[10:09](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=609s)** Luckily, I sold this card to the nicest
+- **[10:11](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=611s)** person in the world and he just wanted
+- **[10:13](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=613s)** it fixed cuz he was concerned about the
+- **[10:15](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=615s)** pricing.
+- **[10:16](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=616s)** Like not being able to find another one
+- **[10:18](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=618s)** for that low of a price, I guess.
+- **[10:21](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=621s)** So, everything worked out there. Super
+- **[10:23](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=623s)** nice guy and just happy to get this card
+- **[10:27](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=627s)** repaired for real this time.
+- **[10:29](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=629s)** So, no profit updates for this video cuz
+- **[10:32](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=632s)** this is technically like a warranty
+- **[10:33](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=633s)** repair.
+- **[10:34](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=634s)** So,
+- **[10:36](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=636s)** stay tuned for the next one. Make sure
+- **[10:38](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=638s)** to subscribe.
+- **[10:40](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=640s)** Got like
+- **[10:41](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=641s)** 1% of my viewers are subscribed. So,
+- **[10:44](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=644s)** that's pretty cool.
+- **[10:45](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=645s)** >> [sighs]
+- **[10:46](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=646s)** [snorts]
+- **[10:46](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=646s)** >> But, anyway, if you want to support the
+- **[10:48](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=648s)** channel, uh just turn off the ad
+- **[10:50](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=650s)** blockers when you watch the video, if
+- **[10:53](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=653s)** you want to. Planning on making a lot of
+- **[10:55](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=655s)** testing videos this week. So, stay tuned
+- **[10:57](https://www.youtube.com/watch?v=kfUkQNH8r2s&t=657s)** for those as well.

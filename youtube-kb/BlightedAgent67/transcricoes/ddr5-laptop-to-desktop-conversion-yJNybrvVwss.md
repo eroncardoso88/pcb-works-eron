@@ -1,0 +1,131 @@
+# DDR5 Laptop to Desktop Conversion
+
+- **Canal:** BlightedAgent67
+- **URL:** https://www.youtube.com/watch?v=yJNybrvVwss
+
+---
+
+- **[00:00](https://www.youtube.com/watch?v=yJNybrvVwss&t=0s)** In this video, I'm converting laptop
+- **[00:02](https://www.youtube.com/watch?v=yJNybrvVwss&t=2s)** DDR5 to desktop DDR5 or SODIMM to UDIMM.
+- **[00:07](https://www.youtube.com/watch?v=yJNybrvVwss&t=7s)** Here I'm removing all eight 2 GB chips
+- **[00:10](https://www.youtube.com/watch?v=yJNybrvVwss&t=10s)** from the SODIMM using a hot plate
+- **[00:12](https://www.youtube.com/watch?v=yJNybrvVwss&t=12s)** assisted by the hot air station.
+- **[00:15](https://www.youtube.com/watch?v=yJNybrvVwss&t=15s)** And here I'm adding leaded solder to
+- **[00:18](https://www.youtube.com/watch?v=yJNybrvVwss&t=18s)** help remove the unleaded solder from
+- **[00:20](https://www.youtube.com/watch?v=yJNybrvVwss&t=20s)** these chips and then wicking them flat
+- **[00:22](https://www.youtube.com/watch?v=yJNybrvVwss&t=22s)** with a solder braid.
+- **[00:25](https://www.youtube.com/watch?v=yJNybrvVwss&t=25s)** This is done to make the reballing
+- **[00:27](https://www.youtube.com/watch?v=yJNybrvVwss&t=27s)** process easier.
+- **[00:34](https://www.youtube.com/watch?v=yJNybrvVwss&t=34s)** Now that the factory solder's cleaned
+- **[00:36](https://www.youtube.com/watch?v=yJNybrvVwss&t=36s)** off,
+- **[00:37](https://www.youtube.com/watch?v=yJNybrvVwss&t=37s)** need to clean off all the flux residue
+- **[00:39](https://www.youtube.com/watch?v=yJNybrvVwss&t=39s)** with some isopropyl alcohol and a Q-tip
+- **[00:41](https://www.youtube.com/watch?v=yJNybrvVwss&t=41s)** to get it ready for reballing.
+- **[00:44](https://www.youtube.com/watch?v=yJNybrvVwss&t=44s)** Now that the chips are clean, I'm using
+- **[00:45](https://www.youtube.com/watch?v=yJNybrvVwss&t=45s)** my reballing jig to place 0.45 mm leaded
+- **[00:49](https://www.youtube.com/watch?v=yJNybrvVwss&t=49s)** solder balls onto each pad of the chip.
+- **[00:52](https://www.youtube.com/watch?v=yJNybrvVwss&t=52s)** But before balls are placed, I'm
+- **[00:54](https://www.youtube.com/watch?v=yJNybrvVwss&t=54s)** applying a thin layer of flux to hold
+- **[00:56](https://www.youtube.com/watch?v=yJNybrvVwss&t=56s)** them in place and it will help the
+- **[00:57](https://www.youtube.com/watch?v=yJNybrvVwss&t=57s)** solder flow.
+- **[00:59](https://www.youtube.com/watch?v=yJNybrvVwss&t=59s)** Doing this with outer stencil takes a
+- **[01:01](https://www.youtube.com/watch?v=yJNybrvVwss&t=61s)** while, but it's doable.
+- **[01:04](https://www.youtube.com/watch?v=yJNybrvVwss&t=64s)** I've done it, but with the reballing jig
+- **[01:07](https://www.youtube.com/watch?v=yJNybrvVwss&t=67s)** and stencil, it takes about 1 minute per
+- **[01:10](https://www.youtube.com/watch?v=yJNybrvVwss&t=70s)** chip.
+- **[01:12](https://www.youtube.com/watch?v=yJNybrvVwss&t=72s)** Here I'm applying the flux with a brush.
+- **[01:15](https://www.youtube.com/watch?v=yJNybrvVwss&t=75s)** And then make sure the Looking into the
+- **[01:17](https://www.youtube.com/watch?v=yJNybrvVwss&t=77s)** microscope, making sure the stencil is
+- **[01:20](https://www.youtube.com/watch?v=yJNybrvVwss&t=80s)** perfectly centered.
+- **[01:22](https://www.youtube.com/watch?v=yJNybrvVwss&t=82s)** And then
+- **[01:24](https://www.youtube.com/watch?v=yJNybrvVwss&t=84s)** getting the solder balls, pouring them
+- **[01:26](https://www.youtube.com/watch?v=yJNybrvVwss&t=86s)** over.
+- **[01:27](https://www.youtube.com/watch?v=yJNybrvVwss&t=87s)** And then dumping out the excess.
+- **[01:38](https://www.youtube.com/watch?v=yJNybrvVwss&t=98s)** After it's poured off, carefully lift
+- **[01:40](https://www.youtube.com/watch?v=yJNybrvVwss&t=100s)** the top part of the stencil off. And
+- **[01:42](https://www.youtube.com/watch?v=yJNybrvVwss&t=102s)** then you got to
+- **[01:44](https://www.youtube.com/watch?v=yJNybrvVwss&t=104s)** pick up the chip carefully. Make sure
+- **[01:46](https://www.youtube.com/watch?v=yJNybrvVwss&t=106s)** not to nudge it and you have to start
+- **[01:48](https://www.youtube.com/watch?v=yJNybrvVwss&t=108s)** over here.
+- **[01:49](https://www.youtube.com/watch?v=yJNybrvVwss&t=109s)** And then put it aside for later. And
+- **[01:52](https://www.youtube.com/watch?v=yJNybrvVwss&t=112s)** then do that a few more times.
+- **[02:07](https://www.youtube.com/watch?v=yJNybrvVwss&t=127s)** >> Next step after all the chips are
+- **[02:09](https://www.youtube.com/watch?v=yJNybrvVwss&t=129s)** reballed, I need to melt the solder to
+- **[02:11](https://www.youtube.com/watch?v=yJNybrvVwss&t=131s)** the chip.
+- **[02:13](https://www.youtube.com/watch?v=yJNybrvVwss&t=133s)** So, that's what I'm doing here. I'm just
+- **[02:15](https://www.youtube.com/watch?v=yJNybrvVwss&t=135s)** lifting up each chip individually
+- **[02:17](https://www.youtube.com/watch?v=yJNybrvVwss&t=137s)** using low temperature and low air speed
+- **[02:20](https://www.youtube.com/watch?v=yJNybrvVwss&t=140s)** on the hot air station.
+- **[02:31](https://www.youtube.com/watch?v=yJNybrvVwss&t=151s)** And here's eight reballed chips.
+- **[02:41](https://www.youtube.com/watch?v=yJNybrvVwss&t=161s)** Now, it's time to prep the desktop PCB.
+- **[02:46](https://www.youtube.com/watch?v=yJNybrvVwss&t=166s)** Going through with leaded solder and
+- **[02:48](https://www.youtube.com/watch?v=yJNybrvVwss&t=168s)** picking up the unleaded solder, mixing
+- **[02:51](https://www.youtube.com/watch?v=yJNybrvVwss&t=171s)** it so it's easier to wick up with the
+- **[02:53](https://www.youtube.com/watch?v=yJNybrvVwss&t=173s)** solder braid here.
+- **[03:01](https://www.youtube.com/watch?v=yJNybrvVwss&t=181s)** And here's the PCB ready for the memory
+- **[03:03](https://www.youtube.com/watch?v=yJNybrvVwss&t=183s)** chips.
+- **[03:06](https://www.youtube.com/watch?v=yJNybrvVwss&t=186s)** Now, I have the PCB on the hot plate.
+- **[03:10](https://www.youtube.com/watch?v=yJNybrvVwss&t=190s)** I'm just applying flux.
+- **[03:12](https://www.youtube.com/watch?v=yJNybrvVwss&t=192s)** Put way too much flux on that first one
+- **[03:15](https://www.youtube.com/watch?v=yJNybrvVwss&t=195s)** and I ended up having to reball it
+- **[03:17](https://www.youtube.com/watch?v=yJNybrvVwss&t=197s)** later.
+- **[03:18](https://www.youtube.com/watch?v=yJNybrvVwss&t=198s)** Trying to get all the chips as straight
+- **[03:19](https://www.youtube.com/watch?v=yJNybrvVwss&t=199s)** as possible is kind of hard cuz there
+- **[03:21](https://www.youtube.com/watch?v=yJNybrvVwss&t=201s)** was no outline for the chips, so I just
+- **[03:23](https://www.youtube.com/watch?v=yJNybrvVwss&t=203s)** had to
+- **[03:25](https://www.youtube.com/watch?v=yJNybrvVwss&t=205s)** eyeball it here.
+- **[03:28](https://www.youtube.com/watch?v=yJNybrvVwss&t=208s)** Now, coming in with the hot air to
+- **[03:30](https://www.youtube.com/watch?v=yJNybrvVwss&t=210s)** assist the hot plate
+- **[03:32](https://www.youtube.com/watch?v=yJNybrvVwss&t=212s)** get the chips soldered.
+- **[03:36](https://www.youtube.com/watch?v=yJNybrvVwss&t=216s)** This first chip here was the one I had
+- **[03:38](https://www.youtube.com/watch?v=yJNybrvVwss&t=218s)** to redo.
+- **[03:40](https://www.youtube.com/watch?v=yJNybrvVwss&t=220s)** Yeah, I nudged it there too early.
+- **[03:43](https://www.youtube.com/watch?v=yJNybrvVwss&t=223s)** But, all the other ones worked first
+- **[03:45](https://www.youtube.com/watch?v=yJNybrvVwss&t=225s)** try.
+- **[03:48](https://www.youtube.com/watch?v=yJNybrvVwss&t=228s)** See, I'm nudging them here to make sure
+- **[03:49](https://www.youtube.com/watch?v=yJNybrvVwss&t=229s)** they're soldered.
+- **[03:56](https://www.youtube.com/watch?v=yJNybrvVwss&t=236s)** So, I got two sticks here. I did that
+- **[03:58](https://www.youtube.com/watch?v=yJNybrvVwss&t=238s)** process again.
+- **[04:00](https://www.youtube.com/watch?v=yJNybrvVwss&t=240s)** And for the BIOS chip, for the SPD chip,
+- **[04:04](https://www.youtube.com/watch?v=yJNybrvVwss&t=244s)** I actually took it off of the SODIMMs
+- **[04:06](https://www.youtube.com/watch?v=yJNybrvVwss&t=246s)** and put it on there for both of them.
+- **[04:09](https://www.youtube.com/watch?v=yJNybrvVwss&t=249s)** So, I didn't have to flash the BIOS.
+- **[04:15](https://www.youtube.com/watch?v=yJNybrvVwss&t=255s)** And then I got these AliExpress heat
+- **[04:17](https://www.youtube.com/watch?v=yJNybrvVwss&t=257s)** sinks. Water cube heat sink.
+- **[04:23](https://www.youtube.com/watch?v=yJNybrvVwss&t=263s)** Water cube.
+- **[04:25](https://www.youtube.com/watch?v=yJNybrvVwss&t=265s)** Whatever.
+- **[04:27](https://www.youtube.com/watch?v=yJNybrvVwss&t=267s)** But, these are cheap heat heat sinks, so
+- **[04:31](https://www.youtube.com/watch?v=yJNybrvVwss&t=271s)** I can actually overclock this RAM cuz
+- **[04:33](https://www.youtube.com/watch?v=yJNybrvVwss&t=273s)** this is actually Hynix A-die.
+- **[04:35](https://www.youtube.com/watch?v=yJNybrvVwss&t=275s)** I'm going to be pairing it with the
+- **[04:37](https://www.youtube.com/watch?v=yJNybrvVwss&t=277s)** 14900K
+- **[04:38](https://www.youtube.com/watch?v=yJNybrvVwss&t=278s)** in a Z790 Apex.
+- **[04:41](https://www.youtube.com/watch?v=yJNybrvVwss&t=281s)** Got them both in the heat sinks here.
+- **[04:44](https://www.youtube.com/watch?v=yJNybrvVwss&t=284s)** Used the included thermal pads.
+- **[04:46](https://www.youtube.com/watch?v=yJNybrvVwss&t=286s)** It's looking pretty good, the black on
+- **[04:48](https://www.youtube.com/watch?v=yJNybrvVwss&t=288s)** the black.
+- **[04:53](https://www.youtube.com/watch?v=yJNybrvVwss&t=293s)** I used a little bit of thermal paste on
+- **[04:55](https://www.youtube.com/watch?v=yJNybrvVwss&t=295s)** both sides of the thermal pad here.
+- **[05:00](https://www.youtube.com/watch?v=yJNybrvVwss&t=300s)** On the chip side and the heat sink side
+- **[05:02](https://www.youtube.com/watch?v=yJNybrvVwss&t=302s)** cuz I didn't know how good these thermal
+- **[05:04](https://www.youtube.com/watch?v=yJNybrvVwss&t=304s)** pads were. And of course, I put a
+- **[05:06](https://www.youtube.com/watch?v=yJNybrvVwss&t=306s)** thermal pad on the SPD hub.
+- **[05:11](https://www.youtube.com/watch?v=yJNybrvVwss&t=311s)** And then instead of using the
+- **[05:13](https://www.youtube.com/watch?v=yJNybrvVwss&t=313s)** foam glue, tape, whatever they came
+- **[05:16](https://www.youtube.com/watch?v=yJNybrvVwss&t=316s)** with, I just put thermal pads on the
+- **[05:17](https://www.youtube.com/watch?v=yJNybrvVwss&t=317s)** back as well.
+- **[05:22](https://www.youtube.com/watch?v=yJNybrvVwss&t=322s)** Yeah, I didn't use this stuff. This
+- **[05:24](https://www.youtube.com/watch?v=yJNybrvVwss&t=324s)** stuff's horrible.
+- **[05:27](https://www.youtube.com/watch?v=yJNybrvVwss&t=327s)** And here they are in the PC with the RGB
+- **[05:30](https://www.youtube.com/watch?v=yJNybrvVwss&t=330s)** hooked up.
+- **[05:31](https://www.youtube.com/watch?v=yJNybrvVwss&t=331s)** Got these to 7800 mega transfers at
+- **[05:33](https://www.youtube.com/watch?v=yJNybrvVwss&t=333s)** CL38.
+- **[05:35](https://www.youtube.com/watch?v=yJNybrvVwss&t=335s)** I'll post another video with the results
+- **[05:37](https://www.youtube.com/watch?v=yJNybrvVwss&t=337s)** of that along with the timings I used.
+- **[05:40](https://www.youtube.com/watch?v=yJNybrvVwss&t=340s)** I'm going to be posting more stuff,
+- **[05:41](https://www.youtube.com/watch?v=yJNybrvVwss&t=341s)** mainly GPU VRAM upgrades, board swaps,
+- **[05:45](https://www.youtube.com/watch?v=yJNybrvVwss&t=345s)** power mods.
+- **[05:47](https://www.youtube.com/watch?v=yJNybrvVwss&t=347s)** Also planning on doing videos on
+- **[05:48](https://www.youtube.com/watch?v=yJNybrvVwss&t=348s)** building computers with broken parts.
+- **[05:51](https://www.youtube.com/watch?v=yJNybrvVwss&t=351s)** So, let me know what you guys think.
+- **[05:53](https://www.youtube.com/watch?v=yJNybrvVwss&t=353s)** Subscribe, like, whatever.

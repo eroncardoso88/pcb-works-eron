@@ -1,0 +1,123 @@
+# Thermal Paste on Thermal Pads?!?!?!
+
+- **Canal:** BlightedAgent67
+- **URL:** https://www.youtube.com/watch?v=oV5VpMqE0o0
+
+---
+
+- **[00:00](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=0s)** In today's video, I'm be testing out
+- **[00:02](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=2s)** some claims I made in my previous video
+- **[00:04](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=4s)** about using thermal paste on the thermal
+- **[00:06](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=6s)** pads.
+- **[00:08](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=8s)** We had some Redditors break containment
+- **[00:10](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=10s)** and start commenting on my last video
+- **[00:12](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=12s)** saying how it's going to be worse
+- **[00:14](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=14s)** somehow and it's going to add more
+- **[00:16](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=16s)** distance and whatever. So, I'm going to
+- **[00:19](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=19s)** test those claims out today.
+- **[00:21](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=21s)** For this first test, I thought it would
+- **[00:23](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=23s)** be fine to use the cheap thermal paste I
+- **[00:25](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=25s)** usually use for testing. It's the HY510.
+- **[00:29](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=29s)** It's like $2 for a 30-g tube, but
+- **[00:33](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=33s)** obviously those temps are way too high.
+- **[00:35](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=35s)** I couldn't continue testing. So, I'm
+- **[00:37](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=37s)** using this GD900. It's like $5 for a
+- **[00:41](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=41s)** 30-g tube. So, it's a really expensive.
+- **[00:45](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=45s)** Not really, but it performs extremely
+- **[00:47](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=47s)** well and I use it on all my cards.
+- **[00:50](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=50s)** So, here we go. We're in FurMark. I'm at
+- **[00:53](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=53s)** max fan speed, max power limit, so it's
+- **[00:55](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=55s)** 450 W.
+- **[00:57](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=57s)** And memory's already in the 90s.
+- **[01:01](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=61s)** >> [snorts]
+- **[01:02](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=62s)** >> I believe I went all the way
+- **[01:04](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=64s)** I let it get to 96 and then I just cut
+- **[01:06](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=66s)** it cuz obviously something's wrong.
+- **[01:10](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=70s)** I think this is a really good way to
+- **[01:11](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=71s)** test this. 3080s are notorious for
+- **[01:13](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=73s)** having high memory temps.
+- **[01:15](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=75s)** And we're using 450 W here in FurMark.
+- **[01:19](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=79s)** So, taking apart again.
+- **[01:21](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=81s)** So, I'm going to try and reuse the
+- **[01:23](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=83s)** thermal paste on the core here, just
+- **[01:25](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=85s)** re-spread it. And then I'm going to
+- **[01:27](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=87s)** apply the thermal paste, the HY510.
+- **[01:32](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=92s)** I'm going to apply that on all 12 of the
+- **[01:34](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=94s)** chips, just a little blob.
+- **[01:37](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=97s)** Like I'm doing here.
+- **[01:39](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=99s)** That's all you need, just a little tiny
+- **[01:40](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=100s)** blob. Another thing to note is the
+- **[01:43](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=103s)** cooler you can keep the core temps, the
+- **[01:45](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=105s)** cooler your memory will be as well cuz
+- **[01:47](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=107s)** the memory's mainly getting heated by
+- **[01:49](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=109s)** the board.
+- **[01:50](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=110s)** I just fixed this one today. I should
+- **[01:52](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=112s)** have a video up on it soon.
+- **[01:54](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=114s)** All All so back in FurMark here.
+- **[01:57](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=117s)** You can see the temps are already
+- **[01:58](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=118s)** looking better.
+- **[02:01](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=121s)** I believe
+- **[02:03](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=123s)** memory peaked at about 80°C.
+- **[02:06](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=126s)** I let it run for 10 minutes.
+- **[02:08](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=128s)** I pulled up the new hardware info. It
+- **[02:10](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=130s)** has per chip temperature monitoring. As
+- **[02:13](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=133s)** you can see, we're maxing out around 80
+- **[02:15](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=135s)** or 82°C.
+- **[02:18](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=138s)** You can see the thermal paste made a
+- **[02:19](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=139s)** nice little circle, good contact on each
+- **[02:21](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=141s)** chip.
+- **[02:23](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=143s)** I'm going to put some new thermal pads
+- **[02:24](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=144s)** on this. So, got to clean all that up.
+- **[02:27](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=147s)** I've got to clean out all the flux from
+- **[02:29](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=149s)** under the core.
+- **[02:30](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=150s)** I already had to reball the core on
+- **[02:32](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=152s)** this. I think it's some sort of shipping
+- **[02:34](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=154s)** damage. I find that just using alcohol
+- **[02:36](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=156s)** and wicking from the corners with a
+- **[02:38](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=158s)** Q-tip and using the blower
+- **[02:40](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=160s)** is really good for getting all the Black
+- **[02:43](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=163s)** Ops repair flux out from under the core.
+- **[02:46](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=166s)** I kind of messed up here. I put some
+- **[02:48](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=168s)** GD900 on the core and then I also mixed
+- **[02:51](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=171s)** it with some MX-4.
+- **[02:53](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=173s)** And that turned out badly. I'll show you
+- **[02:54](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=174s)** the results. I'm saving these thermal
+- **[02:56](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=176s)** pads. I'm going to put them on the back
+- **[02:59](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=179s)** of the card between the back plate.
+- **[03:01](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=181s)** And that should lower our memory
+- **[03:03](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=183s)** temperatures even more. I'm just using
+- **[03:05](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=185s)** the Gelid Ultimate, I think.
+- **[03:08](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=188s)** Or Extreme, whatever.
+- **[03:10](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=190s)** But here, I'm folding the pads in half
+- **[03:12](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=192s)** and then putting them on the back plate.
+- **[03:14](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=194s)** And there's one memory driver that's not
+- **[03:16](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=196s)** being cooled, so I put a pad on the back
+- **[03:17](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=197s)** of that.
+- **[03:19](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=199s)** Going back into FurMark here, max power
+- **[03:21](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=201s)** limit, max fans.
+- **[03:23](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=203s)** And as you can see, core temps are
+- **[03:25](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=205s)** starting to rise.
+- **[03:27](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=207s)** This is already above what it was at 10
+- **[03:30](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=210s)** minutes on the last one.
+- **[03:32](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=212s)** So, it just shows how good this GD900
+- **[03:34](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=214s)** stuff is. It's definitely better than
+- **[03:36](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=216s)** MX-4 even when mixed with it.
+- **[03:39](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=219s)** Another thing to note is that the memory
+- **[03:41](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=221s)** temperatures aren't very good even
+- **[03:43](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=223s)** though we just replaced the thermal
+- **[03:44](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=224s)** pads.
+- **[03:46](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=226s)** So, this is because the board is heating
+- **[03:48](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=228s)** up cuz the core is getting much hotter.
+- **[03:51](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=231s)** Redid the paste with GD2 only now and
+- **[03:54](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=234s)** the temperature's looking amazing.
+- **[03:56](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=236s)** Got a 7° delta on the core and memory's
+- **[03:59](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=239s)** bouncing around from 74 76. So, it does
+- **[04:03](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=243s)** work putting thermal paste on your old
+- **[04:05](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=245s)** thermal pads. It does improve
+- **[04:07](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=247s)** performance.
+- **[04:08](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=248s)** Not as good as replacing them all
+- **[04:10](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=250s)** together.
+- **[04:11](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=251s)** And it makes a big mess. So,
+- **[04:14](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=254s)** it's up to you. You can save a few
+- **[04:15](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=255s)** bucks. Thanks for watching and subscribe
+- **[04:17](https://www.youtube.com/watch?v=oV5VpMqE0o0&t=257s)** for the next one.

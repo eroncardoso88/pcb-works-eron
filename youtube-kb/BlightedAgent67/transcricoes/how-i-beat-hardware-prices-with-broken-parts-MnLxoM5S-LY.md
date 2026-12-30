@@ -1,0 +1,423 @@
+# How I Beat Hardware Prices With Broken Parts
+
+- **Canal:** BlightedAgent67
+- **URL:** https://www.youtube.com/watch?v=MnLxoM5S-LY
+
+---
+
+- **[00:00](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=0s)** Comprei um 13900K degradado, uma RTX
+- **[00:02](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=2s)** 3080 morta e uma placa-mãe Z690 quebrada
+- **[00:04](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=4s)** , porque estou montando o PC gamer mais
+- **[00:07](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=7s)** rápido possível gastando o mínimo, bem
+- **[00:10](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=10s)** no meio de uma crise de memória RAM. Vou
+- **[00:12](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=12s)** começar pela placa-mãe. Comprei por
+- **[00:15](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=15s)** 66,30 dólares no eBay. No anúncio,
+- **[00:18](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=18s)** parecia haver alguns pinos tortos, então
+- **[00:21](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=21s)** vou usar o microscópio, pegar minha
+- **[00:23](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=23s)** melhor pinça e desentortar esses pinos.
+- **[00:26](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=26s)** Este aqui parece estar muito abaixado.
+- **[00:28](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=28s)** Vou chegar pela frente dele e levantá-
+- **[00:31](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=31s)** lo para ficar igual aos pinos ao redor,
+- **[00:34](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=34s)** e assim parece muito bom.
+- **[00:36](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=36s)** Lembre-se também: se você tentar fazer
+- **[00:38](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=38s)** isso, quanto mais dobrar um pino, mais
+- **[00:40](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=40s)** frágil ele ficará e corre o risco de
+- **[00:42](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=42s)** quebrar.
+- **[00:44](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=44s)** Portanto, mantenha o número de dobras no
+- **[00:46](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=46s)** pino no mínimo possível. Também queria
+- **[00:48](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=48s)** deixar um aviso rápido para este vídeo.
+- **[00:50](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=50s)** Vou fazer tudo parecer muito fácil por
+- **[00:52](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=52s)** causa da edição e porque já fiz isso
+- **[00:54](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=54s)** antes.
+- **[00:56](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=56s)** Se você tentar fazer isso e não tiver
+- **[00:58](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=58s)** experiência, pode ser muito, muito
+- **[00:59](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=59s)** difícil e você pode perder todo o seu
+- **[01:01](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=61s)** dinheiro. Então, você foi avisado. Já
+- **[01:03](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=63s)** faço isso há algum tempo, então sei o
+- **[01:05](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=65s)** que procurar ao comprar peças quebradas
+- **[01:07](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=67s)** .
+- **[01:08](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=68s)** Esses pinos estão ficando muito bons,
+- **[01:11](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=71s)** modéstia à parte. Tentando torcê-los um
+- **[01:14](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=74s)** pouco. Parece que foram esticados ou
+- **[01:16](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=76s)** achatados, então preciso garantir que
+- **[01:18](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=78s)** não encostem nesse pequeno suporte. Vou
+- **[01:21](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=81s)** tentar empurrar um pouco mais para
+- **[01:23](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=83s)** devolver a curvatura. É só um pequeno
+- **[01:25](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=85s)** dano nos pinos. Não foi tão ruim, então
+- **[01:28](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=88s)** acho que tive sorte com esta placa-mãe.
+- **[01:30](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=90s)** Agora, quero dar uma olhada em todo o
+- **[01:32](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=92s)** soquete para ver se há algo fora do
+- **[01:34](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=94s)** lugar. Assim que conseguir focar, tem
+- **[01:36](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=96s)** algo ali embaixo. Parece que há algo no
+- **[01:39](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=99s)** lado direito, algo preto. Vamos dar um
+- **[01:41](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=101s)** zoom para ver o que é. Vou tentar tirar
+- **[01:43](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=103s)** aquilo dali. Olha, não parece tão ruim
+- **[01:46](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=106s)** quando você olha de perto. Você só
+- **[01:47](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=107s)** consegue ver direito de longe. Parece um
+- **[01:49](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=109s)** pedacinho de plástico ou algo assim. Não
+- **[01:52](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=112s)** precisamos disso, então vamos tirar
+- **[01:53](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=113s)** daqui. Muito cuidado para não danificar
+- **[01:55](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=115s)** nenhum outro pino. Olhando em volta,
+- **[01:57](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=117s)** temos algum tipo de fio vermelho e
+- **[01:59](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=119s)** talvez um cabelo. Talvez seja um cabelo
+- **[02:02](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=122s)** vermelho. Não precisamos disso no
+- **[02:03](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=123s)** soquete, então vou apenas remover.
+- **[02:05](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=125s)** Novamente, tomando cuidado para não
+- **[02:07](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=127s)** danificar mais pinos. Dando uma olhada
+- **[02:09](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=129s)** na nossa área reparada, ela parece bem
+- **[02:11](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=131s)** uniforme, o que é um bom sinal de que
+- **[02:13](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=133s)** pode funcionar, supondo que este seja o
+- **[02:14](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=134s)** único problema com a placa-mãe. Agora
+- **[02:16](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=136s)** preciso testar se ela liga. Eu realmente
+- **[02:18](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=138s)** deveria ter feito medições de
+- **[02:20](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=140s)** resistência antes, mas tenho certeza de
+- **[02:21](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=141s)** que vai dar tudo certo. Apenas
+- **[02:23](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=143s)** conectando a CPU e a energia ATX e
+- **[02:24](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=144s)** virando a chave, temos LEDs acesos. Nada
+- **[02:27](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=147s)** explodiu. Sem fumaça. Fazendo uma ponte
+- **[02:30](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=150s)** nos pinos de energia, os LEDs mudaram e
+- **[02:32](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=152s)** a ventoinha da fonte está girando.
+- **[02:34](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=154s)** Vou medir algumas voltagens, começando
+- **[02:37](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=157s)** com o Vcore, obtendo 1 volt, 1,047 e 1,8
+- **[02:39](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=159s)** aqui embaixo.
+- **[02:41](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=161s)** E aqui temos 1 volt e 5 volts. Depois,
+- **[02:45](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=165s)** essas são as nossas voltagens da DRAM, 5
+- **[02:47](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=167s)** volts e 1,2. Então, parece que está tudo
+- **[02:49](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=169s)** bem. Agora vou fazer as medições de
+- **[02:51](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=171s)** resistência, o que eu deveria ter feito
+- **[02:53](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=173s)** antes de ligar a placa. Então, 12 volts
+- **[02:55](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=175s)** e terra, apenas garantindo que os 12
+- **[02:57](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=177s)** volts estejam lendo alta resistência e
+- **[02:59](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=179s)** que não haja curto com o Vcore. Então
+- **[03:01](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=181s)** acho que é seguro colocar uma CPU no
+- **[03:03](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=183s)** soquete. Observe que esta não é a nossa
+- **[03:06](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=186s)** CPU com defeito. Esta é uma CPU que eu
+- **[03:08](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=188s)** sei que funciona. Vou garantir não matá
+- **[03:10](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=190s)** -la rapidamente. Ela está entrando de
+- **[03:12](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=192s)** lado ali. Comprei 32 gigabytes de
+- **[03:14](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=194s)** memória RAM DDR4 por 100 dólares.
+- **[03:17](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=197s)** Vou explicar por que comprei esses
+- **[03:18](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=198s)** pentes verdes um pouco mais tarde, mas
+- **[03:20](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=200s)** por enquanto, é hora de ver se isso
+- **[03:21](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=201s)** realmente vai dar boot. Coloquei meus
+- **[03:23](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=203s)** dois pentes nos slots dois e quatro.
+- **[03:26](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=206s)** Vamos ver se dá boot.
+- **[03:27](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=207s)** Vou pegar uma pasta térmica barata e um
+- **[03:29](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=209s)** dissipador temporário. Agora vamos ligar
+- **[03:31](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=211s)** . Estou fechando curto nos pinos de
+- **[03:32](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=212s)** energia com uma chave de fenda. Luz
+- **[03:34](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=214s)** vermelha da CPU, agora luz laranja da
+- **[03:36](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=216s)** DRAM.
+- **[03:37](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=217s)** Esperando passar para a luz branca da
+- **[03:39](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=219s)** VGA e depois para a verde do boot.
+- **[03:42](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=222s)** A luz da VGA ainda está acesa, mas temos
+- **[03:44](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=224s)** a luz verde de boot. Tentando novamente
+- **[03:46](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=226s)** . O Caps Lock do teclado está
+- **[03:48](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=228s)** respondendo, o que significa que
+- **[03:50](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=230s)** iniciamos a BIOS, mas não temos imagem.
+- **[03:52](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=232s)** Vou usar esta 1050 Ti em vez da nossa
+- **[03:54](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=234s)** placa de vídeo integrada. Eu não limpei
+- **[03:56](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=236s)** a CMOS neste momento, então pode haver
+- **[03:58](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=238s)** algo configurado. Temos VGA e luz verde
+- **[04:01](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=241s)** de boot. Nossa placa-mãe com defeito
+- **[04:03](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=243s)** exibiu uma imagem, o que é incrível.
+- **[04:05](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=245s)** Preciso entrar na BIOS e garantir que
+- **[04:07](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=247s)** nossa RAM seja detectada, o que foi, com
+- **[04:10](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=250s)** dois pentes de 16 GB. Sem perfil XMP,
+- **[04:12](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=252s)** mas tudo bem. Considero este um reparo
+- **[04:14](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=254s)** bem-sucedido no soquete da nossa
+- **[04:16](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=256s)** placa-mãe. Vou desmontar a placa e vamos
+- **[04:18](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=258s)** passar para a RAM. Olhando nossos chips
+- **[04:21](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=261s)** de RAM sob o microscópio, estes são
+- **[04:23](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=263s)** Samsung marcados como 5WB.
+- **[04:26](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=266s)** Esse B indica que é uma Samsung B-die,
+- **[04:29](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=269s)** que é a RAM DDR4 mais rápida.
+- **[04:32](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=272s)** Não há perfil XMP, então a única
+- **[04:34](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=274s)** velocidade prometida é 2400.
+- **[04:36](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=276s)** Vou tentar ver quão rápido consigo fazer
+- **[04:38](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=278s)** isso rodar. Como estas são PCBs nuas,
+- **[04:40](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=280s)** comprei estes dissipadores de calor por
+- **[04:42](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=282s)** 18 dólares no AliExpress. Eles devem ser
+- **[04:44](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=284s)** mais do que suficientes para manter
+- **[04:45](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=285s)** estes pentes resfriados. Agora preciso
+- **[04:47](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=287s)** focar no reparo desta placa de vídeo.
+- **[04:49](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=289s)** Esta é uma RTX 3080 da Dell. Eu a
+- **[04:51](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=291s)** consegui localmente por 125 dólares. Vou
+- **[04:54](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=294s)** começar desmontando esta coisa e ver o
+- **[04:56](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=296s)** que está acontecendo por baixo. Parece
+- **[04:58](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=298s)** que ela já foi desmontada antes. Estão
+- **[05:00](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=300s)** faltando alguns parafusos. Parece que
+- **[05:02](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=302s)** alguém tentou consertar isso com uma
+- **[05:03](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=303s)** tonelada de pasta térmica. Tem um pouco
+- **[05:05](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=305s)** de meleca na parte de trás. Só para
+- **[05:06](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=306s)** vocês saberem, um monte de pasta térmica
+- **[05:08](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=308s)** não ajuda sua placa se ela não estiver
+- **[05:10](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=310s)** exibindo imagem. Ao fazer as medições,
+- **[05:12](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=312s)** ambos os 12 volts parecem bons. Os 5
+- **[05:14](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=314s)** volts parecem bons. Alta resistência. 12
+- **[05:17](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=317s)** volts e 3,3 volts do slot, também bons.
+- **[05:19](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=319s)** 1,8 quiloohms, bom. Memória, 64, bom.
+- **[05:23](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=323s)** PEX, 6,8, isso está ótimo. Vou limpar
+- **[05:26](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=326s)** toda essa pasta térmica e o resíduo do
+- **[05:29](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=329s)** thermal pad para deixarmos o núcleo bem
+- **[05:31](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=331s)** limpo. Vou ligar nossa placa. Temos 12
+- **[05:34](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=334s)** volts, temos 5 volts, e nada de 1,8
+- **[05:37](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=337s)** volts. Usando uma câmera térmica, isso
+- **[05:39](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=339s)** pode ser uma ferramenta de diagnóstico
+- **[05:41](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=341s)** rápida.
+- **[05:42](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=342s)** Ver se conseguimos ver algo aquecendo,
+- **[05:44](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=344s)** sendo que não há absolutamente nada
+- **[05:47](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=347s)** aquecendo. Então, estamos sem 1,8 volt.
+- **[05:50](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=350s)** E sem 1,8 volt, não teremos núcleo, não
+- **[05:52](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=352s)** teremos memória, não teremos PEX. A
+- **[05:54](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=354s)** câmera térmica não está me dando pistas
+- **[05:56](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=356s)** , então vou verificar as voltagens, ver
+- **[05:58](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=358s)** se temos ativação no nosso conversor
+- **[06:00](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=360s)** buck de 1,8 volt.
+- **[06:02](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=362s)** Precisamos de qualquer voltagem neste
+- **[06:04](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=364s)** pino, então vou medir no modo de
+- **[06:06](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=366s)** voltagem com a placa ligada e temos 0
+- **[06:08](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=368s)** volts e ele não está sendo puxado para
+- **[06:10](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=370s)** baixo.
+- **[06:11](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=371s)** Então, algo na nossa sequência de
+- **[06:13](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=373s)** energia não está enviando essa ativação
+- **[06:14](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=374s)** .
+- **[06:15](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=375s)** Geralmente a ativação vem deste
+- **[06:17](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=377s)** conversor buck de 5 volts para o "power
+- **[06:19](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=379s)** good". Isso diz, ei, está tudo certo com
+- **[06:21](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=381s)** os 5 volts. E agora estou olhando para
+- **[06:24](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=384s)** isto aqui.
+- **[06:25](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=385s)** Isso parece uma pilha de cola quente
+- **[06:27](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=387s)** deixada por alguém ou pela Dell. Eu não
+- **[06:29](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=389s)** sei, eu não sei o que é isso. Eu não sei
+- **[06:31](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=391s)** como isso veio parar aqui. Eu só vou me
+- **[06:33](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=393s)** livrar disto. Enquanto eu desmontava a
+- **[06:35](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=395s)** placa, talvez vocês tenham notado. Havia
+- **[06:37](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=397s)** dois componentes que caíram da parte de
+- **[06:39](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=399s)** trás da placa. Então, preciso fazer uma
+- **[06:41](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=401s)** inspeção visual completa para ver de
+- **[06:42](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=402s)** onde vieram. Parece que um capacitor foi
+- **[06:45](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=405s)** arrancado daqui. Isso não é crucial.
+- **[06:46](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=406s)** Este é apenas um capacitor de filtragem
+- **[06:48](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=408s)** . Acredito que ele fica na linha de 5
+- **[06:50](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=410s)** volts. A placa funcionará perfeitamente
+- **[06:52](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=412s)** bem sem ele.
+- **[06:53](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=413s)** Se ele estiver aqui ou não, não importa
+- **[06:55](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=415s)** .
+- **[06:56](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=416s)** Mas vamos fazer uma limpeza. E ainda
+- **[06:58](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=418s)** temos mais um componente que foi
+- **[06:59](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=419s)** arrancado. Então, preciso encontrar onde
+- **[07:02](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=422s)** ele vai. Isso fica atrás dos VRMs, atrás
+- **[07:05](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=425s)** dos chips de memória. Então, nossos
+- **[07:08](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=428s)** capacitores PCIE, nosso conversor buck
+- **[07:10](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=430s)** de 1,8 volt, nossos chips de memória.
+- **[07:13](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=433s)** Acho que é aqui que nossa peça foi
+- **[07:14](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=434s)** arrancada. Os pads de solda não parecem
+- **[07:16](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=436s)** redondos como os vizinhos que não estão
+- **[07:18](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=438s)** ocupados. Eles estão meio afiados e
+- **[07:21](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=441s)** pontiagudos.
+- **[07:22](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=442s)** Então, acho que este chip pode ser
+- **[07:24](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=444s)** recuperado aqui.
+- **[07:26](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=446s)** Ele está um pouco inclinado.
+- **[07:27](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=447s)** Definitivamente sofreu um impacto, mas
+- **[07:29](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=449s)** tem todas as pernas. Vou tentar soldá-
+- **[07:32](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=452s)** lo usando um pouco de fluxo e solda com
+- **[07:34](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=454s)** chumbo. A solda com chumbo reduz a
+- **[07:37](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=457s)** temperatura de fusão, facilitando a
+- **[07:39](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=459s)** soldagem do chip. Vou passar em cada
+- **[07:41](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=461s)** perna, uma por uma, pressionando um
+- **[07:43](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=463s)** pouco para que não se mova. Essa parece
+- **[07:45](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=465s)** soldada. Aquela também parece boa. Vou
+- **[07:48](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=468s)** virar a placa para obter um ângulo
+- **[07:49](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=469s)** melhor. Apenas tocando nesses pinos.
+- **[07:51](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=471s)** Quero ver a solda fluir exatamente assim
+- **[07:53](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=473s)** . Acho que terminamos com este CI. Vou
+- **[07:56](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=476s)** dar uma pequena limpada nele.
+- **[07:58](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=478s)** Quero olhar a primeira área danificada
+- **[08:00](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=480s)** porque na verdade é o chip sequenciador
+- **[08:02](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=482s)** de 3,3 volts bem ao lado do capacitor
+- **[08:04](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=484s)** que foi arrancado.
+- **[08:05](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=485s)** Então, o que vou fazer é testar todos
+- **[08:07](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=487s)** esses pontos e garantir que estou
+- **[08:09](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=489s)** recebendo as voltagens necessárias.
+- **[08:11](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=491s)** Então temos 0,1 volt ali. Temos nosso
+- **[08:14](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=494s)** sinal de habilitação. Este é o terra,
+- **[08:16](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=496s)** então é zero. Isso é normal. 5 volts no
+- **[08:18](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=498s)** capacitor. Temos 0,01 volt na nossa
+- **[08:21](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=501s)** saída de 3,3. Então temos nosso sinal de
+- **[08:24](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=504s)** habilitação. Agora temos nossos 5 volts
+- **[08:26](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=506s)** . Então este chip está com defeito. Vou
+- **[08:28](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=508s)** pegar um de uma placa doadora rapidinho
+- **[08:30](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=510s)** e fazer a substituição. Esses chips
+- **[08:32](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=512s)** estragam com bastante frequência. Adeus
+- **[08:34](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=514s)** , capacitor. Olá, chip novo. Ligando a
+- **[08:37](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=517s)** placa. Estamos consumindo 1,7 ampères, o
+- **[08:39](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=519s)** que é muito bom. Temos 1,8 volt. Temos a
+- **[08:42](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=522s)** memória, o MSVDD, o NVVDD e o PEX. Todas
+- **[08:45](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=525s)** as nossas voltagens estão presentes.
+- **[08:46](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=526s)** Agora olhando na câmera térmica, tudo o
+- **[08:48](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=528s)** que deveria estar esquentando está.
+- **[08:50](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=530s)** Agora vou substituir aquele capacitor
+- **[08:52](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=532s)** que voou. Consegui encontrá-lo. Este é
+- **[08:54](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=534s)** apenas um capacitor de filtragem na
+- **[08:56](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=536s)** nossa linha de 5 volts; como você viu, a
+- **[08:58](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=538s)** placa ligou normalmente sem ele, mas
+- **[09:00](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=540s)** vamos colocá-lo de qualquer forma.
+- **[09:02](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=542s)** Não temos o outro capacitor que deveria
+- **[09:04](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=544s)** estar aqui. Ele desapareceu há muito
+- **[09:06](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=546s)** tempo.
+- **[09:07](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=547s)** Então este aqui terá que carregar o peso
+- **[09:09](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=549s)** do mundo sozinho.
+- **[09:10](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=550s)** Agora é hora de refazer a parte térmica
+- **[09:12](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=552s)** , então pasta térmica e thermal pads.
+- **[09:14](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=554s)** Vou tirar esses adesivos porque
+- **[09:16](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=556s)** precisamos passar pasta térmica para
+- **[09:18](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=558s)** fazer contato com o suporte que resfria
+- **[09:20](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=560s)** a memória. E estou reutilizando aqueles
+- **[09:22](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=562s)** thermal pads antigos na placa traseira,
+- **[09:23](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=563s)** para um resfriamento extra. Uma dessas
+- **[09:25](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=565s)** ventoinhas não está muito boa, mas acho
+- **[09:27](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=567s)** que vamos sobreviver. Vamos ligar isso
+- **[09:29](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=569s)** no PC e ver se temos imagem. Temos nossa
+- **[09:31](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=571s)** luz laranja de DRAM. É também uma
+- **[09:33](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=573s)** placa-mãe ASUS, luz branca de VGA e
+- **[09:36](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=576s)** verde de boot. Temos imagem. Ainda não
+- **[09:38](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=578s)** estamos fora de perigo. Preciso rodar
+- **[09:40](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=580s)** alguns testes, garantir que tudo esteja
+- **[09:41](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=581s)** estável e que as temperaturas estejam
+- **[09:43](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=583s)** sob controle. Rodando FurMark e Vulkan
+- **[09:45](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=585s)** MemTest ao mesmo tempo, e parece que
+- **[09:47](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=587s)** tudo está bem nessa frente. Rodando
+- **[09:49](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=589s)** Superposition. Parece que passamos.
+- **[09:51](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=591s)** Conseguimos uma pontuação. A seguir, vou
+- **[09:53](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=593s)** rodar a ferramenta de benchmark do Black
+- **[09:55](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=595s)** Myth Wukong. Isso é Unreal Engine 5 e
+- **[09:57](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=597s)** tem ray tracing. Vou considerar isso
+- **[09:59](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=599s)** como consertado. Vou montar o computador
+- **[10:01](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=601s)** agora para testar nossa CPU. Comprei
+- **[10:03](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=603s)** esse 13900K quebrado no eBay por 153
+- **[10:06](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=606s)** dólares. Dizia que estava degradado e
+- **[10:09](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=609s)** travando. Comprei este SSD por 100
+- **[10:11](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=611s)** dólares. Enviei uma oferta. Perdi o chat
+- **[10:13](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=613s)** , então você só vai ter que acreditar em
+- **[10:14](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=614s)** mim. Escolhi este air cooler da
+- **[10:16](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=616s)** Thermalright na Amazon. Custou 50
+- **[10:18](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=618s)** dólares novo. Encontrei este gabinete de
+- **[10:20](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=620s)** 35 dólares no Facebook Marketplace,
+- **[10:21](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=621s)** então fui lá buscar. E por último,
+- **[10:23](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=623s)** encontrei esta fonte de 850 watts. Esta
+- **[10:25](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=625s)** estava novinha em folha. Mas ela não é
+- **[10:27](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=627s)** modular. Somando tudo, este é um
+- **[10:30](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=630s)** computador de 683 dólares que é mais
+- **[10:32](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=632s)** barato que uma 5070 ou 9070 XT.
+- **[10:36](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=636s)** Vou acelerar o resto da montagem e ver
+- **[10:39](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=639s)** se essa CPU realmente vai dar vídeo.
+- **[10:42](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=642s)** Na luz de DRAM, fazendo o treinamento da
+- **[10:44](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=644s)** RAM. Esperando pelo...Aí está, VGA e
+- **[10:47](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=647s)** boot. Temos imagem. Vamos lá. A CPU deu
+- **[10:50](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=650s)** vídeo. Instalei o Windows fora das
+- **[10:52](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=652s)** câmeras. Carregando o Hardware Info aqui
+- **[10:54](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=654s)** . Quero verificar como estão as
+- **[10:56](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=656s)** configurações de fábrica da nossa CPU.
+- **[10:58](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=658s)** Já estou vendo 1.5 na voltagem do núcleo
+- **[11:00](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=660s)** . É, 1,5 1,538 volts para o nosso núcleo
+- **[11:05](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=665s)** .
+- **[11:05](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=665s)** Isso é muito, muito, muito alto. É por
+- **[11:08](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=668s)** isso que esses i9 estão degradando tanto
+- **[11:10](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=670s)** . O que eu vou fazer é travar a
+- **[11:12](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=672s)** frequência do núcleo e quero ver a
+- **[11:15](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=675s)** voltagem abaixo de 1,35 volts.
+- **[11:17](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=677s)** E se ainda estiver travando, vou definir
+- **[11:20](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=680s)** um offset de voltagem positivo, o que,
+- **[11:22](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=682s)** neste caso, na verdade, não precisei
+- **[11:24](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=684s)** fazer, travando todos os núcleos em 5,1
+- **[11:26](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=686s)** gigahertz e desativando os E-cores.
+- **[11:29](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=689s)** Isso o tornou estável. Passei uma hora
+- **[11:31](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=691s)** de OCCT, CPU, RAM, 3D adaptativo e VRAM
+- **[11:34](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=694s)** , ou seja, um teste de estresse completo
+- **[11:37](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=697s)** do sistema. Também consegui 3400 mega
+- **[11:40](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=700s)** transferências na RAM em CL18, o que não
+- **[11:44](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=704s)** é muito bom para Samsung B-die.
+- **[11:47](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=707s)** Foi um lote aleatório. Definitivamente
+- **[11:50](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=710s)** melhor que 2400, mas eu esperava algo
+- **[11:52](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=712s)** mais como 3600 com uma latência menor.
+- **[11:55](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=715s)** Passando para o undervolt desta 3080,
+- **[11:57](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=717s)** consegui 856 milivolts estáveis a 1900
+- **[12:00](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=720s)** megahertz com mais 800 na memória a 50%
+- **[12:03](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=723s)** da velocidade da ventoinha.
+- **[12:06](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=726s)** Então, o benefício do undervolt é que
+- **[12:08](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=728s)** você obtém a mesma frequência ou uma
+- **[12:10](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=730s)** frequência maior, neste caso, com uma
+- **[12:12](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=732s)** voltagem menor.
+- **[12:13](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=733s)** Então você está usando a mesma
+- **[12:15](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=735s)** quantidade de energia, o mesmo limite de
+- **[12:16](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=736s)** energia padrão, mas obtendo uma
+- **[12:17](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=737s)** velocidade de clock mais consistente.
+- **[12:19](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=739s)** E neste caso, é um overclock com um
+- **[12:21](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=741s)** undervolt. E nossa pontuação é cerca de
+- **[12:24](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=744s)** 4 a 5%mais rápida com o mesmo consumo de
+- **[12:27](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=747s)** energia. Então, vou chamar isso de
+- **[12:29](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=749s)** vitória. Se você está gostando deste
+- **[12:31](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=751s)** vídeo até agora, não deixe de se
+- **[12:32](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=752s)** inscrever para não perder o próximo.
+- **[12:35](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=755s)** Este é um PC gamer extremamente capaz e
+- **[12:36](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=756s)** , por menos de 700 dólares, não acho que
+- **[12:38](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=758s)** você consiga superar isso no mercado
+- **[12:40](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=760s)** atual.
+- **[12:41](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=761s)** Já vi outros canais tentarem montar um
+- **[12:43](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=763s)** PC com peças quebradas, e eles apenas
+- **[12:45](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=765s)** compram um monte de coisas quebradas e
+- **[12:46](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=766s)** esperam que funcionem.
+- **[12:49](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=769s)** Não sou fã dessa ideia, só porque você
+- **[12:51](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=771s)** dá esperança às pessoas de que elas vão
+- **[12:52](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=772s)** comprar um monte de coisas quebradas e
+- **[12:54](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=774s)** que, às vezes, vai funcionar.
+- **[12:56](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=776s)** Esse não é o caso. Eu compro muitas
+- **[12:58](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=778s)** coisas quebradas, e geralmente estão
+- **[13:00](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=780s)** quebradas, e às vezes nem dá para
+- **[13:02](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=782s)** consertar.
+- **[13:03](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=783s)** Montei isso para ser um computador gamer
+- **[13:05](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=785s)** , então não vou rodar um monte de
+- **[13:07](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=787s)** benchmarks, te dar números de FPS. Vou
+- **[13:08](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=788s)** apenas jogar alguns jogos.
+- **[13:21](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=801s)** Peguei um com as granadas. Eu peguei
+- **[13:39](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=819s)** Onde você está?
+- **[13:54](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=834s)** Deixa eu pegar esta bolsa.
+- **[14:04](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=844s)** >> Te peguei.
+- **[14:08](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=848s)** >> Sim, fui atingido.
+- **[14:11](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=851s)** Ai!
+- **[14:14](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=854s)** >> Bom trabalho.
+- **[14:14](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=854s)** >> Helicóptero.
+- **[14:27](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=867s)** Eu pereci.
+- **[14:31](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=871s)** >> Ninguém
+- **[14:42](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=882s)** >> Acertei, acertei um. É, acabei de
+- **[14:46](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=886s)** conseguir uma assistência. Consegui uma
+- **[14:49](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=889s)** assistência. Não é um jogo de War Dogs
+- **[14:52](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=892s)** de verdade se você não tiver um desses
+- **[14:54](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=894s)** momentos de helicóptero.
+- **[15:11](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=911s)** Essa é uma zona.
+- **[15:18](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=918s)** Essa foi boa, cara. Aquela foi boa.
+- **[15:22](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=922s)** Valeu. Se vocês chegaram até aqui, quero
+- **[15:25](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=925s)** agradecer por assistirem. E se gostaram
+- **[15:27](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=927s)** do vídeo, não esqueçam de curtir e se
+- **[15:28](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=928s)** inscrever para ver mais como este.
+- **[15:31](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=931s)** Você pode me apoiar usando meus links de
+- **[15:33](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=933s)** afiliado na descrição abaixo e conferir
+- **[15:35](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=935s)** meu desafio de revenda de 50 dólares até
+- **[15:38](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=938s)** uma 4090. Estou perigosamente perto
+- **[15:40](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=940s)** dessa 4090 agora.
+- **[16:02](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=962s)** Mira fixa.
+- **[16:06](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=966s)** Onde ele atirou no seu dedo?
+- **[16:29](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=989s)** >> Estou tentando gostar da LMG.
+- **[16:33](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=993s)** >> Meus amigos estão
+- **[16:42](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=1002s)** >> Sinto que é
+- **[16:44](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=1004s)** Ei, por que eu renasço com uma escopeta
+- **[16:49](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=1009s)** ?
+- **[16:50](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=1010s)** Cara, ele me matou.
+- **[17:05](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=1025s)** Hog? O quê? Estou...por que estou todo
+- **[17:08](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=1028s)** baleado?
+- **[17:09](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=1029s)** >> Meu Deus, terça-feira.
+- **[17:12](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=1032s)** >> Ah, meu Deus. Oh, foi? Ok.
+- **[17:32](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=1052s)** Não acredito que foi você.
+- **[17:43](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=1063s)** >> Te peguei. Vi aquilo.
+- **[17:56](https://www.youtube.com/watch?v=MnLxoM5S-LY&t=1076s)** É, a gente consegue, cara.

@@ -1,0 +1,169 @@
+# CMP170HX PCIE x16 Unlock Tutorial (Minimal Tools)
+
+- **Canal:** BlightedAgent67
+- **URL:** https://www.youtube.com/watch?v=jUuL5SI6FKw
+
+---
+
+- **[00:00](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=0s)** Today I'm going to be doing a PCIe
+- **[00:02](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=2s)** unlock on this CMP 170HX.
+- **[00:06](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=6s)** This is a fairly straightforward
+- **[00:07](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=7s)** modification. It just involves soldering
+- **[00:10](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=10s)** the capacitors onto the back of the
+- **[00:11](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=11s)** board. From the factory, only four PCIe
+- **[00:14](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=14s)** lanes on the back of the board are
+- **[00:16](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=16s)** populated with capacitors. So, all we're
+- **[00:18](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=18s)** doing today is populating those empty
+- **[00:20](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=20s)** pads with capacitors. There's nine
+- **[00:23](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=23s)** screws on the back and then four on the
+- **[00:25](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=25s)** IO shield. And then this thing is a
+- **[00:28](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=28s)** little tricky to get out. You can see me
+- **[00:31](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=31s)** struggling here trying to take it out.
+- **[00:33](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=33s)** You have to take off the Phillips screw
+- **[00:35](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=35s)** that's holding the power connector in
+- **[00:36](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=36s)** along with the metal bracket and then
+- **[00:39](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=39s)** pry that out and then the board will
+- **[00:40](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=40s)** slide right out. Taking off the X
+- **[00:42](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=42s)** bracket.
+- **[00:44](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=44s)** This thing was kind of hard to split
+- **[00:45](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=45s)** open. The thermal paste was extremely
+- **[00:48](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=48s)** dried on there. And to my surprise, this
+- **[00:50](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=50s)** thing's actually using a integrated heat
+- **[00:52](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=52s)** spreader instead of a bare dye cooling
+- **[00:54](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=54s)** solution. I've never seen one of these
+- **[00:56](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=56s)** before, so that's kind of cool. And then
+- **[00:58](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=58s)** I'm taking measurements here of all the
+- **[01:00](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=60s)** coils if you need them. You can speed up
+- **[01:03](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=63s)** the video or skip ahead if you don't
+- **[01:05](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=65s)** care. I think there was three coils for
+- **[01:08](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=68s)** memory. I believe this is the 10
+- **[01:11](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=71s)** gigabyte model and it's using Samsung.
+- **[01:14](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=74s)** With my experience, Samsung tends to
+- **[01:16](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=76s)** have lower resistance than other memory
+- **[01:18](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=78s)** vendors. So if you have Heinix or if
+- **[01:20](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=80s)** these use Micron as well, you might have
+- **[01:23](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=83s)** a higher reading there.
+- **[01:26](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=86s)** I'm going to use capacitors off of a
+- **[01:28](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=88s)** 4090. I think this is a MSI
+- **[01:31](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=91s)** gaming trio or something. In this video,
+- **[01:34](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=94s)** I'm only using a soldering iron and
+- **[01:36](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=96s)** tweezers just in case you guys don't
+- **[01:39](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=99s)** have hot air stations. This would
+- **[01:40](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=100s)** definitely be easier with a hot air
+- **[01:42](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=102s)** station, but just showing that it can be
+- **[01:44](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=104s)** done with minimal tools. I'm using a
+- **[01:47](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=107s)** microscope here. It's definitely going
+- **[01:48](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=108s)** to be a lot harder if you don't have
+- **[01:50](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=110s)** one. It can definitely be done without a
+- **[01:52](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=112s)** microscope, but I'd say at least get a
+- **[01:54](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=114s)** magnifying glass. There are some digital
+- **[01:57](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=117s)** microscopes on Amazon that aren't very
+- **[01:59](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=119s)** expensive. I think under $100. If you're
+- **[02:02](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=122s)** doing lots of these upgrades on your
+- **[02:04](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=124s)** own, I'd recommend getting a microscope.
+- **[02:07](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=127s)** Even those digital ones should be fine.
+- **[02:09](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=129s)** Here are the pads where we're going to
+- **[02:11](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=131s)** be soldering the capacitors. I'm going
+- **[02:13](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=133s)** through with some flux and leaded
+- **[02:15](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=135s)** solder. The leaded solder is extremely
+- **[02:17](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=137s)** important here. lowers the melting
+- **[02:19](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=139s)** temperature and that's what I was using
+- **[02:21](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=141s)** to get those capacitors off the donor
+- **[02:23](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=143s)** board. Especially if you're new to
+- **[02:24](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=144s)** soldering, the leaded solder is going to
+- **[02:26](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=146s)** make your life much easier. I'm using a
+- **[02:28](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=148s)** rosinbased flux. This is from Blackhorse
+- **[02:31](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=151s)** Repair. It cleans really easily with
+- **[02:33](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=153s)** isopropyl alcohol. Now I'm going through
+- **[02:35](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=155s)** one by one, separating the capacitors
+- **[02:38](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=158s)** and soldering onto the board. I'm trying
+- **[02:40](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=160s)** to get them as straight as possible now,
+- **[02:42](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=162s)** but I'm going to go through after with
+- **[02:44](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=164s)** hot air to straighten them out more. I
+- **[02:46](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=166s)** don't think it really matters if they're
+- **[02:48](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=168s)** perfectly straight, but it looks better,
+- **[02:51](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=171s)** so why not? This is where the microscope
+- **[02:54](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=174s)** is really going to help you out because
+- **[02:57](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=177s)** trying to especially if you mess up like
+- **[02:59](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=179s)** I kind of am here. Clearing up those
+- **[03:02](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=182s)** messes and then the capacitors can be
+- **[03:04](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=184s)** stuck and can't see what's going on.
+- **[03:07](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=187s)** It's just 20 times easier with a
+- **[03:08](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=188s)** microscope. I'm right-handed. I'm using
+- **[03:11](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=191s)** the soldering iron in my right hand. So
+- **[03:13](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=193s)** soldering the capacitor on the left side
+- **[03:16](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=196s)** first is definitely going to be easier
+- **[03:18](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=198s)** than trying to do the right one first
+- **[03:20](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=200s)** and then reach over for the left side.
+- **[03:22](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=202s)** If you don't use flux, it's going to
+- **[03:25](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=205s)** stick to the soldering iron, stick to
+- **[03:27](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=207s)** the board, and the solder is not going
+- **[03:28](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=208s)** to flow very well. So I would try and
+- **[03:32](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=212s)** use some flux here if you can. And I'm
+- **[03:34](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=214s)** using a very cheap soldering iron. I
+- **[03:36](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=216s)** think this is like off Amazon. It's
+- **[03:38](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=218s)** pretty basic stuff. you know, your test,
+- **[03:42](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=222s)** uh, Dball, um, it's just basic stuff.
+- **[03:46](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=226s)** >> Finishing up the last data pair here,
+- **[03:48](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=228s)** and then I'm going to come in with some
+- **[03:50](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=230s)** hot air and try and straighten them all
+- **[03:51](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=231s)** out. I really don't think you have to
+- **[03:54](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=234s)** have them perfectly straight, but it
+- **[03:56](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=236s)** definitely doesn't hurt anything. Then
+- **[03:58](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=238s)** I'm going to verify all the connections
+- **[04:00](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=240s)** electrically, make sure everything's
+- **[04:02](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=242s)** connected and soldered properly. First,
+- **[04:04](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=244s)** I'm going to be measuring in diode mode
+- **[04:05](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=245s)** on the multimeter. I have one probe on
+- **[04:08](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=248s)** the ground and I'm using the other probe
+- **[04:11](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=251s)** to measure the top of the capacitor. You
+- **[04:13](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=253s)** want to measure on the top to ensure
+- **[04:15](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=255s)** it's soldered through the board to the
+- **[04:17](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=257s)** core. And then that's how you'll get the
+- **[04:18](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=258s)** voltage drop reading on the multimeter.
+- **[04:21](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=261s)** These should all be reading the same
+- **[04:23](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=263s)** voltage drop. If it says O or open line
+- **[04:26](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=266s)** when measuring, that means it's not
+- **[04:28](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=268s)** soldered properly or there's something
+- **[04:30](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=270s)** wrong with the trace or something wrong
+- **[04:32](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=272s)** with the core. You have to measure both
+- **[04:34](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=274s)** sides of the capacitor because with the
+- **[04:37](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=277s)** multimeter it's going to give you open
+- **[04:39](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=279s)** line trying to measure across with
+- **[04:41](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=281s)** continuity. Now I'm in continuity mode
+- **[04:44](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=284s)** on the multimeter. It's going to beep if
+- **[04:46](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=286s)** there's low resistance. So it should be
+- **[04:48](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=288s)** pretty much zero and I'm just tapping
+- **[04:50](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=290s)** the gold finger associated with the data
+- **[04:54](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=294s)** pair. So one's on the gold finger, one's
+- **[04:58](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=298s)** on the side of the capacitor. I didn't
+- **[05:00](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=300s)** have a compatible motherboard for this
+- **[05:01](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=301s)** card, so I wanted to make sure
+- **[05:03](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=303s)** everything was right before I put it
+- **[05:05](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=305s)** back together. You don't need a $2,000
+- **[05:08](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=308s)** soldering setup to do this. Just a
+- **[05:10](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=310s)** soldering iron, multimeter, tweezers,
+- **[05:13](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=313s)** some flux, leaded solder,
+- **[05:16](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=316s)** and ideally a microscope or magnifying
+- **[05:19](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=319s)** lens. And of course, the capacitors to
+- **[05:21](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=321s)** solder onto the board. Everything's
+- **[05:23](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=323s)** looking good. So, I'm going to get it
+- **[05:25](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=325s)** all back together here. There's three
+- **[05:27](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=327s)** NVL link slots on here. I'm not sure if
+- **[05:29](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=329s)** those are working or if that's something
+- **[05:31](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=331s)** that's yet to be unlocked in software,
+- **[05:34](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=334s)** but that would be another cool addition
+- **[05:36](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=336s)** to this. You could have bunch of these
+- **[05:39](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=339s)** hooked up together, all bridged, do some
+- **[05:41](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=341s)** training on it. And then here are some
+- **[05:43](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=343s)** benchmarks of the before and the after.
+- **[05:46](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=346s)** I'm not really into
+- **[05:49](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=349s)** local AI yet, but here it is. I'll have
+- **[05:52](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=352s)** links in the description of all the
+- **[05:54](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=354s)** tools, materials I used in this video. I
+- **[05:56](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=356s)** think this is a doable mod for almost
+- **[05:58](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=358s)** anybody. If you're worried about it, I'd
+- **[06:01](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=361s)** buy like an old 1050 or 960 or something
+- **[06:05](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=365s)** like that and practice on those
+- **[06:07](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=367s)** capacitors first. But yeah, it's pretty
+- **[06:10](https://www.youtube.com/watch?v=jUuL5SI6FKw&t=370s)** straightforward.

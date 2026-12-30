@@ -1,0 +1,233 @@
+# DDR5 Sodimm Adapters Vs Full Soldered Conversion, MAX OC
+
+- **Canal:** BlightedAgent67
+- **URL:** https://www.youtube.com/watch?v=MTYtqKFpveQ
+
+---
+
+- **[00:00](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=0s)** No vídeo de hoje, vou revisitar minha
+- **[00:03](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=3s)** conversão de SODIMM para desktop, mas
+- **[00:05](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=5s)** desta vez vou comparar diretamente os
+- **[00:08](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=8s)** adaptadores SODIMM com a soldagem deles
+- **[00:11](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=11s)** na PCB UDIMM do desktop.
+- **[00:14](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=14s)** Este será o melhor cenário possível,
+- **[00:16](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=16s)** então tenho mais Hynix A-die. Este é o
+- **[00:19](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=19s)** Hynix 5600 nestes SODIMMs da Kingston.
+- **[00:22](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=22s)** Eles têm 16 GB cada.
+- **[00:24](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=24s)** E eu tenho o conversor AliExpress de US
+- **[00:28](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=28s)** $ 7 aqui.
+- **[00:30](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=30s)** Usarei um Z790 Apex Encore com um i9
+- **[00:35](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=35s)** 13900KS.
+- **[00:38](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=38s)** No vídeo anterior, eu estava usando
+- **[00:39](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=39s)** apenas um 14900K de baixo consumo e não
+- **[00:42](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=42s)** consegui obter 8000 após a conversão.
+- **[00:45](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=45s)** Mas agora, certamente, com este
+- **[00:47](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=47s)** processador de edição especial, o
+- **[00:49](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=49s)** controlador de memória deve ser muito
+- **[00:52](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=52s)** bom e eu devo conseguir obter 8000. Vou
+- **[00:54](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=54s)** apenas encaixar nossos conversores com a
+- **[00:56](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=56s)** RAM do laptop neles.
+- **[00:59](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=59s)** Elas parecem meio feias, mas custam US $
+- **[01:01](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=61s)** 7 e você pode usar seus SODIMMs no seu
+- **[01:04](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=64s)** desktop.
+- **[01:06](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=66s)** Então, esta placa tem dois slots DIMM, o
+- **[01:09](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=69s)** que significa que será melhor para
+- **[01:11](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=71s)** overclock de memória.
+- **[01:13](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=73s)** Então, novamente, é o melhor cenário
+- **[01:15](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=75s)** possível.
+- **[01:16](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=76s)** Não tem uma saída gráfica interna na
+- **[01:18](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=78s)** placa-mãe, então tive que usar uma 1050
+- **[01:21](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=81s)** Ti.
+- **[01:22](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=82s)** E postamos imediatamente, o que é um
+- **[01:25](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=85s)** ótimo sinal.
+- **[01:27](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=87s)** Então, não há nada de errado com esses
+- **[01:28](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=88s)** conversores.
+- **[01:30](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=90s)** Então, entraremos na BIOS.
+- **[01:33](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=93s)** Começando em 5600. Então, iremos para
+- **[01:35](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=95s)** 6000, para ver se conseguimos ficar
+- **[01:37](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=97s)** estáveis lá.
+- **[01:40](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=100s)** Não sou especialista em overclock de RAM
+- **[01:42](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=102s)** , estou apenas usando o Clod para me
+- **[01:44](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=104s)** ajudar aqui.
+- **[01:46](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=106s)** Algumas configurações iniciais. Vou
+- **[01:48](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=108s)** definir o agente do sistema para 1,2 e
+- **[01:52](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=112s)** nossa voltagem VDD e VDDQ para 1,4 e, em
+- **[01:56](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=116s)** seguida, nosso transmissor e controlador
+- **[02:00](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=120s)** para 1,3 volts.
+- **[02:03](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=123s)** A maneira como o DDR5 funciona é que
+- **[02:06](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=126s)** cada kit de CPU e RAM será um pouco
+- **[02:08](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=128s)** diferente.
+- **[02:11](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=131s)** Às vezes, diminuir a voltagem pode ser
+- **[02:13](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=133s)** mais estável e aumentar a voltagem pode
+- **[02:15](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=135s)** ser mais estável ou vice-versa.
+- **[02:18](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=138s)** Então, você não pode simplesmente copiar
+- **[02:20](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=140s)** como estou fazendo.
+- **[02:23](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=143s)** Você tem que descobrir sozinho,
+- **[02:24](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=144s)** infelizmente ou felizmente.
+- **[02:27](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=147s)** Então, usarei um ventilador aqui para
+- **[02:28](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=148s)** resfriar a RAM, já que estamos usando
+- **[02:30](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=150s)** voltagens um pouco mais altas e não há
+- **[02:32](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=152s)** dissipador de calor.
+- **[02:34](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=154s)** E não usarei dissipadores de calor na
+- **[02:37](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=157s)** RAM convertida.
+- **[02:39](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=159s)** Usarei apenas a mesma configuração de
+- **[02:40](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=160s)** ventilador para que tudo fique igual.
+- **[02:42](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=162s)** Faremos nossa execução inicial em CL36 e
+- **[02:45](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=165s)** 6.000 mega transferências.
+- **[02:48](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=168s)** Do jeito que está, isso é perfeito para
+- **[02:50](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=170s)** um sistema AMD X3D porque você realmente
+- **[02:52](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=172s)** não precisa de uma RAM tão rápida.
+- **[02:54](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=174s)** Acho que ele tende a uma latência baixa
+- **[02:56](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=176s)** , então os tempos são mais apertados.
+- **[02:58](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=178s)** Chegamos a uma hora neste teste, então
+- **[03:01](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=181s)** mexi um pouco mais.
+- **[03:03](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=183s)** Na verdade, levou algumas horas e
+- **[03:06](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=186s)** chegamos a CL28 em 6.000.
+- **[03:10](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=190s)** Não foi realmente possível passar de
+- **[03:12](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=192s)** 6.000 mega transferências.
+- **[03:14](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=194s)** Então, não é grande coisa.
+- **[03:17](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=197s)** Isso seria mais como se você tivesse que
+- **[03:20](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=200s)** fazer ou meio que perfeito para um
+- **[03:22](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=202s)** sistema X3D.
+- **[03:24](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=204s)** CL28 é muito, muito bom.
+- **[03:27](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=207s)** Mas, novamente, este é o melhor cenário
+- **[03:29](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=209s)** possível com a placa de dois DIM e um
+- **[03:31](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=211s)** controlador de memória aparentemente bom
+- **[03:33](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=213s)** no meu i9.
+- **[03:35](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=215s)** Só durou uma hora e meia porque não
+- **[03:37](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=217s)** tenho tempo infinito. Este vídeo já
+- **[03:39](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=219s)** levou um pouco mais de dois dias para
+- **[03:41](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=221s)** ser feito.
+- **[03:42](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=222s)** Não consegui passar de 6.000 mega
+- **[03:43](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=223s)** transferências. Chegamos até CL28. Então
+- **[03:47](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=227s)** , agora é hora de fazer a conversão.
+- **[03:49](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=229s)** Vou desmontar minha bancada de teste.
+- **[03:51](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=231s)** Fiz tudo de uma vez.
+- **[03:53](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=233s)** Demorou um pouco menos de duas horas com
+- **[03:56](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=236s)** testes para ter certeza de que estava
+- **[03:58](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=238s)** funcionando.
+- **[04:01](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=241s)** Então, vou começar limpando meu tapete
+- **[04:03](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=243s)** aqui.
+- **[04:04](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=244s)** Está um pouco sujo.
+- **[04:06](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=246s)** E então preparar as placas, tirar os
+- **[04:08](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=248s)** adesivos para que não derreta.
+- **[04:10](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=250s)** Preciso colocar fluxo sob todos os chips
+- **[04:12](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=252s)** .
+- **[04:14](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=254s)** E quando o pré-aquecedor estiver ligado
+- **[04:15](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=255s)** , vou derretê-lo com o pré-aquecedor.
+- **[04:17](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=257s)** Acho que chegou a 240 graus Celsius.
+- **[04:20](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=260s)** A solda sem chumbo deve derreter em
+- **[04:23](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=263s)** torno de 210 a 230 graus Celsius, algo
+- **[04:26](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=266s)** em torno disso.
+- **[04:29](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=269s)** Tenho que limpar todos os chips, remover
+- **[04:30](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=270s)** todos os resíduos de fluxo e todas as
+- **[04:32](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=272s)** saliências de solda bem planas.
+- **[04:34](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=274s)** E estou usando um gabarito de reballing
+- **[04:37](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=277s)** para reballing um chip de cada vez com
+- **[04:39](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=279s)** bolas de solda com chumbo de 0,45 mm.
+- **[04:42](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=282s)** Usar solda com chumbo é muito mais fácil
+- **[04:45](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=285s)** de trabalhar. Ela derrete em uma
+- **[04:46](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=286s)** temperatura mais baixa e, assim, você
+- **[04:48](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=288s)** submete os chips a menos calor.
+- **[04:51](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=291s)** Então, isso levou cerca de um minuto por
+- **[04:54](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=294s)** chip e, em seguida, cerca de 30 segundos
+- **[04:57](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=297s)** para cada refluxo.
+- **[05:00](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=300s)** O vídeo foi acelerado em cerca de 50x a
+- **[05:02](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=302s)** velocidade.
+- **[05:04](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=304s)** Então, não precisa ficar sentado aí
+- **[05:06](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=306s)** assistindo a um lapso de tempo de 2
+- **[05:08](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=308s)** horas disso.
+- **[05:10](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=310s)** Vou soldar as almofadas na PCB de forma
+- **[05:12](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=312s)** plana.
+- **[05:14](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=314s)** Isso tornará mais fácil centralizar cada
+- **[05:16](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=316s)** chip porque não há marcações na placa.
+- **[05:18](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=318s)** Você só precisa olhar.
+- **[05:20](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=320s)** Estou usando ar quente e uma pinça
+- **[05:22](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=322s)** normal para trocar o chip SPD ou o chip
+- **[05:25](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=325s)** BIOS daquele SODIMM para o nosso stick
+- **[05:28](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=328s)** UDIMM.
+- **[05:30](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=330s)** Em seguida, usei um pincel para achatar
+- **[05:32](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=332s)** e aplicar uniformemente todo o fluxo em
+- **[05:34](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=334s)** cada chip.
+- **[05:36](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=336s)** Em seguida, usei ar quente e bati com o
+- **[05:39](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=339s)** palito de dente.
+- **[05:40](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=340s)** No meu vídeo anterior sobre isso, eu dei
+- **[05:42](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=342s)** muito mais detalhes sobre esse processo
+- **[05:44](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=344s)** , então você pode conferir se ainda não
+- **[05:46](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=346s)** viu.
+- **[05:48](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=348s)** E eu errei neste segundo stick, mas não
+- **[05:50](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=350s)** houve curto-circuito.
+- **[05:53](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=353s)** Eu meio que bati no chip e ele pousou
+- **[05:55](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=355s)** nos pinos dourados.
+- **[05:56](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=356s)** Então, há um pouco de solda nos pinos.
+- **[05:59](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=359s)** Mas está tudo bem, exceto pelo fato de
+- **[06:01](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=361s)** que um dos sticks estava ruim, mas não
+- **[06:03](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=363s)** foi aquele em que eu errei.
+- **[06:06](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=366s)** Fui em frente e refiz o fluxo de cada
+- **[06:08](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=368s)** chip
+- **[06:11](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=371s)** e medi se havia curto-circuito, o que
+- **[06:14](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=374s)** não temos, e deu certo. Então está tudo
+- **[06:17](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=377s)** bem.
+- **[06:19](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=379s)** Então sim, isso levou cerca de uma hora
+- **[06:21](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=381s)** e 45 minutos, eu acho, mesmo com o erro
+- **[06:22](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=382s)** e os testes.
+- **[06:24](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=384s)** Acho que cometi dois erros.
+- **[06:26](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=386s)** Então não é tão ruim assim.
+- **[06:29](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=389s)** Definitivamente as coisas demoram mais
+- **[06:30](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=390s)** do que isso.
+- **[06:32](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=392s)** Vamos em frente e reformulamos nossa
+- **[06:34](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=394s)** BIOS aqui.
+- **[06:35](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=395s)** Vamos definir uma voltagem mais alta. Às
+- **[06:37](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=397s)** vezes, é preciso habilitar o modo de
+- **[06:39](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=399s)** alta voltagem.
+- **[06:40](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=400s)** Coloque 1,45 para ambos e 1,25 no agente
+- **[06:44](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=404s)** do sistema e coloque 1,25 no controlador
+- **[06:48](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=408s)** de memória e veja se conseguimos nossos
+- **[06:52](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=412s)** 8.000.
+- **[06:54](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=414s)** Não conseguimos no primeiro vídeo, mas é
+- **[06:56](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=416s)** melhor conseguirmos hoje.
+- **[06:59](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=419s)** Tudo bem.
+- **[07:01](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=421s)** Realmente, realmente, realmente tentei,
+- **[07:04](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=424s)** mexi em tantas voltagens, mas não
+- **[07:07](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=427s)** consegui obter CL 38. Não sei.
+- **[07:10](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=430s)** Acho que isso nem importa para sistemas
+- **[07:12](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=432s)** Intel.
+- **[07:14](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=434s)** Hum, mas de qualquer forma, mantivemos
+- **[07:16](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=436s)** nossos 8.000 estáveis por uma hora e
+- **[07:18](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=438s)** meia em CL 40. Você pode ver os tempos
+- **[07:21](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=441s)** no CPU-Z.
+- **[07:24](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=444s)** E eu considero isso um sucesso.
+- **[07:27](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=447s)** O que vocês acham disso?
+- **[07:29](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=449s)** Vocês fariam a conversão completa para
+- **[07:31](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=451s)** desktop? A RAM rápida é só uma farsa?
+- **[07:34](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=454s)** Vocês são todos da AMD? Acho que a
+- **[07:36](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=456s)** maioria das pessoas já usa DDR5.
+- **[07:38](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=458s)** Poderiam simplesmente fazer as
+- **[07:39](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=459s)** conversões de sódio, especialmente por
+- **[07:41](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=461s)** serem baratas e rápidas. Mas deixem-me
+- **[07:43](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=463s)** saber nos comentários o que vocês acham
+- **[07:45](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=465s)** .
+- **[07:45](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=465s)** Aqui estão dois kits comparáveis que
+- **[07:47](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=467s)** acabei de encontrar na Amazon.
+- **[07:49](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=469s)** Sei que são preços absolutamente
+- **[07:52](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=472s)** absurdos.
+- **[07:53](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=473s)** E não sei quem está comprando isso. Quer
+- **[07:56](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=476s)** dizer, se você tiver que comprar, você
+- **[07:57](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=477s)** tem que comprar.
+- **[07:58](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=478s)** Não pode ficar bravo com os preços. O
+- **[08:00](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=480s)** que você vai fazer a respeito? Você vai
+- **[08:02](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=482s)** escrever um e-mail para eles, baixar os
+- **[08:04](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=484s)** preços, escrever para SK Hynix e Samsung
+- **[08:05](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=485s)** ?
+- **[08:07](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=487s)** Mas eu só quero mostrar maneiras de usar
+- **[08:09](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=489s)** o que você tem ou se você encontrar uma
+- **[08:12](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=492s)** boa oferta em algum laptop DDR 5 ou se
+- **[08:14](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=494s)** você souber como fazer alguma soldagem
+- **[08:17](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=497s)** BGA, você pode fazer a conversão
+- **[08:19](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=499s)** completa para um pendrive normal de
+- **[08:21](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=501s)** desktop.
+- **[08:22](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=502s)** Vocês querem ver um vídeo DDR 4 em
+- **[08:24](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=504s)** seguida, no mesmo formato? Deixem-me
+- **[08:26](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=506s)** saber nos comentários. Não deixem de
+- **[08:28](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=508s)** curtir e se inscrever para não perder o
+- **[08:29](https://www.youtube.com/watch?v=MTYtqKFpveQ&t=509s)** próximo.

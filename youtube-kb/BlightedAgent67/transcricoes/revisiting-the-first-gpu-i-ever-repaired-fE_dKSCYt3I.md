@@ -1,0 +1,206 @@
+# Revisiting The First GPU I Ever Repaired
+
+- **Canal:** BlightedAgent67
+- **URL:** https://www.youtube.com/watch?v=fE_dKSCYt3I
+
+---
+
+- **[00:00](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=0s)** Vou revisitar a primeira GPU que eu já
+- **[00:02](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=2s)** consertei.
+- **[00:04](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=4s)** Comprei esta 3080 em janeiro de 2025.
+- **[00:08](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=8s)** Custou apenas 100 dólares.
+- **[00:10](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=10s)** Eu a consertei e vendi para o meu amigo
+- **[00:12](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=12s)** por 120. O RGB na parte frontal é apenas
+- **[00:15](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=15s)** R, apenas vermelho. Há um monte de fios
+- **[00:17](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=17s)** colados com fita na lateral. Isso porque
+- **[00:19](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=19s)** as ventoinhas não giram sem 12 volts
+- **[00:21](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=21s)** externos da placa-mãe. Rodando o FurMark
+- **[00:23](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=23s)** , você pode ver que acabamos de começar
+- **[00:25](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=25s)** e nossas temperaturas estão horríveis.
+- **[00:27](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=27s)** Temos um delta de 20 ° no núcleo. Delta
+- **[00:29](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=29s)** é apenas a diferença entre a média e o
+- **[00:31](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=31s)** ponto mais quente. Agora rodando o
+- **[00:33](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=33s)** FurMark, nossa memória está chegando a
+- **[00:35](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=35s)** 110 ° C. Tenho quase certeza de que isso
+- **[00:36](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=36s)** significa que está com thermal
+- **[00:38](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=38s)** throttling. Vou rodar o Superposition
+- **[00:40](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=40s)** rapidinho apenas para ter uma base de
+- **[00:42](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=42s)** antes e depois. Obviamente, vou trocar a
+- **[00:44](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=44s)** pasta térmica. Consegui 13.000 pontos.
+- **[00:47](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=47s)** Acho que isso está abaixo da média para
+- **[00:49](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=49s)** uma 3080 nesta configuração. Apenas
+- **[00:51](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=51s)** verificando nossas temperaturas. Elas
+- **[00:53](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=53s)** estão todas horrendas. Em uma GPU Nvidia
+- **[00:55](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=55s)** , se você vir um delta superior a 15 °
+- **[00:58](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=58s)** da média do núcleo para o hotspot, algo
+- **[01:00](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=60s)** está errado com sua pasta térmica.
+- **[01:03](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=63s)** E neste caso, quase toda a pasta térmica
+- **[01:06](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=66s)** vazou e há muito pouca sobrando no die.
+- **[01:10](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=70s)** Fui eu quem fez isso quase dois anos
+- **[01:12](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=72s)** atrás, na verdade.
+- **[01:14](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=74s)** Precisamos, no mínimo, trocar a pasta
+- **[01:16](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=76s)** térmica. O problema com o sensor de
+- **[01:18](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=78s)** hotspot, devido a tanto vazamento, é que
+- **[01:21](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=81s)** o hotspot real pode ser muito maior do
+- **[01:24](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=84s)** que a leitura atual indica.
+- **[01:26](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=86s)** Esta placa travava sempre que rodava um
+- **[01:29](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=89s)** jogo exigente, ou até um jogo leve após
+- **[01:31](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=91s)** algum tempo, e suspeito que esse seja o
+- **[01:33](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=93s)** motivo.
+- **[01:35](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=95s)** Olhando para a parte que eu realmente
+- **[01:36](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=96s)** consertei, você pode ver um capacitor
+- **[01:38](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=98s)** com aparência estranha ali.
+- **[01:40](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=100s)** Esses eram dois capacitores de filtragem
+- **[01:42](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=102s)** nos nossos 12 volts, e eles na verdade
+- **[01:44](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=104s)** não precisam estar lá para esta placa
+- **[01:45](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=105s)** funcionar.
+- **[01:47](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=107s)** E eles nem estão mais soldados, porque
+- **[01:49](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=109s)** acho que usei solda sem chumbo apenas
+- **[01:51](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=111s)** com um ferro de solda, o que, se você
+- **[01:53](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=113s)** tentou, é muito difícil de fazer em uma
+- **[01:55](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=115s)** placa de GPU.
+- **[01:57](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=117s)** Este resistor era a falha real. Então
+- **[01:59](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=119s)** sim, foi um conserto de apenas um
+- **[02:01](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=121s)** resistor. Isso foi muito incrível para
+- **[02:03](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=123s)** um iniciante. Este resistor leva 12
+- **[02:05](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=125s)** volts para o nosso conversor buck PCIe,
+- **[02:09](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=129s)** e sem isso, perdemos energia e a placa
+- **[02:12](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=132s)** não é detectada. Eu decidi remover
+- **[02:14](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=134s)** aqueles capacitores. Eles não estavam
+- **[02:16](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=136s)** fazendo nada de qualquer forma. Vou
+- **[02:17](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=137s)** retocar o nosso resistor. Este é apenas
+- **[02:19](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=139s)** um resistor de zero ohm. Pensando bem,
+- **[02:21](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=141s)** eu poderia ter apenas feito uma ponte
+- **[02:23](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=143s)** com solda, teria feito a mesma coisa.
+- **[02:24](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=144s)** Limpar tudo.
+- **[02:26](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=146s)** Como você pode ver, a placa corroeu essa
+- **[02:29](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=149s)** trilha de 12 volts, e é por isso que não
+- **[02:31](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=151s)** temos 12 volts em nossas ventoinhas.
+- **[02:34](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=154s)** Então, eu soldei todos os conectores das
+- **[02:37](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=157s)** ventoinhas juntos, basicamente. Todos os
+- **[02:40](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=160s)** pinos de 12 volts, de terra e de PWM
+- **[02:42](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=162s)** estavam juntos. O pino do tacômetro eu
+- **[02:44](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=164s)** simplesmente deixei quieto.
+- **[02:47](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=167s)** Eu soldei o terra e os 12 volts a um fio
+- **[02:49](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=169s)** cortado de uma ventoinha que tinha um
+- **[02:51](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=171s)** conector na ponta, então ele ligava
+- **[02:53](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=173s)** direto na placa-mãe, e os outros dois
+- **[02:55](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=175s)** iam para a placa de vídeo.
+- **[02:58](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=178s)** Então, como você pode ver, aqui está uma
+- **[03:00](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=180s)** visão de uma placa similar. Não tenho
+- **[03:01](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=181s)** uma visão exata da placa, então você tem
+- **[03:03](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=183s)** que encontrar uma que se pareça com ela
+- **[03:05](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=185s)** . E ao clicar nos 12 volts, estou
+- **[03:07](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=187s)** rastreando até a parte de trás da placa
+- **[03:09](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=189s)** , que vai para um indutor, que vai para
+- **[03:12](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=192s)** um resistor de derivação, que vai para o
+- **[03:14](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=194s)** slot de 12 volts.
+- **[03:17](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=197s)** Ao medir do terra até o nosso pino de 12
+- **[03:19](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=199s)** volts, não há nada.
+- **[03:21](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=201s)** Ao medir no slot, também não há nada. Ao
+- **[03:24](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=204s)** medi-los juntos, temos continuidade. E
+- **[03:27](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=207s)** ao ligar a placa, temos estranhos 6
+- **[03:29](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=209s)** volts, 5 volts, e isso vai caindo. E
+- **[03:32](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=212s)** então, sempre que você tenta conectar as
+- **[03:33](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=213s)** ventoinhas, a voltagem cai para zero.
+- **[03:35](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=215s)** Então sim, você pode ver em ambos que há
+- **[03:37](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=217s)** apenas uma voltagem estranha oscilando.
+- **[03:40](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=220s)** E meu plano é passar um fio até aqui,
+- **[03:42](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=222s)** porque isso se conecta direto ao nosso
+- **[03:45](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=225s)** conector de oito pinos. Assim, devemos
+- **[03:47](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=227s)** ter nossos 12 volts no conector da
+- **[03:49](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=229s)** ventoinha, como eu deveria ter feito
+- **[03:51](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=231s)** originalmente, mas eu mal sabia o que
+- **[03:53](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=233s)** estava fazendo. É um milagre eu ter
+- **[03:55](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=235s)** conseguido consertar aquele primeiro.
+- **[03:57](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=237s)** Claro, eu não apertei o gravar, mas aqui
+- **[03:59](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=239s)** está um fio soldado. Bem autoexplicativo
+- **[04:02](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=242s)** . Muita gente consegue fazer isso. Limpe
+- **[04:04](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=244s)** com um pouco de álcool. E agora devemos
+- **[04:06](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=246s)** ter nosso problema das ventoinhas
+- **[04:08](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=248s)** resolvido. Então não precisamos de
+- **[04:10](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=250s)** nenhum fio estranho preso com fita
+- **[04:11](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=251s)** isolante. Mas aquilo aguentou por 2 anos
+- **[04:14](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=254s)** até a pasta térmica ressecar. Na verdade
+- **[04:17](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=257s)** , é só que eu não sabia como aplicar
+- **[04:19](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=259s)** pasta térmica há 2 anos. Esse foi o
+- **[04:21](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=261s)** único problema real com isso. Acho que
+- **[04:23](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=263s)** estamos bem agora. Ligue a energia.
+- **[04:25](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=265s)** Preciso medir o terceiro pino. Temos
+- **[04:27](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=267s)** nossos 12 volts ali. E no da esquerda,
+- **[04:30](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=270s)** também 12 volts. Então devemos estar
+- **[04:32](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=272s)** prontos para conectar algumas ventoinhas
+- **[04:33](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=273s)** . Preciso trocar essas ventoinhas porque
+- **[04:35](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=275s)** elas estão todas soldadas juntas e
+- **[04:36](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=276s)** praticamente destruídas. Então coloquei
+- **[04:39](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=279s)** ventoinhas novas e elas estão girando.
+- **[04:42](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=282s)** Então, as ventoinhas estão consertadas.
+- **[04:43](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=283s)** Agora só preciso refazer a pasta térmica
+- **[04:45](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=285s)** . Não vou trocar todos os thermal pads
+- **[04:47](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=287s)** porque vou cortar isto e fazer um
+- **[04:49](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=289s)** upgrade para 20 gigabytes em outra placa
+- **[04:51](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=291s)** . Comprei esta 3080 junto com outras
+- **[04:54](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=294s)** três 3090s. Todas tinham exatamente o
+- **[04:56](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=296s)** mesmo problema, aquele mesmo resistor
+- **[04:58](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=298s)** que queimou. Aquilo foi só um caso
+- **[05:00](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=300s)** isolado. Eu não achava que entraria de
+- **[05:02](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=302s)** fato no conserto de GPUs. Eu tive sorte
+- **[05:04](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=304s)** . Eram apenas alguns resistores. E então
+- **[05:06](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=306s)** , acho que em maio, começo de maio de
+- **[05:09](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=309s)** 2025, comprei mais GPUs, um monte de
+- **[05:12](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=312s)** 3060 Tis, e foi aí que começou. Então,
+- **[05:16](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=316s)** estou nisso há pouco mais de um ano e
+- **[05:19](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=319s)** meio. Definitivamente tive sorte de
+- **[05:21](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=321s)** principiante com essas quatro primeiras
+- **[05:22](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=322s)** placas que comprei, porque consegui
+- **[05:24](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=324s)** consertar todas apenas com um ferro de
+- **[05:26](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=326s)** solda.
+- **[05:27](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=327s)** Foi uma sensação incrível, transformar
+- **[05:29](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=329s)** lixo literalmente em uma GPU fantástica
+- **[05:31](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=331s)** .
+- **[05:33](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=333s)** Então, quando aquelas seis 3060 Tis
+- **[05:35](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=335s)** chegaram, eu fui destruído.
+- **[05:38](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=338s)** Matei duas ao causar um curto com a
+- **[05:41](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=341s)** ponta do multímetro, um capacitor de 12
+- **[05:44](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=344s)** volts com o de 1,8 volt. Fiz isso em
+- **[05:46](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=346s)** duas ocasiões diferentes, em duas placas
+- **[05:48](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=348s)** distintas.
+- **[05:50](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=350s)** E depois matei outra ao remover o núcleo
+- **[05:53](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=353s)** .
+- **[05:54](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=354s)** Um núcleo estava morto. O riser de
+- **[05:56](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=356s)** mineração foi inserido ao contrário nela
+- **[05:58](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=358s)** . Foi quando as duas primeiras linhas de
+- **[06:01](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=361s)** dados abriram. Ambas marcam OL. E então
+- **[06:03](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=363s)** consegui consertar duas. Levou muito
+- **[06:06](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=366s)** tempo. Uma estava com um chip de memória
+- **[06:08](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=368s)** ruim, com trilhas arrancadas por baixo,
+- **[06:10](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=370s)** então eu o substituí. E na outra,
+- **[06:12](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=372s)** troquei um diodo porque estava corroído
+- **[06:15](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=375s)** , o que impedia a ativação de 1,8 volt.
+- **[06:18](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=378s)** Todas as placas em que trabalhei até
+- **[06:21](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=381s)** aquele ponto eram de mineração que
+- **[06:23](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=383s)** deviam estar em um galpão úmido, porque
+- **[06:25](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=385s)** estavam muito corroídas.
+- **[06:28](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=388s)** Então, estavam sujas. Havia componentes
+- **[06:30](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=390s)** simplesmente caindo de algumas delas.
+- **[06:32](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=392s)** Tipo, aquilo foi um reparo em modo
+- **[06:34](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=394s)** pesadelo.
+- **[06:35](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=395s)** E eu estava apenas começando, então
+- **[06:37](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=397s)** talvez não compre placas corroídas se
+- **[06:39](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=399s)** você for um iniciante.
+- **[06:42](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=402s)** Se eu estivesse começando de novo,
+- **[06:43](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=403s)** compraria placas por menos de 50 dólares
+- **[06:45](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=405s)** que estivessem em boas condições, para
+- **[06:47](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=407s)** não ter que lidar com corrosão ou coisas
+- **[06:49](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=409s)** do tipo.
+- **[06:51](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=411s)** Eu ficaria longe da série 30, porque
+- **[06:54](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=414s)** elas não são baratas agora.
+- **[06:57](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=417s)** Então, talvez a série 20 e a série 10.
+- **[07:00](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=420s)** Me digam se vocês aprenderam algo neste
+- **[07:02](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=422s)** vídeo. Não se esqueçam de curtir e se
+- **[07:03](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=423s)** inscrever, se ainda não o fizeram. Além
+- **[07:05](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=425s)** disso, confiram minhas ferramentas na
+- **[07:07](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=427s)** descrição.
+- **[07:08](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=428s)** Esses são links de afiliado, então, se
+- **[07:10](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=430s)** os usarem, estarão me apoiando. Isso é
+- **[07:11](https://www.youtube.com/watch?v=fE_dKSCYt3I&t=431s)** tudo por hoje. Vejo vocês no próximo.

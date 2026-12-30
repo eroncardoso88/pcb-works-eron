@@ -1,0 +1,242 @@
+# I Paid $660 for a Dead RTX 3090. Did I Just Lose Money? — Soldering Up Challenge S1E8
+
+- **Canal:** BlightedAgent67
+- **URL:** https://www.youtube.com/watch?v=1qKNBOjy6QA
+
+---
+
+- **[00:00](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=0s)** Começando o episódio oito do nosso
+- **[00:02](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=2s)** desafio de soldagem. Peguei esta Asus
+- **[00:05](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=5s)** Strix 3090 no eBay por 660 dólares.
+- **[00:08](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=8s)** Ainda lacrada de fábrica. É um sinal
+- **[00:11](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=11s)** muito bom. Depois de vender a 3090 do
+- **[00:13](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=13s)** último vídeo, agora temos 1.100 dólares
+- **[00:16](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=16s)** após esta. Fazendo algumas medições aqui
+- **[00:19](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=19s)** .
+- **[00:20](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=20s)** Estamos bem. O núcleo provavelmente está
+- **[00:23](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=23s)** vivo, já que a memória de 1.8 e o pecs
+- **[00:26](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=26s)** não estão em curto.
+- **[00:28](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=28s)** Fazendo nossas medições de 12 volts, 5
+- **[00:31](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=31s)** volts, 5 volts, tudo parece bom. 12
+- **[00:34](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=34s)** volts do slot, junto com 3.3, também
+- **[00:37](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=37s)** estão bons. Então estamos com boas
+- **[00:40](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=40s)** perspectivas para um conserto.
+- **[00:42](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=42s)** O problema original não foi detectado, o
+- **[00:45](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=45s)** que provavelmente significa que falta
+- **[00:47](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=47s)** uma voltagem na placa.
+- **[00:49](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=49s)** No momento, apenas esses controladores
+- **[00:51](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=51s)** estão aquecendo.
+- **[00:53](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=53s)** Então nada muito louco. Eles não estão
+- **[00:56](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=56s)** superaquecendo nem nada. Os VRMs não
+- **[00:58](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=58s)** estão aquecendo, então não estão ligados
+- **[01:00](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=60s)** . Precisamos ver qual é a voltagem que
+- **[01:02](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=62s)** está faltando.
+- **[01:04](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=64s)** Temos cinco e cinco
+- **[01:07](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=67s)** e temos 1.8.
+- **[01:10](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=70s)** Então não temos núcleo ou MSVDD.
+- **[01:13](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=73s)** Não teremos NVVDD.
+- **[01:16](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=76s)** Há 12 volts vindo do slot. Não teremos
+- **[01:19](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=79s)** pecs nem memória também.
+- **[01:23](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=83s)** Aquele resistor parece um pouco estranho
+- **[01:25](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=85s)** perto daquele pino central. Apenas
+- **[01:27](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=87s)** garantindo que estamos recebendo todos
+- **[01:29](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=89s)** os nossos 12, o que estamos.
+- **[01:32](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=92s)** Muito interessante. Certo, então aquele
+- **[01:35](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=95s)** parece ter explodido.
+- **[01:37](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=97s)** Como se tivesse estourado, mas não temos
+- **[01:40](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=100s)** um curto, o que é estranho. Tínhamos 12
+- **[01:42](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=102s)** volts passando por aqui, então isso não
+- **[01:44](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=104s)** está queimado. Estes são os resistores
+- **[01:47](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=107s)** shunt. É assim que a placa mede quanta
+- **[01:50](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=110s)** corrente está consumindo, mede a
+- **[01:52](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=112s)** potência.
+- **[01:54](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=114s)** E olhando na parte de trás, temos outro
+- **[01:57](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=117s)** explodido.
+- **[01:58](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=118s)** É a primeira vez que vejo esses
+- **[02:00](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=120s)** resistores shunt explodirem assim.
+- **[02:03](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=123s)** Acho que eles podem ser um fusível.
+- **[02:05](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=125s)** Qualquer coisa pode ser um fusível se
+- **[02:07](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=127s)** algo der errado o suficiente. Então sim
+- **[02:09](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=129s)** , isso explodiu completamente.
+- **[02:13](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=133s)** Resistores falham em aberto, então estou
+- **[02:15](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=135s)** supondo que em um dos lados deste
+- **[02:17](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=137s)** resistor temos um curto para o terra.
+- **[02:20](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=140s)** Então temos um curto de 12 V que não
+- **[02:22](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=142s)** conseguimos ver inicialmente. Apenas
+- **[02:24](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=144s)** fazendo uma pequena inspeção visual dos
+- **[02:27](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=147s)** nossos MOSFETs. Estou procurando por
+- **[02:29](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=149s)** algo óbvio, como esferas de solda que
+- **[02:31](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=151s)** foram espremidas debaixo por causa do
+- **[02:33](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=153s)** MOSFET ficando super quente. E eu estava
+- **[02:35](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=155s)** assumindo que haveria um buraco na placa
+- **[02:37](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=157s)** por causa da quantidade de corrente que
+- **[02:39](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=159s)** estava drenando. E explodiu um, quase
+- **[02:42](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=162s)** dois resistores shunt. Verificando os
+- **[02:45](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=165s)** cantos do núcleo. Eles parecem bons.
+- **[02:48](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=168s)** Medindo novamente naquele resistor. Você
+- **[02:51](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=171s)** pode ver, meio que fora da tela, que não
+- **[02:54](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=174s)** estamos medindo um curto. Então este
+- **[02:56](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=176s)** lado daquele resistor shunt não está em
+- **[02:59](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=179s)** curto.
+- **[03:00](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=180s)** O mesmo com este lado do que explodiu.
+- **[03:03](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=183s)** Mas, no outro lado, estamos medindo um
+- **[03:06](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=186s)** curto direto para o terra. Então, esse
+- **[03:08](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=188s)** lado está em curto, mas era um circuito
+- **[03:10](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=190s)** aberto. Por isso não conseguíamos medir
+- **[03:13](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=193s)** o curto a partir do pino de oito.
+- **[03:14](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=194s)** Coloquei uma gota de solda aqui para
+- **[03:16](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=196s)** fechar esse resistor. Agora, deveríamos
+- **[03:18](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=198s)** estar lendo um curto a partir do pino de
+- **[03:21](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=201s)** oito. E então, vou usar minha fonte de
+- **[03:23](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=203s)** bancada com um pino de oito conectado e
+- **[03:26](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=206s)** injetar um pouco de tensão.
+- **[03:29](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=209s)** Também vou colocar o MSVDD em curto com
+- **[03:32](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=212s)** o terra usando este fio, para que seja
+- **[03:34](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=214s)** mais fácil ver qual fase está
+- **[03:36](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=216s)** esquentando e a tensão não vaze para o
+- **[03:39](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=219s)** núcleo.
+- **[03:40](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=220s)** Estou assumindo que será um curto direto
+- **[03:43](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=223s)** para o terra por causa do resistor shunt
+- **[03:45](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=225s)** explodido. Então, aqui você está medindo
+- **[03:48](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=228s)** no VRM. Estamos obtendo 70 mV, mas
+- **[03:51](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=231s)** medindo no resistor, você pode ver que
+- **[03:54](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=234s)** estamos em 0,2 V. E esqueci quantos
+- **[03:56](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=236s)** amperes estávamos consumindo. O núcleo
+- **[03:59](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=239s)** não está esquentando, mas este MOSFET
+- **[04:01](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=241s)** está. Acho que é o segundo da esquerda
+- **[04:03](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=243s)** para a direita, na parte de baixo. Então
+- **[04:06](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=246s)** , vou remover esse fio e limpar tudo. E
+- **[04:08](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=248s)** então preciso substituir esse MOSFET.
+- **[04:11](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=251s)** É o segundo de baixo para cima. Isso
+- **[04:14](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=254s)** está na fase do MSVDD. Então, a placa
+- **[04:17](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=257s)** está um pouco pré-aquecida. Vou usar o
+- **[04:19](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=259s)** ar quente para retirar o antigo.
+- **[04:22](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=262s)** Surpreendentemente, ele não está soldado
+- **[04:24](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=264s)** à placa. É quase um milagre.
+- **[04:28](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=268s)** E colocar o novo no lugar.
+- **[04:32](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=272s)** E pressioná-lo com a pinça.
+- **[04:35](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=275s)** E então, com a placa quente, vou remover
+- **[04:37](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=277s)** este resistor shunt queimado. Mesmo que
+- **[04:40](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=280s)** não tenha explodido completamente, ainda
+- **[04:42](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=282s)** quero removê-lo. O valor pode ter mudado
+- **[04:45](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=285s)** agora. E isso não ajudaria no nosso
+- **[04:47](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=287s)** monitoramento de energia.
+- **[04:50](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=290s)** Colocar um usado, mas em bom estado.
+- **[04:54](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=294s)** E preciso limpar isso sob o microscópio
+- **[04:57](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=297s)** .
+- **[04:58](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=298s)** Limpar esses pinos com o ferro de solda
+- **[05:01](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=301s)** .
+- **[05:02](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=302s)** Parece estar tudo bem por lá. E
+- **[05:04](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=304s)** precisamos resolver isto, é claro. Isso
+- **[05:07](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=307s)** aqui está completamente explodido. Vou
+- **[05:09](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=309s)** substituir por um resistor shunt de 5
+- **[05:11](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=311s)** miliohms. Era esse que estava aqui. Não
+- **[05:14](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=314s)** faço modificações de shunt em placas que
+- **[05:17](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=317s)** estou tentando vender. Eu só faria isso
+- **[05:19](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=319s)** nas minhas placas que estou disposto a
+- **[05:21](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=321s)** arriscar.
+- **[05:23](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=323s)** O núcleo ainda está quente. Amanhã
+- **[05:26](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=326s)** estaremos com apenas 200 ohms em 1,8.
+- **[05:29](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=329s)** Limpar tudo um pouco. Agora preciso
+- **[05:31](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=331s)** verificar se essa fase está funcionando
+- **[05:33](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=333s)** corretamente usando minha fonte de
+- **[05:35](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=335s)** bancada e um osciloscópio. Não estamos
+- **[05:37](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=337s)** recebendo um PWM daqueles dois de baixo
+- **[05:39](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=339s)** . Então, esse é nosso recurso de
+- **[05:41](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=341s)** economia de energia nessas placas ASUS
+- **[05:43](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=343s)** Strix. Não sei quanta energia estamos
+- **[05:46](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=346s)** economizando, mas temos todas as nossas
+- **[05:48](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=348s)** tensões. Preciso conectá-la a um PC para
+- **[05:50](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=350s)** realmente testar as fases. Como podem
+- **[05:52](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=352s)** ver, esses três PWMs inferiores são
+- **[05:54](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=354s)** iguais. Aquele quarto era da memória. É
+- **[05:57](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=357s)** por isso que ele era um pouco mais largo
+- **[05:59](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=359s)** . A câmera térmica está tudo certo. E
+- **[06:02](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=362s)** temos imagem. Não consigo acreditar
+- **[06:05](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=365s)** nisso. Tudo está aparecendo. O driver
+- **[06:08](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=368s)** está carregado. Tudo parece bom. Todo o
+- **[06:11](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=371s)** monitoramento de energia parece bom. Vou
+- **[06:14](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=374s)** rodar o Heaven por um instante aqui.
+- **[06:17](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=377s)** Nada piscando imediatamente. Está
+- **[06:20](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=380s)** superaquecendo.
+- **[06:22](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=382s)** Então vamos desligar, limpar tudo,
+- **[06:24](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=384s)** colocar novos thermal pads e aplicar uma
+- **[06:27](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=387s)** folha PTM no núcleo.
+- **[06:29](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=389s)** Gosto de colocar folhas PTM nas 3090, ou
+- **[06:33](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=393s)** especialmente em qualquer coisa com três
+- **[06:36](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=396s)** pinos de energia acima de 375 TDP. Não
+- **[06:39](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=399s)** preciso me preocupar com o escoamento da
+- **[06:41](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=401s)** pasta térmica. Então cortei uma folha
+- **[06:44](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=404s)** nova usando um núcleo queimado que eu
+- **[06:46](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=406s)** tenho.
+- **[06:47](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=407s)** Acertei o tamanho. Parafusar mil
+- **[06:49](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=409s)** parafusos de volta.
+- **[06:52](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=412s)** E estamos prontos para testar. Tinha
+- **[06:55](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=415s)** umas películas na parte da frente. Eu
+- **[06:57](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=417s)** sempre gosto de remover essas películas
+- **[07:00](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=420s)** . Está novinha em folha de novo.
+- **[07:02](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=422s)** Enfim, estamos no PC conectados ao slot
+- **[07:06](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=426s)** X16. Rodando um pouco de FurMark. Acho
+- **[07:08](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=428s)** que já fiz um pouco de teste de estresse
+- **[07:11](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=431s)** para a folha PTM.
+- **[07:13](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=433s)** Então tudo parece bom por lá. Vou pegar
+- **[07:16](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=436s)** nossos monitores.
+- **[07:18](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=438s)** E parece que conseguimos um conserto. Um
+- **[07:20](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=440s)** pouco de Superposition. Uma coisa que
+- **[07:23](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=443s)** notei com esta placa, a ASUS tem esses
+- **[07:26](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=446s)** LEDs perto dos pinos de energia, perto
+- **[07:28](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=448s)** dos pinos de oito.
+- **[07:30](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=450s)** E eles estavam piscando.
+- **[07:33](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=453s)** Mas isso parece ser um problema com o
+- **[07:35](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=455s)** firmware da placa, mas não consegui
+- **[07:37](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=457s)** atualizá-lo por algum motivo.
+- **[07:40](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=460s)** Então os pinos ficam piscando mesmo na
+- **[07:42](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=462s)** área de trabalho. Eles começam a piscar
+- **[07:45](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=465s)** um por um até que todos os três estejam
+- **[07:47](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=467s)** piscando. E então, mesmo parada em
+- **[07:49](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=469s)** repouso, todas as luzes ficam piscando.
+- **[07:52](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=472s)** Então eu apenas desliguei isso pelo
+- **[07:54](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=474s)** software. Não acho que haja nada de
+- **[07:57](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=477s)** errado. As leituras de energia parecem
+- **[08:00](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=480s)** corretas e dentro das especificações de
+- **[08:02](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=482s)** cada pino de oito. Não tenho certeza do
+- **[08:05](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=485s)** que está acontecendo ali, mas parece ser
+- **[08:08](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=488s)** um problema nessas Asus Strix 3080 a
+- **[08:11](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=491s)** 3090.
+- **[08:12](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=492s)** Então, apenas algo para ter em mente.
+- **[08:15](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=495s)** Rodando nosso teste de memória Vulcan e
+- **[08:18](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=498s)** FurMark, olhando nossas temperaturas,
+- **[08:20](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=500s)** estão incríveis.
+- **[08:22](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=502s)** Esta é uma linda 3090. Eu adoro a Asus
+- **[08:26](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=506s)** Strix. Eu mesmo tenho uma Strix, uma
+- **[08:30](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=510s)** 5090. Eu absolutamente a adoro.
+- **[08:33](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=513s)** Sou um grande fã da Asus, mas enfim,
+- **[08:35](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=515s)** venderei a maioria das placas deste
+- **[08:37](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=517s)** desafio e quaisquer outras placas
+- **[08:40](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=520s)** recondicionadas que eu tiver no Silicon
+- **[08:42](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=522s)** Exchange.
+- **[08:43](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=523s)** E tenho orgulho de anunciar que fiz uma
+- **[08:46](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=526s)** parceria com eles e estou recebendo uma
+- **[08:48](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=528s)** taxa de vendedor reduzida por promovê-
+- **[08:50](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=530s)** los.
+- **[08:51](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=531s)** Para que você possa dar uma olhada neles
+- **[08:54](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=534s)** . Devo vender isso em breve, nos
+- **[08:56](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=536s)** próximos dias. Chegando muito, muito
+- **[08:59](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=539s)** perto do valor de uma 4090.
+- **[09:02](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=542s)** Se este vender, devo fazer mais um ou
+- **[09:05](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=545s)** dois reparos para superar um pouco essa
+- **[09:07](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=547s)** meta e, então, usar o restante desse
+- **[09:10](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=550s)** dinheiro após a 4090 para começar a
+- **[09:12](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=552s)** segunda temporada e mudar para o modo
+- **[09:15](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=555s)** hardcore.
+- **[09:17](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=557s)** Precisarei calcular o preço de cada peça
+- **[09:20](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=560s)** que usei, como resistores neste vídeo, o
+- **[09:23](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=563s)** MOSFET ou chips de memória, se eu os
+- **[09:25](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=565s)** tiver, ou placas.
+- **[09:29](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=569s)** Então será um desafio mais realista, eu
+- **[09:32](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=572s)** acho.
+- **[09:33](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=573s)** Devo simplesmente recomeçar com 50
+- **[09:35](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=575s)** dólares no modo hardcore? Me digam nos
+- **[09:37](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=577s)** comentários. É isso por hoje. Não se
+- **[09:40](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=580s)** esqueçam de curtir e se inscrever para
+- **[09:42](https://www.youtube.com/watch?v=1qKNBOjy6QA&t=582s)** mais, e vejo vocês no próximo vídeo.

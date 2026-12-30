@@ -1,0 +1,226 @@
+# This Red Devil RX 6700 XT Was the Repair From Hell — Soldering Up Challenge S1E6
+
+- **Canal:** BlightedAgent67
+- **URL:** https://www.youtube.com/watch?v=g6538i1CD4E
+
+---
+
+- **[00:00](https://www.youtube.com/watch?v=g6538i1CD4E&t=0s)** Starting off episode 6, our soldering up
+- **[00:02](https://www.youtube.com/watch?v=g6538i1CD4E&t=2s)** challenge, I have a AMD 6700 XT. I
+- **[00:06](https://www.youtube.com/watch?v=g6538i1CD4E&t=6s)** bought it for $60 off Facebook.
+- **[00:09](https://www.youtube.com/watch?v=g6538i1CD4E&t=9s)** And we still have not sold that 4070 TI
+- **[00:12](https://www.youtube.com/watch?v=g6538i1CD4E&t=12s)** Super.
+- **[00:14](https://www.youtube.com/watch?v=g6538i1CD4E&t=14s)** So, we're going to take some
+- **[00:15](https://www.youtube.com/watch?v=g6538i1CD4E&t=15s)** measurements. Both of our 12 volts are
+- **[00:17](https://www.youtube.com/watch?v=g6538i1CD4E&t=17s)** looking good.
+- **[00:19](https://www.youtube.com/watch?v=g6538i1CD4E&t=19s)** 12 volts from the slot, also good. I
+- **[00:21](https://www.youtube.com/watch?v=g6538i1CD4E&t=21s)** think this is 0.75, that's like PEX.
+- **[00:24](https://www.youtube.com/watch?v=g6538i1CD4E&t=24s)** 1.8, looks good.
+- **[00:26](https://www.youtube.com/watch?v=g6538i1CD4E&t=26s)** I think this is our 5 volt.
+- **[00:29](https://www.youtube.com/watch?v=g6538i1CD4E&t=29s)** This is uh SOC.
+- **[00:32](https://www.youtube.com/watch?v=g6538i1CD4E&t=32s)** I think this is memory. Almost 100 ohms,
+- **[00:35](https://www.youtube.com/watch?v=g6538i1CD4E&t=35s)** just double-checking. Yep.
+- **[00:37](https://www.youtube.com/watch?v=g6538i1CD4E&t=37s)** And then this is our VDDCI.
+- **[00:41](https://www.youtube.com/watch?v=g6538i1CD4E&t=41s)** And then the rest are GFX. This is our
+- **[00:43](https://www.youtube.com/watch?v=g6538i1CD4E&t=43s)** core phases.
+- **[00:45](https://www.youtube.com/watch?v=g6538i1CD4E&t=45s)** Reading almost zero, which is good. I'm
+- **[00:47](https://www.youtube.com/watch?v=g6538i1CD4E&t=47s)** going to go ahead and take some voltage
+- **[00:49](https://www.youtube.com/watch?v=g6538i1CD4E&t=49s)** measurements now.
+- **[00:50](https://www.youtube.com/watch?v=g6538i1CD4E&t=50s)** Going to measure starting 1.8.
+- **[00:54](https://www.youtube.com/watch?v=g6538i1CD4E&t=54s)** Got 1.8.
+- **[00:56](https://www.youtube.com/watch?v=g6538i1CD4E&t=56s)** Got 0.75.
+- **[00:58](https://www.youtube.com/watch?v=g6538i1CD4E&t=58s)** Got SOC. Memory, VDDCI.
+- **[01:02](https://www.youtube.com/watch?v=g6538i1CD4E&t=62s)** Check GFX. We have GFX.
+- **[01:05](https://www.youtube.com/watch?v=g6538i1CD4E&t=65s)** And our 5 volt. So, we got to have all
+- **[01:07](https://www.youtube.com/watch?v=g6538i1CD4E&t=67s)** the voltages. So, now I'm going to try
+- **[01:09](https://www.youtube.com/watch?v=g6538i1CD4E&t=69s)** and boot it in the computer and see if
+- **[01:11](https://www.youtube.com/watch?v=g6538i1CD4E&t=71s)** we get a picture out. There was no
+- **[01:13](https://www.youtube.com/watch?v=g6538i1CD4E&t=73s)** picture. Did not post.
+- **[01:15](https://www.youtube.com/watch?v=g6538i1CD4E&t=75s)** I'm using this AMD VRAM test tool. This
+- **[01:18](https://www.youtube.com/watch?v=g6538i1CD4E&t=78s)** is from DIY Repair Hour. I'll leave a
+- **[01:21](https://www.youtube.com/watch?v=g6538i1CD4E&t=81s)** link to his video in the description.
+- **[01:23](https://www.youtube.com/watch?v=g6538i1CD4E&t=83s)** Using the RX 6800 files, which work for
+- **[01:28](https://www.youtube.com/watch?v=g6538i1CD4E&t=88s)** this.
+- **[01:29](https://www.youtube.com/watch?v=g6538i1CD4E&t=89s)** And the memory test is taking a little
+- **[01:31](https://www.youtube.com/watch?v=g6538i1CD4E&t=91s)** while, which means that we're going to
+- **[01:32](https://www.youtube.com/watch?v=g6538i1CD4E&t=92s)** have a memory error.
+- **[01:34](https://www.youtube.com/watch?v=g6538i1CD4E&t=94s)** Going to see what chip we get it on.
+- **[01:37](https://www.youtube.com/watch?v=g6538i1CD4E&t=97s)** Looks like F channel. For AMD, the
+- **[01:40](https://www.youtube.com/watch?v=g6538i1CD4E&t=100s)** channel is one chip. It's a dual channel
+- **[01:42](https://www.youtube.com/watch?v=g6538i1CD4E&t=102s)** chip, so F0 and F1 are the same chip.
+- **[01:46](https://www.youtube.com/watch?v=g6538i1CD4E&t=106s)** Using Micron GDDR6 2 GB chips. These are
+- **[01:49](https://www.youtube.com/watch?v=g6538i1CD4E&t=109s)** kind of rare,
+- **[01:50](https://www.youtube.com/watch?v=g6538i1CD4E&t=110s)** kind of uncommon to see.
+- **[01:52](https://www.youtube.com/watch?v=g6538i1CD4E&t=112s)** So, I had to order one. These were $24,
+- **[01:56](https://www.youtube.com/watch?v=g6538i1CD4E&t=116s)** I believe.
+- **[01:57](https://www.youtube.com/watch?v=g6538i1CD4E&t=117s)** Um they come with unleaded solder on
+- **[02:00](https://www.youtube.com/watch?v=g6538i1CD4E&t=120s)** them, so I'm going to just clean off the
+- **[02:02](https://www.youtube.com/watch?v=g6538i1CD4E&t=122s)** unleaded and put some leaded solder
+- **[02:04](https://www.youtube.com/watch?v=g6538i1CD4E&t=124s)** balls, so it's easier to solder onto the
+- **[02:06](https://www.youtube.com/watch?v=g6538i1CD4E&t=126s)** board.
+- **[02:07](https://www.youtube.com/watch?v=g6538i1CD4E&t=127s)** This kind of extra work, especially if
+- **[02:10](https://www.youtube.com/watch?v=g6538i1CD4E&t=130s)** you're newer, you might just want to
+- **[02:11](https://www.youtube.com/watch?v=g6538i1CD4E&t=131s)** solder it right on, but
+- **[02:14](https://www.youtube.com/watch?v=g6538i1CD4E&t=134s)** using less heat on the chip, I don't
+- **[02:15](https://www.youtube.com/watch?v=g6538i1CD4E&t=135s)** know if these are heat sensitive or
+- **[02:17](https://www.youtube.com/watch?v=g6538i1CD4E&t=137s)** whatever, so it only takes a few
+- **[02:19](https://www.youtube.com/watch?v=g6538i1CD4E&t=139s)** minutes.
+- **[02:21](https://www.youtube.com/watch?v=g6538i1CD4E&t=141s)** Get in the reballing jig.
+- **[02:24](https://www.youtube.com/watch?v=g6538i1CD4E&t=144s)** Apply thin layer of flux with the brush.
+- **[02:27](https://www.youtube.com/watch?v=g6538i1CD4E&t=147s)** Dump the solder balls.
+- **[02:29](https://www.youtube.com/watch?v=g6538i1CD4E&t=149s)** Fairly straightforward.
+- **[02:31](https://www.youtube.com/watch?v=g6538i1CD4E&t=151s)** Perfect.
+- **[02:33](https://www.youtube.com/watch?v=g6538i1CD4E&t=153s)** And then lift the chip out and then
+- **[02:35](https://www.youtube.com/watch?v=g6538i1CD4E&t=155s)** reflow it to the chip.
+- **[02:38](https://www.youtube.com/watch?v=g6538i1CD4E&t=158s)** Yes, it's not a reflow, it's just a
+- **[02:40](https://www.youtube.com/watch?v=g6538i1CD4E&t=160s)** flow.
+- **[02:42](https://www.youtube.com/watch?v=g6538i1CD4E&t=162s)** Looking good. So, now we need to figure
+- **[02:43](https://www.youtube.com/watch?v=g6538i1CD4E&t=163s)** out which one is F. So, this board has U
+- **[02:47](https://www.youtube.com/watch?v=g6538i1CD4E&t=167s)** 2200
+- **[02:49](https://www.youtube.com/watch?v=g6538i1CD4E&t=169s)** 2324
+- **[02:54](https://www.youtube.com/watch?v=g6538i1CD4E&t=174s)** 25
+- **[02:57](https://www.youtube.com/watch?v=g6538i1CD4E&t=177s)** 20, so this is probably our A 21 B
+- **[03:04](https://www.youtube.com/watch?v=g6538i1CD4E&t=184s)** C
+- **[03:06](https://www.youtube.com/watch?v=g6538i1CD4E&t=186s)** D
+- **[03:07](https://www.youtube.com/watch?v=g6538i1CD4E&t=187s)** E
+- **[03:09](https://www.youtube.com/watch?v=g6538i1CD4E&t=189s)** And this is our F. This is our bad chip.
+- **[03:14](https://www.youtube.com/watch?v=g6538i1CD4E&t=194s)** This chip is too far away from the slot
+- **[03:16](https://www.youtube.com/watch?v=g6538i1CD4E&t=196s)** to have sag damage like cracked solder.
+- **[03:18](https://www.youtube.com/watch?v=g6538i1CD4E&t=198s)** The issue could also be under the core
+- **[03:20](https://www.youtube.com/watch?v=g6538i1CD4E&t=200s)** as well.
+- **[03:22](https://www.youtube.com/watch?v=g6538i1CD4E&t=202s)** But, this is such a light card, I don't
+- **[03:24](https://www.youtube.com/watch?v=g6538i1CD4E&t=204s)** think that it's very likely that's the
+- **[03:28](https://www.youtube.com/watch?v=g6538i1CD4E&t=208s)** case. There's no signs of physical
+- **[03:30](https://www.youtube.com/watch?v=g6538i1CD4E&t=210s)** abuse. So, I'm going to go ahead and
+- **[03:32](https://www.youtube.com/watch?v=g6538i1CD4E&t=212s)** replace the chip here.
+- **[03:34](https://www.youtube.com/watch?v=g6538i1CD4E&t=214s)** Just clean up all the solder bumps.
+- **[03:36](https://www.youtube.com/watch?v=g6538i1CD4E&t=216s)** We'll get flat.
+- **[03:40](https://www.youtube.com/watch?v=g6538i1CD4E&t=220s)** And get it ready for our new chip.
+- **[03:42](https://www.youtube.com/watch?v=g6538i1CD4E&t=222s)** New 100% test chip from China. Whenever
+- **[03:47](https://www.youtube.com/watch?v=g6538i1CD4E&t=227s)** you see that, just assume it's used
+- **[03:49](https://www.youtube.com/watch?v=g6538i1CD4E&t=229s)** because
+- **[03:51](https://www.youtube.com/watch?v=g6538i1CD4E&t=231s)** that's what they do. I've gotten chips
+- **[03:52](https://www.youtube.com/watch?v=g6538i1CD4E&t=232s)** where
+- **[03:53](https://www.youtube.com/watch?v=g6538i1CD4E&t=233s)** it was like painted over, so you could
+- **[03:55](https://www.youtube.com/watch?v=g6538i1CD4E&t=235s)** see the letters on the chip better.
+- **[03:58](https://www.youtube.com/watch?v=g6538i1CD4E&t=238s)** And they mark it as new. So, if there's
+- **[04:01](https://www.youtube.com/watch?v=g6538i1CD4E&t=241s)** ever an option to buy a used chip, just
+- **[04:03](https://www.youtube.com/watch?v=g6538i1CD4E&t=243s)** buy buy the used chip. If it's new If
+- **[04:05](https://www.youtube.com/watch?v=g6538i1CD4E&t=245s)** they say new, it's going to be used
+- **[04:06](https://www.youtube.com/watch?v=g6538i1CD4E&t=246s)** anyway.
+- **[04:08](https://www.youtube.com/watch?v=g6538i1CD4E&t=248s)** So, may as well save a few bucks buying
+- **[04:10](https://www.youtube.com/watch?v=g6538i1CD4E&t=250s)** the used one
+- **[04:12](https://www.youtube.com/watch?v=g6538i1CD4E&t=252s)** opposed to the new one.
+- **[04:14](https://www.youtube.com/watch?v=g6538i1CD4E&t=254s)** But, anyway, checking the resistances
+- **[04:17](https://www.youtube.com/watch?v=g6538i1CD4E&t=257s)** and everything looks good.
+- **[04:19](https://www.youtube.com/watch?v=g6538i1CD4E&t=259s)** And it posted. So, let's clean this up.
+- **[04:25](https://www.youtube.com/watch?v=g6538i1CD4E&t=265s)** Get some new pads on there.
+- **[04:29](https://www.youtube.com/watch?v=g6538i1CD4E&t=269s)** And see if
+- **[04:31](https://www.youtube.com/watch?v=g6538i1CD4E&t=271s)** we are in business.
+- **[04:36](https://www.youtube.com/watch?v=g6538i1CD4E&t=276s)** There we go.
+- **[04:38](https://www.youtube.com/watch?v=g6538i1CD4E&t=278s)** We are in Windows.
+- **[04:40](https://www.youtube.com/watch?v=g6538i1CD4E&t=280s)** Looks like our driver picked up, which
+- **[04:43](https://www.youtube.com/watch?v=g6538i1CD4E&t=283s)** is good. We see our 12 GB by 16.
+- **[04:48](https://www.youtube.com/watch?v=g6538i1CD4E&t=288s)** Looking good. Sensors are there.
+- **[04:51](https://www.youtube.com/watch?v=g6538i1CD4E&t=291s)** Not as many as Nvidia, but that's just
+- **[04:53](https://www.youtube.com/watch?v=g6538i1CD4E&t=293s)** how it is.
+- **[04:55](https://www.youtube.com/watch?v=g6538i1CD4E&t=295s)** Run FurMark.
+- **[04:57](https://www.youtube.com/watch?v=g6538i1CD4E&t=297s)** And we get the green screen of death,
+- **[04:59](https://www.youtube.com/watch?v=g6538i1CD4E&t=299s)** which is cool.
+- **[05:01](https://www.youtube.com/watch?v=g6538i1CD4E&t=301s)** I didn't get this on camera, cuz I was
+- **[05:03](https://www.youtube.com/watch?v=g6538i1CD4E&t=303s)** messing around. I thought it was a
+- **[05:04](https://www.youtube.com/watch?v=g6538i1CD4E&t=304s)** display port issue or whatever.
+- **[05:07](https://www.youtube.com/watch?v=g6538i1CD4E&t=307s)** But, it was not. It seems that chip E
+- **[05:11](https://www.youtube.com/watch?v=g6538i1CD4E&t=311s)** has died now. So, another
+- **[05:13](https://www.youtube.com/watch?v=g6538i1CD4E&t=313s)** 2 weeks went by, bought another chip.
+- **[05:18](https://www.youtube.com/watch?v=g6538i1CD4E&t=318s)** And
+- **[05:20](https://www.youtube.com/watch?v=g6538i1CD4E&t=320s)** yeah, same process. I replaced the
+- **[05:23](https://www.youtube.com/watch?v=g6538i1CD4E&t=323s)** unleaded solder with leaded solder,
+- **[05:25](https://www.youtube.com/watch?v=g6538i1CD4E&t=325s)** cleaning up the board.
+- **[05:27](https://www.youtube.com/watch?v=g6538i1CD4E&t=327s)** Going to put our new 100% used tested
+- **[05:31](https://www.youtube.com/watch?v=g6538i1CD4E&t=331s)** chip on.
+- **[05:32](https://www.youtube.com/watch?v=g6538i1CD4E&t=332s)** Surely, there's no more issues.
+- **[05:35](https://www.youtube.com/watch?v=g6538i1CD4E&t=335s)** Going to go ahead and use the hot air to
+- **[05:37](https://www.youtube.com/watch?v=g6538i1CD4E&t=337s)** solder our chip. Bumped it too much.
+- **[05:40](https://www.youtube.com/watch?v=g6538i1CD4E&t=340s)** It's all right, it wasn't molten yet
+- **[05:41](https://www.youtube.com/watch?v=g6538i1CD4E&t=341s)** underneath.
+- **[05:43](https://www.youtube.com/watch?v=g6538i1CD4E&t=343s)** Should be good.
+- **[05:45](https://www.youtube.com/watch?v=g6538i1CD4E&t=345s)** Going to drop that. It's fine.
+- **[05:50](https://www.youtube.com/watch?v=g6538i1CD4E&t=350s)** Clean off some excess flux while it's
+- **[05:52](https://www.youtube.com/watch?v=g6538i1CD4E&t=352s)** still a little warm.
+- **[05:54](https://www.youtube.com/watch?v=g6538i1CD4E&t=354s)** All right, checking measurements. 1.8
+- **[05:57](https://www.youtube.com/watch?v=g6538i1CD4E&t=357s)** memory are good. So,
+- **[06:01](https://www.youtube.com/watch?v=g6538i1CD4E&t=361s)** let's see if it posts. And it did. I
+- **[06:04](https://www.youtube.com/watch?v=g6538i1CD4E&t=364s)** didn't get that on camera.
+- **[06:06](https://www.youtube.com/watch?v=g6538i1CD4E&t=366s)** So, I'm just assembling it here. We
+- **[06:08](https://www.youtube.com/watch?v=g6538i1CD4E&t=368s)** already redid the thermal pads, just
+- **[06:10](https://www.youtube.com/watch?v=g6538i1CD4E&t=370s)** more thermal paste.
+- **[06:13](https://www.youtube.com/watch?v=g6538i1CD4E&t=373s)** And it did not load the drivers. So, it
+- **[06:17](https://www.youtube.com/watch?v=g6538i1CD4E&t=377s)** would post,
+- **[06:18](https://www.youtube.com/watch?v=g6538i1CD4E&t=378s)** load Windows, and then black screen. So,
+- **[06:21](https://www.youtube.com/watch?v=g6538i1CD4E&t=381s)** booting with the iGPU here, we got code
+- **[06:24](https://www.youtube.com/watch?v=g6538i1CD4E&t=384s)** 43. So, I was like, "Okay, you know,
+- **[06:25](https://www.youtube.com/watch?v=g6538i1CD4E&t=385s)** maybe this is some AMD driver thing
+- **[06:28](https://www.youtube.com/watch?v=g6538i1CD4E&t=388s)** trying to troll me." So, I did DDU,
+- **[06:32](https://www.youtube.com/watch?v=g6538i1CD4E&t=392s)** uninstalled all the drivers. I'm doing a
+- **[06:34](https://www.youtube.com/watch?v=g6538i1CD4E&t=394s)** fresh install of AMD drivers right now.
+- **[06:38](https://www.youtube.com/watch?v=g6538i1CD4E&t=398s)** Whenever you see in GPU-Z, like your
+- **[06:41](https://www.youtube.com/watch?v=g6538i1CD4E&t=401s)** memory configuration isn't showing up,
+- **[06:45](https://www.youtube.com/watch?v=g6538i1CD4E&t=405s)** that's usually like a sign of memory
+- **[06:48](https://www.youtube.com/watch?v=g6538i1CD4E&t=408s)** issues or
+- **[06:49](https://www.youtube.com/watch?v=g6538i1CD4E&t=409s)** BIOS issues. I'm trying to like leave
+- **[06:52](https://www.youtube.com/watch?v=g6538i1CD4E&t=412s)** some feedback to AMD here.
+- **[06:55](https://www.youtube.com/watch?v=g6538i1CD4E&t=415s)** It's also not working. It's kind of par
+- **[06:57](https://www.youtube.com/watch?v=g6538i1CD4E&t=417s)** for the course.
+- **[07:00](https://www.youtube.com/watch?v=g6538i1CD4E&t=420s)** Yep, cool. All right, we're installed.
+- **[07:03](https://www.youtube.com/watch?v=g6538i1CD4E&t=423s)** Restart.
+- **[07:04](https://www.youtube.com/watch?v=g6538i1CD4E&t=424s)** Maybe this fixed our problem, like the
+- **[07:06](https://www.youtube.com/watch?v=g6538i1CD4E&t=426s)** drivers trying to load right away.
+- **[07:09](https://www.youtube.com/watch?v=g6538i1CD4E&t=429s)** And no.
+- **[07:12](https://www.youtube.com/watch?v=g6538i1CD4E&t=432s)** Post, black screen.
+- **[07:15](https://www.youtube.com/watch?v=g6538i1CD4E&t=435s)** And still code 43. So,
+- **[07:18](https://www.youtube.com/watch?v=g6538i1CD4E&t=438s)** >> [sighs]
+- **[07:18](https://www.youtube.com/watch?v=g6538i1CD4E&t=438s)** >> I don't really know. I wasted so much
+- **[07:21](https://www.youtube.com/watch?v=g6538i1CD4E&t=441s)** time on this.
+- **[07:23](https://www.youtube.com/watch?v=g6538i1CD4E&t=443s)** I'm kind of
+- **[07:25](https://www.youtube.com/watch?v=g6538i1CD4E&t=445s)** I like running the memory test. I was
+- **[07:27](https://www.youtube.com/watch?v=g6538i1CD4E&t=447s)** unplugging the fan, so it'd be
+- **[07:29](https://www.youtube.com/watch?v=g6538i1CD4E&t=449s)** overheating.
+- **[07:30](https://www.youtube.com/watch?v=g6538i1CD4E&t=450s)** Still says no failed channel. I could
+- **[07:33](https://www.youtube.com/watch?v=g6538i1CD4E&t=453s)** reball the core, but then if I reball
+- **[07:35](https://www.youtube.com/watch?v=g6538i1CD4E&t=455s)** the core, then it's another chip that's
+- **[07:36](https://www.youtube.com/watch?v=g6538i1CD4E&t=456s)** dead, another $24, another 2 weeks. So,
+- **[07:41](https://www.youtube.com/watch?v=g6538i1CD4E&t=461s)** I don't know. This is This is just how
+- **[07:43](https://www.youtube.com/watch?v=g6538i1CD4E&t=463s)** AMD repairs go. I mean, everyone wants
+- **[07:46](https://www.youtube.com/watch?v=g6538i1CD4E&t=466s)** to Everyone wants to see an AMD repair
+- **[07:49](https://www.youtube.com/watch?v=g6538i1CD4E&t=469s)** video,
+- **[07:51](https://www.youtube.com/watch?v=g6538i1CD4E&t=471s)** and this is why This is why you don't
+- **[07:53](https://www.youtube.com/watch?v=g6538i1CD4E&t=473s)** see AMD repair videos, cuz it mostly
+- **[07:56](https://www.youtube.com/watch?v=g6538i1CD4E&t=476s)** ends like this.
+- **[07:58](https://www.youtube.com/watch?v=g6538i1CD4E&t=478s)** Like, well, how am I supposed to
+- **[08:01](https://www.youtube.com/watch?v=g6538i1CD4E&t=481s)** diagnose this? I reball the core. I need
+- **[08:03](https://www.youtube.com/watch?v=g6538i1CD4E&t=483s)** to buy the stencil, wait 2 weeks. I need
+- **[08:06](https://www.youtube.com/watch?v=g6538i1CD4E&t=486s)** to buy another chip. Wait 2 weeks. And
+- **[08:09](https://www.youtube.com/watch?v=g6538i1CD4E&t=489s)** all for what? Like at this point it
+- **[08:12](https://www.youtube.com/watch?v=g6538i1CD4E&t=492s)** would be maybe $100 profit if I can get
+- **[08:16](https://www.youtube.com/watch?v=g6538i1CD4E&t=496s)** it working.
+- **[08:17](https://www.youtube.com/watch?v=g6538i1CD4E&t=497s)** So, I think we're just going to write
+- **[08:19](https://www.youtube.com/watch?v=g6538i1CD4E&t=499s)** this one off.
+- **[08:21](https://www.youtube.com/watch?v=g6538i1CD4E&t=501s)** I'm not a This is I'm just not a fan of
+- **[08:23](https://www.youtube.com/watch?v=g6538i1CD4E&t=503s)** AMD repairs.
+- **[08:26](https://www.youtube.com/watch?v=g6538i1CD4E&t=506s)** Sue me.
+- **[08:27](https://www.youtube.com/watch?v=g6538i1CD4E&t=507s)** We're still in the green for our
+- **[08:28](https://www.youtube.com/watch?v=g6538i1CD4E&t=508s)** profits. We still have the 4070 Ti Super
+- **[08:31](https://www.youtube.com/watch?v=g6538i1CD4E&t=511s)** to sell. I want to go and get the world
+- **[08:34](https://www.youtube.com/watch?v=g6538i1CD4E&t=514s)** record score on 3D Mark or something cuz
+- **[08:37](https://www.youtube.com/watch?v=g6538i1CD4E&t=517s)** I got the golden bin chip on that. So,
+- **[08:39](https://www.youtube.com/watch?v=g6538i1CD4E&t=519s)** stay tuned for a video. That's it for
+- **[08:42](https://www.youtube.com/watch?v=g6538i1CD4E&t=522s)** this one. No more asking for AMD repairs
+- **[08:45](https://www.youtube.com/watch?v=g6538i1CD4E&t=525s)** because
+- **[08:47](https://www.youtube.com/watch?v=g6538i1CD4E&t=527s)** I just get trolled by AMD every single
+- **[08:49](https://www.youtube.com/watch?v=g6538i1CD4E&t=529s)** time whether it's drivers or weird
+- **[08:52](https://www.youtube.com/watch?v=g6538i1CD4E&t=532s)** issues or whatever.
+- **[08:54](https://www.youtube.com/watch?v=g6538i1CD4E&t=534s)** Just
+- **[08:55](https://www.youtube.com/watch?v=g6538i1CD4E&t=535s)** waste of time.
+- **[08:56](https://www.youtube.com/watch?v=g6538i1CD4E&t=536s)** I'll see you guys in the next one.
+- **[08:58](https://www.youtube.com/watch?v=g6538i1CD4E&t=538s)** Thanks for watching.

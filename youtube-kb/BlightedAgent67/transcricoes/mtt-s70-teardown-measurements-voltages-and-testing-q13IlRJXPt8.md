@@ -1,0 +1,346 @@
+# MTT S70 Teardown, Measurements, Voltages, and Testing
+
+- **Canal:** BlightedAgent67
+- **URL:** https://www.youtube.com/watch?v=q13IlRJXPt8
+
+---
+
+- **[00:00](https://www.youtube.com/watch?v=q13IlRJXPt8&t=0s)** Today, I'm going to be reviewing the
+- **[00:01](https://www.youtube.com/watch?v=q13IlRJXPt8&t=1s)** Moore Threads MTTS 70. This is a 100%
+- **[00:06](https://www.youtube.com/watch?v=q13IlRJXPt8&t=6s)** Chinese-made GPU
+- **[00:08](https://www.youtube.com/watch?v=q13IlRJXPt8&t=8s)** released in late May or June of 2023.
+- **[00:12](https://www.youtube.com/watch?v=q13IlRJXPt8&t=12s)** It's a cut-down version of the MTTS 80
+- **[00:16](https://www.youtube.com/watch?v=q13IlRJXPt8&t=16s)** and it's still using the Musa
+- **[00:18](https://www.youtube.com/watch?v=q13IlRJXPt8&t=18s)** architecture on the TSMC 12 nanometer
+- **[00:22](https://www.youtube.com/watch?v=q13IlRJXPt8&t=22s)** node with apparently 22 billion
+- **[00:25](https://www.youtube.com/watch?v=q13IlRJXPt8&t=25s)** transistors. These are very rare to see
+- **[00:28](https://www.youtube.com/watch?v=q13IlRJXPt8&t=28s)** outside of China. So, it's kind of cool
+- **[00:30](https://www.youtube.com/watch?v=q13IlRJXPt8&t=30s)** that a my friend lent me this so I can
+- **[00:32](https://www.youtube.com/watch?v=q13IlRJXPt8&t=32s)** review it. I'm going to do a teardown
+- **[00:34](https://www.youtube.com/watch?v=q13IlRJXPt8&t=34s)** with measurements and voltage readings
+- **[00:36](https://www.youtube.com/watch?v=q13IlRJXPt8&t=36s)** along with full testing or what I would
+- **[00:40](https://www.youtube.com/watch?v=q13IlRJXPt8&t=40s)** consider full testing, like what can
+- **[00:42](https://www.youtube.com/watch?v=q13IlRJXPt8&t=42s)** this actually run?
+- **[00:44](https://www.youtube.com/watch?v=q13IlRJXPt8&t=44s)** Take off the warranty seal here or the
+- **[00:46](https://www.youtube.com/watch?v=q13IlRJXPt8&t=46s)** factory seal. There was 11 screws on the
+- **[00:48](https://www.youtube.com/watch?v=q13IlRJXPt8&t=48s)** back and then five on the back plate in
+- **[00:52](https://www.youtube.com/watch?v=q13IlRJXPt8&t=52s)** order to get it open.
+- **[00:53](https://www.youtube.com/watch?v=q13IlRJXPt8&t=53s)** It supports PCIe Gen 4 by 16
+- **[00:59](https://www.youtube.com/watch?v=q13IlRJXPt8&t=59s)** and allegedly
+- **[01:02](https://www.youtube.com/watch?v=q13IlRJXPt8&t=62s)** the S80 was similar performance to the
+- **[01:05](https://www.youtube.com/watch?v=q13IlRJXPt8&t=65s)** GT 1030.
+- **[01:07](https://www.youtube.com/watch?v=q13IlRJXPt8&t=67s)** So, we'll see how the testing goes.
+- **[01:11](https://www.youtube.com/watch?v=q13IlRJXPt8&t=71s)** It's kind of a cool cooler design, how
+- **[01:14](https://www.youtube.com/watch?v=q13IlRJXPt8&t=74s)** it was more like a CPU where the screws
+- **[01:16](https://www.youtube.com/watch?v=q13IlRJXPt8&t=76s)** are on the front of the cooler instead
+- **[01:18](https://www.youtube.com/watch?v=q13IlRJXPt8&t=78s)** of on the back of the card. Here's a
+- **[01:21](https://www.youtube.com/watch?v=q13IlRJXPt8&t=81s)** close-up of the core and memory. It's
+- **[01:23](https://www.youtube.com/watch?v=q13IlRJXPt8&t=83s)** using seven Samsung 1 GB chips running
+- **[01:26](https://www.youtube.com/watch?v=q13IlRJXPt8&t=86s)** at 16 gigabits per second.
+- **[01:29](https://www.youtube.com/watch?v=q13IlRJXPt8&t=89s)** I'm going to take some measurements
+- **[01:30](https://www.youtube.com/watch?v=q13IlRJXPt8&t=90s)** here. I think this 12-V is like gated
+- **[01:34](https://www.youtube.com/watch?v=q13IlRJXPt8&t=94s)** with a MOSFET cuz it's reading open
+- **[01:35](https://www.youtube.com/watch?v=q13IlRJXPt8&t=95s)** line. 12-V coming in from the slot.
+- **[01:39](https://www.youtube.com/watch?v=q13IlRJXPt8&t=99s)** It kind of confused me at first.
+- **[01:41](https://www.youtube.com/watch?v=q13IlRJXPt8&t=101s)** 3.3 V.
+- **[01:43](https://www.youtube.com/watch?v=q13IlRJXPt8&t=103s)** Still no reading on the 12. This is a
+- **[01:46](https://www.youtube.com/watch?v=q13IlRJXPt8&t=106s)** 12-V coming in from the 8-pin. This
+- **[01:48](https://www.youtube.com/watch?v=q13IlRJXPt8&t=108s)** looks like 1.8. It's 12, I think. It's
+- **[01:51](https://www.youtube.com/watch?v=q13IlRJXPt8&t=111s)** that same 12.
+- **[01:53](https://www.youtube.com/watch?v=q13IlRJXPt8&t=113s)** It's maybe some sort of pecs memory.
+- **[01:55](https://www.youtube.com/watch?v=q13IlRJXPt8&t=115s)** We're getting 23 ohms. Expected with
+- **[01:58](https://www.youtube.com/watch?v=q13IlRJXPt8&t=118s)** Samsung.
+- **[01:59](https://www.youtube.com/watch?v=q13IlRJXPt8&t=119s)** Going to measure on the core now and see
+- **[02:01](https://www.youtube.com/watch?v=q13IlRJXPt8&t=121s)** what else there is.
+- **[02:03](https://www.youtube.com/watch?v=q13IlRJXPt8&t=123s)** It's same 3 ohms, so I'm thinking this
+- **[02:06](https://www.youtube.com/watch?v=q13IlRJXPt8&t=126s)** is our pecs.
+- **[02:08](https://www.youtube.com/watch?v=q13IlRJXPt8&t=128s)** Just confirming that here.
+- **[02:10](https://www.youtube.com/watch?v=q13IlRJXPt8&t=130s)** Yep, or something like pecs, I'm not
+- **[02:12](https://www.youtube.com/watch?v=q13IlRJXPt8&t=132s)** sure.
+- **[02:14](https://www.youtube.com/watch?v=q13IlRJXPt8&t=134s)** Measuring these phases here, measuring
+- **[02:16](https://www.youtube.com/watch?v=q13IlRJXPt8&t=136s)** the 12 V on the capacitor.
+- **[02:19](https://www.youtube.com/watch?v=q13IlRJXPt8&t=139s)** Measure the output of the VRM. That's we
+- **[02:21](https://www.youtube.com/watch?v=q13IlRJXPt8&t=141s)** find out that one's memory.
+- **[02:23](https://www.youtube.com/watch?v=q13IlRJXPt8&t=143s)** This one's a core, also core, the far
+- **[02:26](https://www.youtube.com/watch?v=q13IlRJXPt8&t=146s)** right is memory, and that's a core. So,
+- **[02:28](https://www.youtube.com/watch?v=q13IlRJXPt8&t=148s)** it looks like four phases for core using
+- **[02:30](https://www.youtube.com/watch?v=q13IlRJXPt8&t=150s)** the BLN3 Alpha and Omega semiconductors.
+- **[02:35](https://www.youtube.com/watch?v=q13IlRJXPt8&t=155s)** Uh MOSFETs and two phases for the
+- **[02:38](https://www.youtube.com/watch?v=q13IlRJXPt8&t=158s)** memory.
+- **[02:39](https://www.youtube.com/watch?v=q13IlRJXPt8&t=159s)** So, I'm going to go ahead and power this
+- **[02:41](https://www.youtube.com/watch?v=q13IlRJXPt8&t=161s)** thing, enough messing around.
+- **[02:43](https://www.youtube.com/watch?v=q13IlRJXPt8&t=163s)** Just using my benchtop power supply, not
+- **[02:46](https://www.youtube.com/watch?v=q13IlRJXPt8&t=166s)** plugging into the computer just yet.
+- **[02:49](https://www.youtube.com/watch?v=q13IlRJXPt8&t=169s)** Got the 8-pin with the wire connecting
+- **[02:51](https://www.youtube.com/watch?v=q13IlRJXPt8&t=171s)** to the board, sort of like those
+- **[02:53](https://www.youtube.com/watch?v=q13IlRJXPt8&t=173s)** Gigabyte 30 series cards.
+- **[02:55](https://www.youtube.com/watch?v=q13IlRJXPt8&t=175s)** Got 9.5 on this pecs thing, got two
+- **[02:58](https://www.youtube.com/watch?v=q13IlRJXPt8&t=178s)** coils. That was 1.8.
+- **[03:02](https://www.youtube.com/watch?v=q13IlRJXPt8&t=182s)** If I was right, there's our 12. There's
+- **[03:05](https://www.youtube.com/watch?v=q13IlRJXPt8&t=185s)** a 5 V over here, or 4.8. Memory, core,
+- **[03:09](https://www.youtube.com/watch?v=q13IlRJXPt8&t=189s)** core, core, and memory.
+- **[03:13](https://www.youtube.com/watch?v=q13IlRJXPt8&t=193s)** And the core is barely getting hot. This
+- **[03:14](https://www.youtube.com/watch?v=q13IlRJXPt8&t=194s)** card is only drawing like 0.9 of an amp.
+- **[03:18](https://www.youtube.com/watch?v=q13IlRJXPt8&t=198s)** I'm wondering what the 0.95 V rail is,
+- **[03:20](https://www.youtube.com/watch?v=q13IlRJXPt8&t=200s)** if it's some sort of pecs, and why you
+- **[03:22](https://www.youtube.com/watch?v=q13IlRJXPt8&t=202s)** need two inductors for it.
+- **[03:24](https://www.youtube.com/watch?v=q13IlRJXPt8&t=204s)** But, under the thermal camera, the core
+- **[03:26](https://www.youtube.com/watch?v=q13IlRJXPt8&t=206s)** is barely heating up, if at all.
+- **[03:29](https://www.youtube.com/watch?v=q13IlRJXPt8&t=209s)** The core and memory phases on the top
+- **[03:31](https://www.youtube.com/watch?v=q13IlRJXPt8&t=211s)** are heating up, along with the two on
+- **[03:32](https://www.youtube.com/watch?v=q13IlRJXPt8&t=212s)** the bottom right.
+- **[03:34](https://www.youtube.com/watch?v=q13IlRJXPt8&t=214s)** Going to go ahead and put this thing
+- **[03:35](https://www.youtube.com/watch?v=q13IlRJXPt8&t=215s)** back together, and we're going to figure
+- **[03:37](https://www.youtube.com/watch?v=q13IlRJXPt8&t=217s)** out how to test this, see what we can
+- **[03:38](https://www.youtube.com/watch?v=q13IlRJXPt8&t=218s)** run on it.
+- **[03:40](https://www.youtube.com/watch?v=q13IlRJXPt8&t=220s)** Here's a computer I'm building for my
+- **[03:41](https://www.youtube.com/watch?v=q13IlRJXPt8&t=221s)** friend. This has the 3080 20 GB I made
+- **[03:45](https://www.youtube.com/watch?v=q13IlRJXPt8&t=225s)** in that video.
+- **[03:47](https://www.youtube.com/watch?v=q13IlRJXPt8&t=227s)** Using a Ryzen 7 7800X 3D and DDR5 6000,
+- **[03:53](https://www.youtube.com/watch?v=q13IlRJXPt8&t=233s)** I believe CL32 RAM.
+- **[03:56](https://www.youtube.com/watch?v=q13IlRJXPt8&t=236s)** So, this should be plenty capable of
+- **[03:59](https://www.youtube.com/watch?v=q13IlRJXPt8&t=239s)** testing this graphics card.
+- **[04:02](https://www.youtube.com/watch?v=q13IlRJXPt8&t=242s)** It's a not bad looking. Going to plug in
+- **[04:04](https://www.youtube.com/watch?v=q13IlRJXPt8&t=244s)** our one eight-pin power.
+- **[04:07](https://www.youtube.com/watch?v=q13IlRJXPt8&t=247s)** And power it up. See if it posts.
+- **[04:11](https://www.youtube.com/watch?v=q13IlRJXPt8&t=251s)** I think there were some compatibility
+- **[04:12](https://www.youtube.com/watch?v=q13IlRJXPt8&t=252s)** issues, which I figured out after the
+- **[04:15](https://www.youtube.com/watch?v=q13IlRJXPt8&t=255s)** fact.
+- **[04:16](https://www.youtube.com/watch?v=q13IlRJXPt8&t=256s)** Like some motherboards just won't run.
+- **[04:19](https://www.youtube.com/watch?v=q13IlRJXPt8&t=259s)** It won't post at all.
+- **[04:22](https://www.youtube.com/watch?v=q13IlRJXPt8&t=262s)** A little RGB on the middle fan. That's
+- **[04:24](https://www.youtube.com/watch?v=q13IlRJXPt8&t=264s)** kind of cool.
+- **[04:26](https://www.youtube.com/watch?v=q13IlRJXPt8&t=266s)** Along with this little triangle on the
+- **[04:28](https://www.youtube.com/watch?v=q13IlRJXPt8&t=268s)** top.
+- **[04:31](https://www.youtube.com/watch?v=q13IlRJXPt8&t=271s)** Not bad. Not bad looking.
+- **[04:34](https://www.youtube.com/watch?v=q13IlRJXPt8&t=274s)** It seems like we posted. All right.
+- **[04:38](https://www.youtube.com/watch?v=q13IlRJXPt8&t=278s)** First try.
+- **[04:39](https://www.youtube.com/watch?v=q13IlRJXPt8&t=279s)** No problems.
+- **[04:42](https://www.youtube.com/watch?v=q13IlRJXPt8&t=282s)** Surely smooth sailing from here.
+- **[04:44](https://www.youtube.com/watch?v=q13IlRJXPt8&t=284s)** It installed the Windows default driver.
+- **[04:47](https://www.youtube.com/watch?v=q13IlRJXPt8&t=287s)** So, I mean, at least we have a picture
+- **[04:49](https://www.youtube.com/watch?v=q13IlRJXPt8&t=289s)** out.
+- **[04:51](https://www.youtube.com/watch?v=q13IlRJXPt8&t=291s)** Going to try and install these drivers
+- **[04:52](https://www.youtube.com/watch?v=q13IlRJXPt8&t=292s)** here. It's all in Chinese.
+- **[04:57](https://www.youtube.com/watch?v=q13IlRJXPt8&t=297s)** And we are detected. Everything looks
+- **[04:59](https://www.youtube.com/watch?v=q13IlRJXPt8&t=299s)** good.
+- **[05:00](https://www.youtube.com/watch?v=q13IlRJXPt8&t=300s)** See what TechPowerUp has to say. GPU-Z.
+- **[05:03](https://www.youtube.com/watch?v=q13IlRJXPt8&t=303s)** And yeah, pretty much everything's like
+- **[05:06](https://www.youtube.com/watch?v=q13IlRJXPt8&t=306s)** unknown.
+- **[05:08](https://www.youtube.com/watch?v=q13IlRJXPt8&t=308s)** Can't read the BIOS. So, it's trying to
+- **[05:09](https://www.youtube.com/watch?v=q13IlRJXPt8&t=309s)** save it to the database.
+- **[05:12](https://www.youtube.com/watch?v=q13IlRJXPt8&t=312s)** The sensors are not working. So, we'll
+- **[05:15](https://www.youtube.com/watch?v=q13IlRJXPt8&t=315s)** just restart. See if anything changes.
+- **[05:18](https://www.youtube.com/watch?v=q13IlRJXPt8&t=318s)** Nope, sensors in GPU-Z still not being
+- **[05:20](https://www.youtube.com/watch?v=q13IlRJXPt8&t=320s)** read.
+- **[05:22](https://www.youtube.com/watch?v=q13IlRJXPt8&t=322s)** Trying to uninstall Copilot here. It's a
+- **[05:24](https://www.youtube.com/watch?v=q13IlRJXPt8&t=324s)** new Windows install.
+- **[05:27](https://www.youtube.com/watch?v=q13IlRJXPt8&t=327s)** And I also saw this Microsoft Bing. You
+- **[05:30](https://www.youtube.com/watch?v=q13IlRJXPt8&t=330s)** can't even uninstall that. Try to
+- **[05:32](https://www.youtube.com/watch?v=q13IlRJXPt8&t=332s)** terminate it.
+- **[05:34](https://www.youtube.com/watch?v=q13IlRJXPt8&t=334s)** But, nothing happens.
+- **[05:36](https://www.youtube.com/watch?v=q13IlRJXPt8&t=336s)** I thought that was like some sort of
+- **[05:37](https://www.youtube.com/watch?v=q13IlRJXPt8&t=337s)** kill switch to get it off your computer.
+- **[05:40](https://www.youtube.com/watch?v=q13IlRJXPt8&t=340s)** But, anyway, trying uh Superposition.
+- **[05:44](https://www.youtube.com/watch?v=q13IlRJXPt8&t=344s)** Saying I'm out of VRAM, which I think
+- **[05:46](https://www.youtube.com/watch?v=q13IlRJXPt8&t=346s)** it's not
+- **[05:48](https://www.youtube.com/watch?v=q13IlRJXPt8&t=348s)** working. Like it's not actually running
+- **[05:50](https://www.youtube.com/watch?v=q13IlRJXPt8&t=350s)** on the graphics card, running on the
+- **[05:52](https://www.youtube.com/watch?v=q13IlRJXPt8&t=352s)** IGPU. That's why it said that. And we're
+- **[05:54](https://www.youtube.com/watch?v=q13IlRJXPt8&t=354s)** like getting some artifacts.
+- **[05:57](https://www.youtube.com/watch?v=q13IlRJXPt8&t=357s)** So, that's cool. That's enough of that,
+- **[06:00](https://www.youtube.com/watch?v=q13IlRJXPt8&t=360s)** though. I thought this supported
+- **[06:02](https://www.youtube.com/watch?v=q13IlRJXPt8&t=362s)** DirectX, but maybe it's just a problem
+- **[06:04](https://www.youtube.com/watch?v=q13IlRJXPt8&t=364s)** with Superposition.
+- **[06:06](https://www.youtube.com/watch?v=q13IlRJXPt8&t=366s)** So, I'm going to run Slay the Spire and
+- **[06:09](https://www.youtube.com/watch?v=q13IlRJXPt8&t=369s)** you can see the GPU is being utilized.
+- **[06:11](https://www.youtube.com/watch?v=q13IlRJXPt8&t=371s)** So,
+- **[06:13](https://www.youtube.com/watch?v=q13IlRJXPt8&t=373s)** that great. Let's try Watch Dogs.
+- **[06:15](https://www.youtube.com/watch?v=q13IlRJXPt8&t=375s)** >> [snorts]
+- **[06:16](https://www.youtube.com/watch?v=q13IlRJXPt8&t=376s)** >> It's a great step from Slay the Spire to
+- **[06:19](https://www.youtube.com/watch?v=q13IlRJXPt8&t=379s)** Watch Dogs and it just crashed loading
+- **[06:21](https://www.youtube.com/watch?v=q13IlRJXPt8&t=381s)** shaders. So, I was thinking, what's
+- **[06:24](https://www.youtube.com/watch?v=q13IlRJXPt8&t=384s)** another game? Counter-Strike.
+- **[06:27](https://www.youtube.com/watch?v=q13IlRJXPt8&t=387s)** I was like, all right, let's try and win
+- **[06:28](https://www.youtube.com/watch?v=q13IlRJXPt8&t=388s)** a game, a competitive game of
+- **[06:30](https://www.youtube.com/watch?v=q13IlRJXPt8&t=390s)** Counter-Strike.
+- **[06:32](https://www.youtube.com/watch?v=q13IlRJXPt8&t=392s)** Well, the settings I loaded in with were
+- **[06:35](https://www.youtube.com/watch?v=q13IlRJXPt8&t=395s)** completely unplayable. Put me on medium.
+- **[06:38](https://www.youtube.com/watch?v=q13IlRJXPt8&t=398s)** So, I went to low on everything.
+- **[06:41](https://www.youtube.com/watch?v=q13IlRJXPt8&t=401s)** And like every time an enemy goes on the
+- **[06:43](https://www.youtube.com/watch?v=q13IlRJXPt8&t=403s)** screen, I just dropped to like one FPS.
+- **[06:46](https://www.youtube.com/watch?v=q13IlRJXPt8&t=406s)** So, this is my my death match gameplay.
+- **[06:51](https://www.youtube.com/watch?v=q13IlRJXPt8&t=411s)** Yep.
+- **[06:53](https://www.youtube.com/watch?v=q13IlRJXPt8&t=413s)** Doesn't matter.
+- **[06:55](https://www.youtube.com/watch?v=q13IlRJXPt8&t=415s)** This is just so choppy and like rubber
+- **[06:58](https://www.youtube.com/watch?v=q13IlRJXPt8&t=418s)** banding everywhere.
+- **[07:00](https://www.youtube.com/watch?v=q13IlRJXPt8&t=420s)** It's nothing like the 59 FPS I'm used to
+- **[07:03](https://www.youtube.com/watch?v=q13IlRJXPt8&t=423s)** playing on.
+- **[07:05](https://www.youtube.com/watch?v=q13IlRJXPt8&t=425s)** Well, three three kills here. That's not
+- **[07:07](https://www.youtube.com/watch?v=q13IlRJXPt8&t=427s)** too bad.
+- **[07:09](https://www.youtube.com/watch?v=q13IlRJXPt8&t=429s)** But this is just completely unplayable.
+- **[07:11](https://www.youtube.com/watch?v=q13IlRJXPt8&t=431s)** I would not subject myself to a
+- **[07:13](https://www.youtube.com/watch?v=q13IlRJXPt8&t=433s)** competitive match on this.
+- **[07:15](https://www.youtube.com/watch?v=q13IlRJXPt8&t=435s)** This is also in 720p.
+- **[07:18](https://www.youtube.com/watch?v=q13IlRJXPt8&t=438s)** So, this is as low as it can go and it's
+- **[07:21](https://www.youtube.com/watch?v=q13IlRJXPt8&t=441s)** still struggling.
+- **[07:24](https://www.youtube.com/watch?v=q13IlRJXPt8&t=444s)** So, maybe maybe this is worse than a GT
+- **[07:26](https://www.youtube.com/watch?v=q13IlRJXPt8&t=446s)** 1030. Any GT 1030 Counter-Strike players
+- **[07:30](https://www.youtube.com/watch?v=q13IlRJXPt8&t=450s)** out there want to let me know
+- **[07:33](https://www.youtube.com/watch?v=q13IlRJXPt8&t=453s)** what this looks like, how this compares.
+- **[07:37](https://www.youtube.com/watch?v=q13IlRJXPt8&t=457s)** Still not So, I'm getting kills here.
+- **[07:40](https://www.youtube.com/watch?v=q13IlRJXPt8&t=460s)** So, it can't be that bad.
+- **[07:44](https://www.youtube.com/watch?v=q13IlRJXPt8&t=464s)** I used to play on a MacBook Pro, so
+- **[07:47](https://www.youtube.com/watch?v=q13IlRJXPt8&t=467s)** it's probably about the same as that.
+- **[07:49](https://www.youtube.com/watch?v=q13IlRJXPt8&t=469s)** But that was CS: GO.
+- **[07:52](https://www.youtube.com/watch?v=q13IlRJXPt8&t=472s)** One HP in a dream.
+- **[07:54](https://www.youtube.com/watch?v=q13IlRJXPt8&t=474s)** Yeah.
+- **[07:55](https://www.youtube.com/watch?v=q13IlRJXPt8&t=475s)** Anyway.
+- **[07:56](https://www.youtube.com/watch?v=q13IlRJXPt8&t=476s)** So, I was thinking, we got to play a
+- **[07:58](https://www.youtube.com/watch?v=q13IlRJXPt8&t=478s)** game. Like death match doesn't really
+- **[08:00](https://www.youtube.com/watch?v=q13IlRJXPt8&t=480s)** count.
+- **[08:01](https://www.youtube.com/watch?v=q13IlRJXPt8&t=481s)** Maybe
+- **[08:03](https://www.youtube.com/watch?v=q13IlRJXPt8&t=483s)** play a game that you can run on
+- **[08:04](https://www.youtube.com/watch?v=q13IlRJXPt8&t=484s)** integrated graphics, like Dota 2.
+- **[08:07](https://www.youtube.com/watch?v=q13IlRJXPt8&t=487s)** So,
+- **[08:09](https://www.youtube.com/watch?v=q13IlRJXPt8&t=489s)** I loaded up Dota. I was expecting the
+- **[08:11](https://www.youtube.com/watch?v=q13IlRJXPt8&t=491s)** worst, but actually on low settings,
+- **[08:14](https://www.youtube.com/watch?v=q13IlRJXPt8&t=494s)** it's still I think pretty playable. I
+- **[08:17](https://www.youtube.com/watch?v=q13IlRJXPt8&t=497s)** mean,
+- **[08:19](https://www.youtube.com/watch?v=q13IlRJXPt8&t=499s)** you guys be the judge of that. So, I'm
+- **[08:21](https://www.youtube.com/watch?v=q13IlRJXPt8&t=501s)** in a turbo game. Turbo is like a sped up
+- **[08:24](https://www.youtube.com/watch?v=q13IlRJXPt8&t=504s)** version where you get more gold and
+- **[08:26](https://www.youtube.com/watch?v=q13IlRJXPt8&t=506s)** experience, so the game doesn't take
+- **[08:29](https://www.youtube.com/watch?v=q13IlRJXPt8&t=509s)** close to an hour, like in normal Dota
+- **[08:31](https://www.youtube.com/watch?v=q13IlRJXPt8&t=511s)** games, like 30 to 45 minutes.
+- **[08:35](https://www.youtube.com/watch?v=q13IlRJXPt8&t=515s)** I haven't played in months, but
+- **[08:37](https://www.youtube.com/watch?v=q13IlRJXPt8&t=517s)** anyway, got to farm up here.
+- **[08:42](https://www.youtube.com/watch?v=q13IlRJXPt8&t=522s)** Going to go in.
+- **[08:43](https://www.youtube.com/watch?v=q13IlRJXPt8&t=523s)** I'm not lagging at all. Maybe a little
+- **[08:46](https://www.youtube.com/watch?v=q13IlRJXPt8&t=526s)** choppy, but
+- **[08:48](https://www.youtube.com/watch?v=q13IlRJXPt8&t=528s)** I think it's pretty playable.
+- **[08:51](https://www.youtube.com/watch?v=q13IlRJXPt8&t=531s)** Just going to go die, of course.
+- **[08:55](https://www.youtube.com/watch?v=q13IlRJXPt8&t=535s)** Get my item, go in, die.
+- **[08:58](https://www.youtube.com/watch?v=q13IlRJXPt8&t=538s)** Surely it doesn't happen again.
+- **[09:02](https://www.youtube.com/watch?v=q13IlRJXPt8&t=542s)** It's happening again.
+- **[09:06](https://www.youtube.com/watch?v=q13IlRJXPt8&t=546s)** It's probably my team's fault here.
+- **[09:09](https://www.youtube.com/watch?v=q13IlRJXPt8&t=549s)** Couldn't be my fault. Maybe I'm I think
+- **[09:11](https://www.youtube.com/watch?v=q13IlRJXPt8&t=551s)** it's just I'm lagging. I mean, what
+- **[09:12](https://www.youtube.com/watch?v=q13IlRJXPt8&t=552s)** better way to test a graphics card than
+- **[09:14](https://www.youtube.com/watch?v=q13IlRJXPt8&t=554s)** play a game, right? It's the only game I
+- **[09:17](https://www.youtube.com/watch?v=q13IlRJXPt8&t=557s)** can play, I think. Slay the Spire,
+- **[09:19](https://www.youtube.com/watch?v=q13IlRJXPt8&t=559s)** probably, too, but
+- **[09:21](https://www.youtube.com/watch?v=q13IlRJXPt8&t=561s)** this actually has stuff going on. I
+- **[09:23](https://www.youtube.com/watch?v=q13IlRJXPt8&t=563s)** think in the team fights, it's a good
+- **[09:25](https://www.youtube.com/watch?v=q13IlRJXPt8&t=565s)** sort of test because
+- **[09:27](https://www.youtube.com/watch?v=q13IlRJXPt8&t=567s)** on my old MacBook, if something
+- **[09:30](https://www.youtube.com/watch?v=q13IlRJXPt8&t=570s)** happened, I'd freeze for a second, like
+- **[09:32](https://www.youtube.com/watch?v=q13IlRJXPt8&t=572s)** if there was a bunch of characters or a
+- **[09:33](https://www.youtube.com/watch?v=q13IlRJXPt8&t=573s)** bunch of creeps,
+- **[09:35](https://www.youtube.com/watch?v=q13IlRJXPt8&t=575s)** everything would just freeze up.
+- **[09:38](https://www.youtube.com/watch?v=q13IlRJXPt8&t=578s)** All right, now it's my turn.
+- **[09:40](https://www.youtube.com/watch?v=q13IlRJXPt8&t=580s)** Stop getting farmed. We got to farm up
+- **[09:42](https://www.youtube.com/watch?v=q13IlRJXPt8&t=582s)** the enemies now.
+- **[09:44](https://www.youtube.com/watch?v=q13IlRJXPt8&t=584s)** Turbo games, you're not you're not
+- **[09:46](https://www.youtube.com/watch?v=q13IlRJXPt8&t=586s)** playing to win, you're playing to farm
+- **[09:48](https://www.youtube.com/watch?v=q13IlRJXPt8&t=588s)** the enemy. It's about sending a message.
+- **[09:51](https://www.youtube.com/watch?v=q13IlRJXPt8&t=591s)** You shouldn't be tryharding and, you
+- **[09:53](https://www.youtube.com/watch?v=q13IlRJXPt8&t=593s)** know, going the meta heroes, meta
+- **[09:55](https://www.youtube.com/watch?v=q13IlRJXPt8&t=595s)** builds. I like to go like Shadow Fiend.
+- **[09:57](https://www.youtube.com/watch?v=q13IlRJXPt8&t=597s)** Right now I'm playing him. I like to go
+- **[09:59](https://www.youtube.com/watch?v=q13IlRJXPt8&t=599s)** support on Shadow Fiend, or go Pudge, no
+- **[10:03](https://www.youtube.com/watch?v=q13IlRJXPt8&t=603s)** items, Blink Dagger first item.
+- **[10:06](https://www.youtube.com/watch?v=q13IlRJXPt8&t=606s)** Don't even buy regen. Like that's that's
+- **[10:08](https://www.youtube.com/watch?v=q13IlRJXPt8&t=608s)** the point of turbo.
+- **[10:11](https://www.youtube.com/watch?v=q13IlRJXPt8&t=611s)** Need to win a team fight here or we're
+- **[10:13](https://www.youtube.com/watch?v=q13IlRJXPt8&t=613s)** going to lose. Here's the Centaur, farm
+- **[10:16](https://www.youtube.com/watch?v=q13IlRJXPt8&t=616s)** him up real quick.
+- **[10:17](https://www.youtube.com/watch?v=q13IlRJXPt8&t=617s)** And here's their whole team. Decide to
+- **[10:20](https://www.youtube.com/watch?v=q13IlRJXPt8&t=620s)** ult while they're all magic immune.
+- **[10:23](https://www.youtube.com/watch?v=q13IlRJXPt8&t=623s)** That's good.
+- **[10:26](https://www.youtube.com/watch?v=q13IlRJXPt8&t=626s)** Kill the Earthshaker, pop my lifesteal,
+- **[10:28](https://www.youtube.com/watch?v=q13IlRJXPt8&t=628s)** and then Invoker tornadoes. Only person
+- **[10:31](https://www.youtube.com/watch?v=q13IlRJXPt8&t=631s)** near me.
+- **[10:32](https://www.youtube.com/watch?v=q13IlRJXPt8&t=632s)** So, thanks. My team's fault, always.
+- **[10:35](https://www.youtube.com/watch?v=q13IlRJXPt8&t=635s)** Decide to push high ground. And I get
+- **[10:39](https://www.youtube.com/watch?v=q13IlRJXPt8&t=639s)** caught out. It's probably lagging.
+- **[10:40](https://www.youtube.com/watch?v=q13IlRJXPt8&t=640s)** That's probably why.
+- **[10:42](https://www.youtube.com/watch?v=q13IlRJXPt8&t=642s)** It's blaming it on the graphics card.
+- **[10:45](https://www.youtube.com/watch?v=q13IlRJXPt8&t=645s)** Now they're pushing us cuz we just got
+- **[10:46](https://www.youtube.com/watch?v=q13IlRJXPt8&t=646s)** wiped.
+- **[10:49](https://www.youtube.com/watch?v=q13IlRJXPt8&t=649s)** Need to defend.
+- **[10:51](https://www.youtube.com/watch?v=q13IlRJXPt8&t=651s)** Farm up the Centaur again.
+- **[10:54](https://www.youtube.com/watch?v=q13IlRJXPt8&t=654s)** Crystal Maiden's pretty easy.
+- **[10:57](https://www.youtube.com/watch?v=q13IlRJXPt8&t=657s)** Normally I wouldn't buy the BKB, the
+- **[10:58](https://www.youtube.com/watch?v=q13IlRJXPt8&t=658s)** magic immune item, but they just have so
+- **[11:01](https://www.youtube.com/watch?v=q13IlRJXPt8&t=661s)** many stuns that
+- **[11:03](https://www.youtube.com/watch?v=q13IlRJXPt8&t=663s)** just have to in this game. It's
+- **[11:05](https://www.youtube.com/watch?v=q13IlRJXPt8&t=665s)** definitely lagging here. Wouldn't have
+- **[11:06](https://www.youtube.com/watch?v=q13IlRJXPt8&t=666s)** gotten caught out like this.
+- **[11:09](https://www.youtube.com/watch?v=q13IlRJXPt8&t=669s)** Yeah, I lag. Had to let my team know.
+- **[11:12](https://www.youtube.com/watch?v=q13IlRJXPt8&t=672s)** Definitely wouldn't have gotten caught
+- **[11:13](https://www.youtube.com/watch?v=q13IlRJXPt8&t=673s)** out like that if I had a 50 90 rate.
+- **[11:16](https://www.youtube.com/watch?v=q13IlRJXPt8&t=676s)** It's not looking good.
+- **[11:19](https://www.youtube.com/watch?v=q13IlRJXPt8&t=679s)** They're about to take our middle
+- **[11:20](https://www.youtube.com/watch?v=q13IlRJXPt8&t=680s)** barracks.
+- **[11:22](https://www.youtube.com/watch?v=q13IlRJXPt8&t=682s)** I'm going to buy back. Being dead is
+- **[11:23](https://www.youtube.com/watch?v=q13IlRJXPt8&t=683s)** boring.
+- **[11:24](https://www.youtube.com/watch?v=q13IlRJXPt8&t=684s)** Help out the Lion.
+- **[11:26](https://www.youtube.com/watch?v=q13IlRJXPt8&t=686s)** Here comes our Invoker.
+- **[11:30](https://www.youtube.com/watch?v=q13IlRJXPt8&t=690s)** This guy's trying to win us the game.
+- **[11:36](https://www.youtube.com/watch?v=q13IlRJXPt8&t=696s)** He doesn't know. He doesn't know I
+- **[11:37](https://www.youtube.com/watch?v=q13IlRJXPt8&t=697s)** bought Satanic.
+- **[11:39](https://www.youtube.com/watch?v=q13IlRJXPt8&t=699s)** Just heal the fool.
+- **[11:41](https://www.youtube.com/watch?v=q13IlRJXPt8&t=701s)** Click him down. Easy.
+- **[11:46](https://www.youtube.com/watch?v=q13IlRJXPt8&t=706s)** You can give him a little tip with Dota
+- **[11:47](https://www.youtube.com/watch?v=q13IlRJXPt8&t=707s)** shards or for whatever that's worth.
+- **[11:50](https://www.youtube.com/watch?v=q13IlRJXPt8&t=710s)** And then run it down.
+- **[11:52](https://www.youtube.com/watch?v=q13IlRJXPt8&t=712s)** Kill the Centaur. This guy's just
+- **[11:53](https://www.youtube.com/watch?v=q13IlRJXPt8&t=713s)** getting farmed up all game.
+- **[11:56](https://www.youtube.com/watch?v=q13IlRJXPt8&t=716s)** There's just nothing you can do about
+- **[11:57](https://www.youtube.com/watch?v=q13IlRJXPt8&t=717s)** it.
+- **[11:59](https://www.youtube.com/watch?v=q13IlRJXPt8&t=719s)** Crystal Maiden again. Who does this guy
+- **[12:00](https://www.youtube.com/watch?v=q13IlRJXPt8&t=720s)** think he is?
+- **[12:05](https://www.youtube.com/watch?v=q13IlRJXPt8&t=725s)** Yeah.
+- **[12:07](https://www.youtube.com/watch?v=q13IlRJXPt8&t=727s)** I think I'm getting all my kills stolen
+- **[12:09](https://www.youtube.com/watch?v=q13IlRJXPt8&t=729s)** this game, too.
+- **[12:11](https://www.youtube.com/watch?v=q13IlRJXPt8&t=731s)** Probably this Dragon Knight.
+- **[12:14](https://www.youtube.com/watch?v=q13IlRJXPt8&t=734s)** Yeah, Earthshaker comes, cleans up.
+- **[12:17](https://www.youtube.com/watch?v=q13IlRJXPt8&t=737s)** It's not a problem for me, though.
+- **[12:22](https://www.youtube.com/watch?v=q13IlRJXPt8&t=742s)** Yeah.
+- **[12:24](https://www.youtube.com/watch?v=q13IlRJXPt8&t=744s)** He thinks he's safe over there. Look at
+- **[12:25](https://www.youtube.com/watch?v=q13IlRJXPt8&t=745s)** him.
+- **[12:26](https://www.youtube.com/watch?v=q13IlRJXPt8&t=746s)** He thinks he's safe.
+- **[12:30](https://www.youtube.com/watch?v=q13IlRJXPt8&t=750s)** Nice try.
+- **[12:34](https://www.youtube.com/watch?v=q13IlRJXPt8&t=754s)** Yeah.
+- **[12:37](https://www.youtube.com/watch?v=q13IlRJXPt8&t=757s)** And that is game.
+- **[12:39](https://www.youtube.com/watch?v=q13IlRJXPt8&t=759s)** That is game. The message has been sent.
+- **[12:42](https://www.youtube.com/watch?v=q13IlRJXPt8&t=762s)** They've been farmed. It's over.
+- **[12:44](https://www.youtube.com/watch?v=q13IlRJXPt8&t=764s)** Centaur's back. Just ignore this guy.
+- **[12:48](https://www.youtube.com/watch?v=q13IlRJXPt8&t=768s)** Just useless all game.
+- **[12:50](https://www.youtube.com/watch?v=q13IlRJXPt8&t=770s)** Just goes in and dies.
+- **[12:52](https://www.youtube.com/watch?v=q13IlRJXPt8&t=772s)** Got the Divine Rapier. It's like a
+- **[12:54](https://www.youtube.com/watch?v=q13IlRJXPt8&t=774s)** Divine Rapier. When you lose it, it's
+- **[12:56](https://www.youtube.com/watch?v=q13IlRJXPt8&t=776s)** gone forever.
+- **[12:59](https://www.youtube.com/watch?v=q13IlRJXPt8&t=779s)** Hit a little old here again. Everyone's
+- **[13:01](https://www.youtube.com/watch?v=q13IlRJXPt8&t=781s)** magic immune, but it doesn't matter.
+- **[13:03](https://www.youtube.com/watch?v=q13IlRJXPt8&t=783s)** Doing a bunch of right-click damage.
+- **[13:05](https://www.youtube.com/watch?v=q13IlRJXPt8&t=785s)** What's this guy doing? See, look at
+- **[13:07](https://www.youtube.com/watch?v=q13IlRJXPt8&t=787s)** this. Lion's triple kill. Yeah, Lion did
+- **[13:10](https://www.youtube.com/watch?v=q13IlRJXPt8&t=790s)** all that for sure.
+- **[13:13](https://www.youtube.com/watch?v=q13IlRJXPt8&t=793s)** Earthshaker bought back just to get
+- **[13:15](https://www.youtube.com/watch?v=q13IlRJXPt8&t=795s)** farmed up one last time.
+- **[13:17](https://www.youtube.com/watch?v=q13IlRJXPt8&t=797s)** That was nice of him.
+- **[13:19](https://www.youtube.com/watch?v=q13IlRJXPt8&t=799s)** All right, so that concludes you can win
+- **[13:22](https://www.youtube.com/watch?v=q13IlRJXPt8&t=802s)** a game of Dota 2 Turbo
+- **[13:25](https://www.youtube.com/watch?v=q13IlRJXPt8&t=805s)** on a Chinese GPU. It's possible. So, if
+- **[13:27](https://www.youtube.com/watch?v=q13IlRJXPt8&t=807s)** anyone is wondering,
+- **[13:29](https://www.youtube.com/watch?v=q13IlRJXPt8&t=809s)** that's my review. I'll give it a 10 out
+- **[13:31](https://www.youtube.com/watch?v=q13IlRJXPt8&t=811s)** of 10.
+- **[13:32](https://www.youtube.com/watch?v=q13IlRJXPt8&t=812s)** Got MVP stolen from me. Crystal Maiden
+- **[13:34](https://www.youtube.com/watch?v=q13IlRJXPt8&t=814s)** is bald. What do you think about my
+- **[13:36](https://www.youtube.com/watch?v=q13IlRJXPt8&t=816s)** testing methods? How else are you
+- **[13:38](https://www.youtube.com/watch?v=q13IlRJXPt8&t=818s)** supposed to test a graphics card other
+- **[13:40](https://www.youtube.com/watch?v=q13IlRJXPt8&t=820s)** than a little game? Make sure to
+- **[13:42](https://www.youtube.com/watch?v=q13IlRJXPt8&t=822s)** subscribe. Let me know if I should do
+- **[13:43](https://www.youtube.com/watch?v=q13IlRJXPt8&t=823s)** more videos like this.

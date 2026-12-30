@@ -1,0 +1,280 @@
+# Golden Bin RTX 4070ti Super, Capacitor and Shunt Modded
+
+- **Canal:** BlightedAgent67
+- **URL:** https://www.youtube.com/watch?v=diSuBf99zMs
+
+---
+
+- **[00:00](https://www.youtube.com/watch?v=diSuBf99zMs&t=0s)** No vídeo de hoje, vou fazer um overclock
+- **[00:02](https://www.youtube.com/watch?v=diSuBf99zMs&t=2s)** nesta 4070 Ti Super montada com troca de
+- **[00:04](https://www.youtube.com/watch?v=diSuBf99zMs&t=4s)** placa personalizada.
+- **[00:06](https://www.youtube.com/watch?v=diSuBf99zMs&t=6s)** Eu a fiz no meu desafio de soldagem e
+- **[00:08](https://www.youtube.com/watch?v=diSuBf99zMs&t=8s)** descobri que este núcleo faz overclock
+- **[00:10](https://www.youtube.com/watch?v=diSuBf99zMs&t=10s)** extremamente bem.
+- **[00:12](https://www.youtube.com/watch?v=diSuBf99zMs&t=12s)** Então, aqui está apenas um breve resumo
+- **[00:14](https://www.youtube.com/watch?v=diSuBf99zMs&t=14s)** do que fiz para montar esta placa.
+- **[00:16](https://www.youtube.com/watch?v=diSuBf99zMs&t=16s)** Retirei todos os chips de uma placa da
+- **[00:18](https://www.youtube.com/watch?v=diSuBf99zMs&t=18s)** Gigabyte. E como é o núcleo AD102, ele
+- **[00:21](https://www.youtube.com/watch?v=diSuBf99zMs&t=21s)** cabe em uma placa de circuito da 4090.
+- **[00:23](https://www.youtube.com/watch?v=diSuBf99zMs&t=23s)** Então, pedi esta placa Asus Strix sem
+- **[00:27](https://www.youtube.com/watch?v=diSuBf99zMs&t=27s)** núcleo e sem VRAM e soldei tudo nela.
+- **[00:30](https://www.youtube.com/watch?v=diSuBf99zMs&t=30s)** Isso só funciona com a variante AD102. A
+- **[00:34](https://www.youtube.com/watch?v=diSuBf99zMs&t=34s)** AD103 simplesmente não é compatível.
+- **[00:37](https://www.youtube.com/watch?v=diSuBf99zMs&t=37s)** Acho que você poderia soldá-la em uma
+- **[00:39](https://www.youtube.com/watch?v=diSuBf99zMs&t=39s)** placa de 4080, mas não há muita
+- **[00:40](https://www.youtube.com/watch?v=diSuBf99zMs&t=40s)** diferença ali.
+- **[00:43](https://www.youtube.com/watch?v=diSuBf99zMs&t=43s)** Ao gravar a BIOS, como esta placa não
+- **[00:45](https://www.youtube.com/watch?v=diSuBf99zMs&t=45s)** foi feita para ela, e foi um pouco
+- **[00:47](https://www.youtube.com/watch?v=diSuBf99zMs&t=47s)** difícil encontrar uma que correspondesse
+- **[00:50](https://www.youtube.com/watch?v=diSuBf99zMs&t=50s)** ao ID do dispositivo para este núcleo,
+- **[00:52](https://www.youtube.com/watch?v=diSuBf99zMs&t=52s)** notei que eu limitava em 285 W, embora a
+- **[00:55](https://www.youtube.com/watch?v=diSuBf99zMs&t=55s)** BIOS dissesse que chegava a 325 W. Então
+- **[00:57](https://www.youtube.com/watch?v=diSuBf99zMs&t=57s)** , estou fazendo um rápido "shunt mod"
+- **[01:00](https://www.youtube.com/watch?v=diSuBf99zMs&t=60s)** aqui.
+- **[01:01](https://www.youtube.com/watch?v=diSuBf99zMs&t=61s)** Isso apenas engana o controlador para
+- **[01:03](https://www.youtube.com/watch?v=diSuBf99zMs&t=63s)** que ele pense que está consumindo metade
+- **[01:06](https://www.youtube.com/watch?v=diSuBf99zMs&t=66s)** da energia real, porque estou
+- **[01:07](https://www.youtube.com/watch?v=diSuBf99zMs&t=67s)** adicionando outro resistor de 2 miliohms
+- **[01:10](https://www.youtube.com/watch?v=diSuBf99zMs&t=70s)** em paralelo com o que já existe.
+- **[01:12](https://www.youtube.com/watch?v=diSuBf99zMs&t=72s)** Portanto, qualquer leitura de energia
+- **[01:13](https://www.youtube.com/watch?v=diSuBf99zMs&t=73s)** que obtivermos do conector 12VHPWR será
+- **[01:15](https://www.youtube.com/watch?v=diSuBf99zMs&t=75s)** , na verdade, metade do que está sendo
+- **[01:17](https://www.youtube.com/watch?v=diSuBf99zMs&t=77s)** consumido. Isso não é uma preocupação
+- **[01:20](https://www.youtube.com/watch?v=diSuBf99zMs&t=80s)** neste caso quanto à segurança ou
+- **[01:22](https://www.youtube.com/watch?v=diSuBf99zMs&t=82s)** derretimento, já que esta placa suporta
+- **[01:25](https://www.youtube.com/watch?v=diSuBf99zMs&t=85s)** mais de 450 W e nunca consumirá tanta
+- **[01:27](https://www.youtube.com/watch?v=diSuBf99zMs&t=87s)** energia. Executei um teste no Speedway
+- **[01:30](https://www.youtube.com/watch?v=diSuBf99zMs&t=90s)** sem overclock, apenas nas configurações
+- **[01:32](https://www.youtube.com/watch?v=diSuBf99zMs&t=92s)** de fábrica. Parece que já estamos
+- **[01:33](https://www.youtube.com/watch?v=diSuBf99zMs&t=93s)** obtendo uma pontuação acima da média.
+- **[01:35](https://www.youtube.com/watch?v=diSuBf99zMs&t=95s)** Então, isso é bom.
+- **[01:37](https://www.youtube.com/watch?v=diSuBf99zMs&t=97s)** Descobri que 2000 na memória e 275 era
+- **[01:41](https://www.youtube.com/watch?v=diSuBf99zMs&t=101s)** um overclock estável.
+- **[01:44](https://www.youtube.com/watch?v=diSuBf99zMs&t=104s)** Então, vou rodar isso agora.
+- **[01:46](https://www.youtube.com/watch?v=diSuBf99zMs&t=106s)** Vou colocar os ventiladores e o limite
+- **[01:48](https://www.youtube.com/watch?v=diSuBf99zMs&t=108s)** de energia no máximo. Acho que estamos
+- **[01:50](https://www.youtube.com/watch?v=diSuBf99zMs&t=110s)** usando uns 330, 350 W no máximo.
+- **[01:53](https://www.youtube.com/watch?v=diSuBf99zMs&t=113s)** Portanto, não há preocupação de derreter
+- **[01:56](https://www.youtube.com/watch?v=diSuBf99zMs&t=116s)** nosso conector 12VHPWR.
+- **[01:58](https://www.youtube.com/watch?v=diSuBf99zMs&t=118s)** De qualquer forma, esta é a nossa
+- **[02:00](https://www.youtube.com/watch?v=diSuBf99zMs&t=120s)** pontuação com essas configurações, bem
+- **[02:02](https://www.youtube.com/watch?v=diSuBf99zMs&t=122s)** acima da média. Esta é a primeira vez
+- **[02:04](https://www.youtube.com/watch?v=diSuBf99zMs&t=124s)** que tento fazer algo que você poderia
+- **[02:06](https://www.youtube.com/watch?v=diSuBf99zMs&t=126s)** chamar de overclock extremo. Talvez seja
+- **[02:09](https://www.youtube.com/watch?v=diSuBf99zMs&t=129s)** apenas um overclock normal, já que não
+- **[02:11](https://www.youtube.com/watch?v=diSuBf99zMs&t=131s)** estou usando nitrogênio líquido ou
+- **[02:13](https://www.youtube.com/watch?v=diSuBf99zMs&t=133s)** resfriamento a água, é apenas no ar.
+- **[02:15](https://www.youtube.com/watch?v=diSuBf99zMs&t=135s)** Então, eu realmente não sei o que estou
+- **[02:18](https://www.youtube.com/watch?v=diSuBf99zMs&t=138s)** fazendo. Estou apenas tentando encontrar
+- **[02:20](https://www.youtube.com/watch?v=diSuBf99zMs&t=140s)** um overclock estável e executá-lo.
+- **[02:22](https://www.youtube.com/watch?v=diSuBf99zMs&t=142s)** Hum, então, sim, qualquer coisa acima de
+- **[02:25](https://www.youtube.com/watch?v=diSuBf99zMs&t=145s)** 2.000 na minha memória causava
+- **[02:27](https://www.youtube.com/watch?v=diSuBf99zMs&t=147s)** travamento. Então, este teste travou.
+- **[02:30](https://www.youtube.com/watch?v=diSuBf99zMs&t=150s)** Se eu tiver alguma chance de fazer um
+- **[02:31](https://www.youtube.com/watch?v=diSuBf99zMs&t=151s)** overclock maior, preciso resfriar a
+- **[02:32](https://www.youtube.com/watch?v=diSuBf99zMs&t=152s)** placa.
+- **[02:34](https://www.youtube.com/watch?v=diSuBf99zMs&t=154s)** Como estou usando ar, a única opção que
+- **[02:36](https://www.youtube.com/watch?v=diSuBf99zMs&t=156s)** tive foi ir até a garagem e abrir a
+- **[02:38](https://www.youtube.com/watch?v=diSuBf99zMs&t=158s)** porta.
+- **[02:39](https://www.youtube.com/watch?v=diSuBf99zMs&t=159s)** Então, é isso que estou fazendo aqui. Eu
+- **[02:41](https://www.youtube.com/watch?v=diSuBf99zMs&t=161s)** tenho um pequeno monitor portátil
+- **[02:43](https://www.youtube.com/watch?v=diSuBf99zMs&t=163s)** configurado e estava testando a placa
+- **[02:45](https://www.youtube.com/watch?v=diSuBf99zMs&t=165s)** dessa forma.
+- **[02:47](https://www.youtube.com/watch?v=diSuBf99zMs&t=167s)** Acho que, antes de começar o teste, a
+- **[02:50](https://www.youtube.com/watch?v=diSuBf99zMs&t=170s)** temperatura do núcleo estava em 18 ° C e
+- **[02:53](https://www.youtube.com/watch?v=diSuBf99zMs&t=173s)** fazia uns 10 ° C lá fora.
+- **[02:56](https://www.youtube.com/watch?v=diSuBf99zMs&t=176s)** Não estava super frio, mas com certeza
+- **[02:58](https://www.youtube.com/watch?v=diSuBf99zMs&t=178s)** estava mais frio que no meu quarto.
+- **[03:00](https://www.youtube.com/watch?v=diSuBf99zMs&t=180s)** Descobri bem rápido que não sou muito fã
+- **[03:02](https://www.youtube.com/watch?v=diSuBf99zMs&t=182s)** dessa coisa de fazer overclock para
+- **[03:04](https://www.youtube.com/watch?v=diSuBf99zMs&t=184s)** benchmark.
+- **[03:05](https://www.youtube.com/watch?v=diSuBf99zMs&t=185s)** Com as pontuações, leva tempo demais.
+- **[03:09](https://www.youtube.com/watch?v=diSuBf99zMs&t=189s)** Eu preferiria estar jogando, fazendo
+- **[03:12](https://www.youtube.com/watch?v=diSuBf99zMs&t=192s)** vídeos ou soldando, sabe. Tipo, trava de
+- **[03:15](https://www.youtube.com/watch?v=diSuBf99zMs&t=195s)** novo e você tem que começar tudo do zero
+- **[03:17](https://www.youtube.com/watch?v=diSuBf99zMs&t=197s)** .
+- **[03:18](https://www.youtube.com/watch?v=diSuBf99zMs&t=198s)** Eu estava rodando apenas o Speedway,
+- **[03:20](https://www.youtube.com/watch?v=diSuBf99zMs&t=200s)** acho que porque é o mais curto.
+- **[03:22](https://www.youtube.com/watch?v=diSuBf99zMs&t=202s)** O melhor overclock que consegui foi
+- **[03:26](https://www.youtube.com/watch?v=diSuBf99zMs&t=206s)** 3.150 MHz no núcleo e 1.563 MHz na
+- **[03:29](https://www.youtube.com/watch?v=diSuBf99zMs&t=209s)** memória. Notei no placar que outras
+- **[03:32](https://www.youtube.com/watch?v=diSuBf99zMs&t=212s)** pessoas estavam conseguindo um clock de
+- **[03:34](https://www.youtube.com/watch?v=diSuBf99zMs&t=214s)** memória maior que o meu.
+- **[03:35](https://www.youtube.com/watch?v=diSuBf99zMs&t=215s)** Então, por melhor que fosse o OC de
+- **[03:37](https://www.youtube.com/watch?v=diSuBf99zMs&t=217s)** núcleo que eu conseguisse, não dava para
+- **[03:39](https://www.youtube.com/watch?v=diSuBf99zMs&t=219s)** igualar com o controlador de memória, ou
+- **[03:42](https://www.youtube.com/watch?v=diSuBf99zMs&t=222s)** talvez houvesse um chip de memória ruim
+- **[03:44](https://www.youtube.com/watch?v=diSuBf99zMs&t=224s)** que não fazia overclock tão bem.
+- **[03:46](https://www.youtube.com/watch?v=diSuBf99zMs&t=226s)** Olhando os dados do sensor no GPU-Z,
+- **[03:49](https://www.youtube.com/watch?v=diSuBf99zMs&t=229s)** podemos ver nosso clock de núcleo em
+- **[03:52](https://www.youtube.com/watch?v=diSuBf99zMs&t=232s)** 3.150 e nosso clock de memória em 1.563
+- **[03:55](https://www.youtube.com/watch?v=diSuBf99zMs&t=235s)** .
+- **[03:56](https://www.youtube.com/watch?v=diSuBf99zMs&t=236s)** E nosso motivo de limitação de
+- **[03:58](https://www.youtube.com/watch?v=diSuBf99zMs&t=238s)** desempenho, "perf cap", indica Vrel, ou
+- **[04:00](https://www.youtube.com/watch?v=diSuBf99zMs&t=240s)** regulação de voltagem. Não estou muito
+- **[04:03](https://www.youtube.com/watch?v=diSuBf99zMs&t=243s)** interessado em modificar voltagem ou
+- **[04:04](https://www.youtube.com/watch?v=diSuBf99zMs&t=244s)** sobrecarregar esta placa, já que vou
+- **[04:06](https://www.youtube.com/watch?v=diSuBf99zMs&t=246s)** vendê-la.
+- **[04:08](https://www.youtube.com/watch?v=diSuBf99zMs&t=248s)** Então, vou fazer uma modificação no
+- **[04:09](https://www.youtube.com/watch?v=diSuBf99zMs&t=249s)** capacitor, o que deve ajudar com essa
+- **[04:11](https://www.youtube.com/watch?v=diSuBf99zMs&t=251s)** regulação de voltagem e suavizar um
+- **[04:13](https://www.youtube.com/watch?v=diSuBf99zMs&t=253s)** pouco o ruído.
+- **[04:14](https://www.youtube.com/watch?v=diSuBf99zMs&t=254s)** Então, vou seguir em frente e fazer isso
+- **[04:16](https://www.youtube.com/watch?v=diSuBf99zMs&t=256s)** .
+- **[04:16](https://www.youtube.com/watch?v=diSuBf99zMs&t=256s)** O plano é empilhar outro capacitor sobre
+- **[04:19](https://www.youtube.com/watch?v=diSuBf99zMs&t=259s)** o que já está lá, colocando um pouco de
+- **[04:21](https://www.youtube.com/watch?v=diSuBf99zMs&t=261s)** fluxo e solda com chumbo no topo de cada
+- **[04:23](https://www.youtube.com/watch?v=diSuBf99zMs&t=263s)** um, e depois apenas colocar um novo em
+- **[04:26](https://www.youtube.com/watch?v=diSuBf99zMs&t=266s)** cima, tomando cuidado para não criar
+- **[04:28](https://www.youtube.com/watch?v=diSuBf99zMs&t=268s)** pontes entre eles, porque a polaridade
+- **[04:30](https://www.youtube.com/watch?v=diSuBf99zMs&t=270s)** inverte em certo ponto e você acabaria
+- **[04:32](https://www.youtube.com/watch?v=diSuBf99zMs&t=272s)** colocando o trilho do núcleo em curto
+- **[04:34](https://www.youtube.com/watch?v=diSuBf99zMs&t=274s)** com o terra.
+- **[04:36](https://www.youtube.com/watch?v=diSuBf99zMs&t=276s)** Enquanto gravo o vídeo, me pergunto por
+- **[04:39](https://www.youtube.com/watch?v=diSuBf99zMs&t=279s)** que não removi os capacitores de tântalo
+- **[04:42](https://www.youtube.com/watch?v=diSuBf99zMs&t=282s)** e adicionei mais MLCCs, ou capacitores
+- **[04:44](https://www.youtube.com/watch?v=diSuBf99zMs&t=284s)** cerâmicos multicamadas, porque o motivo
+- **[04:47](https://www.youtube.com/watch?v=diSuBf99zMs&t=287s)** de você querer esses capacitores de
+- **[04:49](https://www.youtube.com/watch?v=diSuBf99zMs&t=289s)** tântalo é como uma capacitância de carga
+- **[04:52](https://www.youtube.com/watch?v=diSuBf99zMs&t=292s)** que a GPU pode extrair energia
+- **[04:54](https://www.youtube.com/watch?v=diSuBf99zMs&t=294s)** instantaneamente, mais rápido do que os
+- **[04:57](https://www.youtube.com/watch?v=diSuBf99zMs&t=297s)** VRMs conseguem responder.
+- **[04:59](https://www.youtube.com/watch?v=diSuBf99zMs&t=299s)** Mas não estamos usando muita energia
+- **[05:02](https://www.youtube.com/watch?v=diSuBf99zMs&t=302s)** aqui, comparado a uma 4090. Portanto, já
+- **[05:04](https://www.youtube.com/watch?v=diSuBf99zMs&t=304s)** há capacitância de carga de sobra.
+- **[05:07](https://www.youtube.com/watch?v=diSuBf99zMs&t=307s)** Os MLCCs vão filtrar certas frequências
+- **[05:10](https://www.youtube.com/watch?v=diSuBf99zMs&t=310s)** . É por isso que existem os maiores, os
+- **[05:13](https://www.youtube.com/watch?v=diSuBf99zMs&t=313s)** médios e os bem pequenos. Cada um é para
+- **[05:15](https://www.youtube.com/watch?v=diSuBf99zMs&t=315s)** uma frequência diferente que será
+- **[05:17](https://www.youtube.com/watch?v=diSuBf99zMs&t=317s)** filtrada para o terra.
+- **[05:19](https://www.youtube.com/watch?v=diSuBf99zMs&t=319s)** Então, sim, eu definitivamente deveria
+- **[05:22](https://www.youtube.com/watch?v=diSuBf99zMs&t=322s)** ter feito isso, e isso explicaria por
+- **[05:24](https://www.youtube.com/watch?v=diSuBf99zMs&t=324s)** que, na verdade, não mudou nada nas
+- **[05:27](https://www.youtube.com/watch?v=diSuBf99zMs&t=327s)** minhas pontuações. O trabalho de solda
+- **[05:29](https://www.youtube.com/watch?v=diSuBf99zMs&t=329s)** também não ficou lá muito bom. Essas não
+- **[05:32](https://www.youtube.com/watch?v=diSuBf99zMs&t=332s)** são fáceis.
+- **[05:33](https://www.youtube.com/watch?v=diSuBf99zMs&t=333s)** Vou limpar isso aqui e depois rodar mais
+- **[05:35](https://www.youtube.com/watch?v=diSuBf99zMs&t=335s)** um pouco.
+- **[05:36](https://www.youtube.com/watch?v=diSuBf99zMs&t=336s)** Essa foi a melhor pontuação que consegui
+- **[05:40](https://www.youtube.com/watch?v=diSuBf99zMs&t=340s)** , 7529.
+- **[05:42](https://www.youtube.com/watch?v=diSuBf99zMs&t=342s)** E isso me coloca em terceiro lugar para
+- **[05:45](https://www.youtube.com/watch?v=diSuBf99zMs&t=345s)** a 4070 Ti Super. Estou usando o 14900K
+- **[05:48](https://www.youtube.com/watch?v=diSuBf99zMs&t=348s)** em uma placa Apex com minha memória DDR5
+- **[05:51](https://www.youtube.com/watch?v=diSuBf99zMs&t=351s)** SODIMM convertida.
+- **[05:53](https://www.youtube.com/watch?v=diSuBf99zMs&t=353s)** Ela está rodando a 7800 megatransfers,
+- **[05:56](https://www.youtube.com/watch?v=diSuBf99zMs&t=356s)** creio que CL38.
+- **[05:59](https://www.youtube.com/watch?v=diSuBf99zMs&t=359s)** Meu i9, infelizmente, é como um SP92.
+- **[06:03](https://www.youtube.com/watch?v=diSuBf99zMs&t=363s)** Então, é uma categoria bem baixa.
+- **[06:05](https://www.youtube.com/watch?v=diSuBf99zMs&t=365s)** Só consegui deixar estável em 5.4 GHz
+- **[06:08](https://www.youtube.com/watch?v=diSuBf99zMs&t=368s)** nele.
+- **[06:10](https://www.youtube.com/watch?v=diSuBf99zMs&t=370s)** Portanto, não os 6 GHz ou mais em todos
+- **[06:13](https://www.youtube.com/watch?v=diSuBf99zMs&t=373s)** os núcleos que o pessoal do XOC usa.
+- **[06:16](https://www.youtube.com/watch?v=diSuBf99zMs&t=376s)** Então, não tenho certeza de quanto isso
+- **[06:17](https://www.youtube.com/watch?v=diSuBf99zMs&t=377s)** afetou minha pontuação.
+- **[06:19](https://www.youtube.com/watch?v=diSuBf99zMs&t=379s)** O principal benefício para mim de ter
+- **[06:21](https://www.youtube.com/watch?v=diSuBf99zMs&t=381s)** uma 4070 Ti de boa qualidade é o
+- **[06:23](https://www.youtube.com/watch?v=diSuBf99zMs&t=383s)** undervolting.
+- **[06:25](https://www.youtube.com/watch?v=diSuBf99zMs&t=385s)** Assim, podemos obter um clock maior com
+- **[06:27](https://www.youtube.com/watch?v=diSuBf99zMs&t=387s)** voltagem menor, o que deixará o sistema
+- **[06:30](https://www.youtube.com/watch?v=diSuBf99zMs&t=390s)** mais frio e silencioso com este cooler
+- **[06:32](https://www.youtube.com/watch?v=diSuBf99zMs&t=392s)** de 4090.
+- **[06:33](https://www.youtube.com/watch?v=diSuBf99zMs&t=393s)** Então, vou fazer o undervolt agora para
+- **[06:35](https://www.youtube.com/watch?v=diSuBf99zMs&t=395s)** mostrar como eu faço. Abra o editor de
+- **[06:38](https://www.youtube.com/watch?v=diSuBf99zMs&t=398s)** curva no MSI Afterburner.
+- **[06:40](https://www.youtube.com/watch?v=diSuBf99zMs&t=400s)** Esta é a curva VF ou curva de voltagem e
+- **[06:42](https://www.youtube.com/watch?v=diSuBf99zMs&t=402s)** frequência. É aqui que definimos em qual
+- **[06:45](https://www.youtube.com/watch?v=diSuBf99zMs&t=405s)** voltagem atingiremos uma certa
+- **[06:46](https://www.youtube.com/watch?v=diSuBf99zMs&t=406s)** frequência.
+- **[06:47](https://www.youtube.com/watch?v=diSuBf99zMs&t=407s)** Então, movi de 1 volt para 3 GHz. Vou
+- **[06:52](https://www.youtube.com/watch?v=diSuBf99zMs&t=412s)** clicar em aplicar.
+- **[06:53](https://www.youtube.com/watch?v=diSuBf99zMs&t=413s)** Não travou ainda.
+- **[06:56](https://www.youtube.com/watch?v=diSuBf99zMs&t=416s)** Apenas verificando se a voltagem está
+- **[06:58](https://www.youtube.com/watch?v=diSuBf99zMs&t=418s)** realmente seguindo a curva.
+- **[07:00](https://www.youtube.com/watch?v=diSuBf99zMs&t=420s)** Vou tentar baixar um pouco mais, já que
+- **[07:02](https://www.youtube.com/watch?v=diSuBf99zMs&t=422s)** não travou de imediato.
+- **[07:05](https://www.youtube.com/watch?v=diSuBf99zMs&t=425s)** Ele não gostou disso.
+- **[07:07](https://www.youtube.com/watch?v=diSuBf99zMs&t=427s)** Como você pode ver no Heaven, há alguns
+- **[07:09](https://www.youtube.com/watch?v=diSuBf99zMs&t=429s)** artefatos aparecendo.
+- **[07:10](https://www.youtube.com/watch?v=diSuBf99zMs&t=430s)** Então, vou redefinir isso. Esses são o
+- **[07:13](https://www.youtube.com/watch?v=diSuBf99zMs&t=433s)** tipo de artefatos que você não quer ver
+- **[07:16](https://www.youtube.com/watch?v=diSuBf99zMs&t=436s)** ao rodar sua placa em stock.
+- **[07:18](https://www.youtube.com/watch?v=diSuBf99zMs&t=438s)** É assim que um núcleo morto ou degradado
+- **[07:20](https://www.youtube.com/watch?v=diSuBf99zMs&t=440s)** se parece.
+- **[07:22](https://www.youtube.com/watch?v=diSuBf99zMs&t=442s)** Então, se você vir isso rodando em stock
+- **[07:25](https://www.youtube.com/watch?v=diSuBf99zMs&t=445s)** , talvez seja bom aumentar a voltagem e
+- **[07:27](https://www.youtube.com/watch?v=diSuBf99zMs&t=447s)** reduzir o clock da sua placa.
+- **[07:30](https://www.youtube.com/watch?v=diSuBf99zMs&t=450s)** Ou seja, basicamente o oposto do que
+- **[07:31](https://www.youtube.com/watch?v=diSuBf99zMs&t=451s)** estou fazendo aqui.
+- **[07:33](https://www.youtube.com/watch?v=diSuBf99zMs&t=453s)** Você iria querer uma voltagem maior em
+- **[07:35](https://www.youtube.com/watch?v=diSuBf99zMs&t=455s)** uma frequência menor.
+- **[07:37](https://www.youtube.com/watch?v=diSuBf99zMs&t=457s)** Mas enfim, estou aumentando um pouco
+- **[07:39](https://www.youtube.com/watch?v=diSuBf99zMs&t=459s)** mais, tentando obter mais estabilidade
+- **[07:41](https://www.youtube.com/watch?v=diSuBf99zMs&t=461s)** com uma voltagem maior. Na fórmula usada
+- **[07:43](https://www.youtube.com/watch?v=diSuBf99zMs&t=463s)** para calcular a potência de uma GPU,
+- **[07:46](https://www.youtube.com/watch?v=diSuBf99zMs&t=466s)** neste caso, a voltagem é elevada ao
+- **[07:48](https://www.youtube.com/watch?v=diSuBf99zMs&t=468s)** quadrado. Então, quanto mais pudermos
+- **[07:50](https://www.youtube.com/watch?v=diSuBf99zMs&t=470s)** baixar a voltagem, exponencialmente
+- **[07:52](https://www.youtube.com/watch?v=diSuBf99zMs&t=472s)** economizaremos energia e, portanto,
+- **[07:55](https://www.youtube.com/watch?v=diSuBf99zMs&t=475s)** calor.
+- **[07:56](https://www.youtube.com/watch?v=diSuBf99zMs&t=476s)** E, obviamente, o contrário também vale:
+- **[07:58](https://www.youtube.com/watch?v=diSuBf99zMs&t=478s)** quanto mais você aumenta a voltagem,
+- **[08:00](https://www.youtube.com/watch?v=diSuBf99zMs&t=480s)** aumenta exponencialmente a potência e o
+- **[08:02](https://www.youtube.com/watch?v=diSuBf99zMs&t=482s)** calor dissipado.
+- **[08:04](https://www.youtube.com/watch?v=diSuBf99zMs&t=484s)** Então, vou rodar o Superposition.
+- **[08:06](https://www.youtube.com/watch?v=diSuBf99zMs&t=486s)** Este é apenas mais um teste de
+- **[08:08](https://www.youtube.com/watch?v=diSuBf99zMs&t=488s)** estabilidade.
+- **[08:09](https://www.youtube.com/watch?v=diSuBf99zMs&t=489s)** Só porque ficamos estáveis no Heaven por
+- **[08:11](https://www.youtube.com/watch?v=diSuBf99zMs&t=491s)** alguns segundos, não significa que
+- **[08:12](https://www.youtube.com/watch?v=diSuBf99zMs&t=492s)** esteja estável no geral, então você
+- **[08:14](https://www.youtube.com/watch?v=diSuBf99zMs&t=494s)** precisa rodar algumas cargas diferentes
+- **[08:15](https://www.youtube.com/watch?v=diSuBf99zMs&t=495s)** .
+- **[08:16](https://www.youtube.com/watch?v=diSuBf99zMs&t=496s)** Idealmente, você simplesmente roda os
+- **[08:19](https://www.youtube.com/watch?v=diSuBf99zMs&t=499s)** jogos que quer jogar.
+- **[08:21](https://www.youtube.com/watch?v=diSuBf99zMs&t=501s)** E se não travar, está tudo bem.
+- **[08:25](https://www.youtube.com/watch?v=diSuBf99zMs&t=505s)** Eu adoto a mesma abordagem para
+- **[08:27](https://www.youtube.com/watch?v=diSuBf99zMs&t=507s)** overclock de CPU.
+- **[08:29](https://www.youtube.com/watch?v=diSuBf99zMs&t=509s)** Tipo, você pode rodar vários testes de
+- **[08:32](https://www.youtube.com/watch?v=diSuBf99zMs&t=512s)** estresse de CPU, OCCT, Y-Cruncher, o que
+- **[08:35](https://www.youtube.com/watch?v=diSuBf99zMs&t=515s)** for.
+- **[08:36](https://www.youtube.com/watch?v=diSuBf99zMs&t=516s)** E pode travar. Mas isso não é uma carga
+- **[08:39](https://www.youtube.com/watch?v=diSuBf99zMs&t=519s)** realista para o que eu faço, que é
+- **[08:41](https://www.youtube.com/watch?v=diSuBf99zMs&t=521s)** basicamente jogar no meu computador.
+- **[08:45](https://www.youtube.com/watch?v=diSuBf99zMs&t=525s)** Então, se você consegue compilar shaders
+- **[08:47](https://www.youtube.com/watch?v=diSuBf99zMs&t=527s)** com seu overclock de CPU, acho que está
+- **[08:49](https://www.youtube.com/watch?v=diSuBf99zMs&t=529s)** ótimo. Sei que provavelmente muita gente
+- **[08:51](https://www.youtube.com/watch?v=diSuBf99zMs&t=531s)** discorda de mim nisso. Gostei muito
+- **[08:53](https://www.youtube.com/watch?v=diSuBf99zMs&t=533s)** deste vídeo do Videocardz Rule.
+- **[08:55](https://www.youtube.com/watch?v=diSuBf99zMs&t=535s)** Vou colocar o link na descrição. Ele
+- **[08:57](https://www.youtube.com/watch?v=diSuBf99zMs&t=537s)** está rodando DDR5 a 8.800 mega transfers
+- **[09:00](https://www.youtube.com/watch?v=diSuBf99zMs&t=540s)** . E acho que ele disse no vídeo que se
+- **[09:04](https://www.youtube.com/watch?v=diSuBf99zMs&t=544s)** você rodasse qualquer teste de estresse
+- **[09:06](https://www.youtube.com/watch?v=diSuBf99zMs&t=546s)** de memória como o Karhu ou qualquer
+- **[09:09](https://www.youtube.com/watch?v=diSuBf99zMs&t=549s)** outro, provavelmente travaria na hora,
+- **[09:12](https://www.youtube.com/watch?v=diSuBf99zMs&t=552s)** mas, tipo, você quer usar seu computador
+- **[09:15](https://www.youtube.com/watch?v=diSuBf99zMs&t=555s)** para jogar ou para rodar benchmarks?
+- **[09:17](https://www.youtube.com/watch?v=diSuBf99zMs&t=557s)** Então, esse é mais ou menos o sentimento
+- **[09:20](https://www.youtube.com/watch?v=diSuBf99zMs&t=560s)** deste vídeo.
+- **[09:21](https://www.youtube.com/watch?v=diSuBf99zMs&t=561s)** Tipo, o que estamos fazendo aqui? De
+- **[09:23](https://www.youtube.com/watch?v=diSuBf99zMs&t=563s)** qualquer forma, aquele estava
+- **[09:24](https://www.youtube.com/watch?v=diSuBf99zMs&t=564s)** apresentando artefatos, como você pôde
+- **[09:25](https://www.youtube.com/watch?v=diSuBf99zMs&t=565s)** ver.
+- **[09:26](https://www.youtube.com/watch?v=diSuBf99zMs&t=566s)** Então, precisamos de um pouco mais de
+- **[09:28](https://www.youtube.com/watch?v=diSuBf99zMs&t=568s)** voltagem para rodar de forma estável.
+- **[09:31](https://www.youtube.com/watch?v=diSuBf99zMs&t=571s)** Acho que estamos em 1,025 volts.
+- **[09:35](https://www.youtube.com/watch?v=diSuBf99zMs&t=575s)** Tentando subir para 3 GHz.
+- **[09:38](https://www.youtube.com/watch?v=diSuBf99zMs&t=578s)** E acredito que este ficou estável.
+- **[09:42](https://www.youtube.com/watch?v=diSuBf99zMs&t=582s)** Rodei o Speedway novamente.
+- **[09:44](https://www.youtube.com/watch?v=diSuBf99zMs&t=584s)** Só vou ver nossa pontuação.
+- **[09:46](https://www.youtube.com/watch?v=diSuBf99zMs&t=586s)** Estamos uns 400 pontos abaixo, um pouco
+- **[09:48](https://www.youtube.com/watch?v=diSuBf99zMs&t=588s)** menos de 400 pontos abaixo da nossa
+- **[09:51](https://www.youtube.com/watch?v=diSuBf99zMs&t=591s)** melhor marca, mas isso com um undervolt
+- **[09:53](https://www.youtube.com/watch?v=diSuBf99zMs&t=593s)** e ventoinhas em uns 30%. Me digam o que
+- **[09:56](https://www.youtube.com/watch?v=diSuBf99zMs&t=596s)** vocês acharam deste vídeo. Se quiserem
+- **[09:58](https://www.youtube.com/watch?v=diSuBf99zMs&t=598s)** ver mais conteúdos assim, caso eu
+- **[10:00](https://www.youtube.com/watch?v=diSuBf99zMs&t=600s)** consiga placas com um overclock insano.
+- **[10:03](https://www.youtube.com/watch?v=diSuBf99zMs&t=603s)** Devo pegar um 14900KS de alta qualidade
+- **[10:07](https://www.youtube.com/watch?v=diSuBf99zMs&t=607s)** ou algo assim e tentar quebrar recordes
+- **[10:10](https://www.youtube.com/watch?v=diSuBf99zMs&t=610s)** mundiais? Não sei o quanto vou me
+- **[10:12](https://www.youtube.com/watch?v=diSuBf99zMs&t=612s)** divertir fazendo isso. Mas é isso,
+- **[10:13](https://www.youtube.com/watch?v=diSuBf99zMs&t=613s)** inscrevam-se para mais e vejo vocês no
+- **[10:15](https://www.youtube.com/watch?v=diSuBf99zMs&t=615s)** próximo. Obrigado por assistir.

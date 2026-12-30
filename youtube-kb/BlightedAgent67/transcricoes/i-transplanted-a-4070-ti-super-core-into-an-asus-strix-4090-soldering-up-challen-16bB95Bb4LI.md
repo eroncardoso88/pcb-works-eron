@@ -1,0 +1,245 @@
+# I Transplanted a 4070 Ti Super Core Into an ASUS Strix 4090 — Soldering Up Challenge S1E5
+
+- **Canal:** BlightedAgent67
+- **URL:** https://www.youtube.com/watch?v=16bB95Bb4LI
+
+---
+
+- **[00:00](https://www.youtube.com/watch?v=16bB95Bb4LI&t=0s)** Starting off episode 5, the soldering up
+- **[00:02](https://www.youtube.com/watch?v=16bB95Bb4LI&t=2s)** challenge, got this 4070 Ti Super for
+- **[00:05](https://www.youtube.com/watch?v=16bB95Bb4LI&t=5s)** $508.
+- **[00:07](https://www.youtube.com/watch?v=16bB95Bb4LI&t=7s)** And I also bought a $150 donor board for
+- **[00:10](https://www.youtube.com/watch?v=16bB95Bb4LI&t=10s)** this cuz we're going to be swapping
+- **[00:11](https://www.youtube.com/watch?v=16bB95Bb4LI&t=11s)** boards here.
+- **[00:13](https://www.youtube.com/watch?v=16bB95Bb4LI&t=13s)** Get some measurements.
+- **[00:15](https://www.youtube.com/watch?v=16bB95Bb4LI&t=15s)** Going 12 V looks good. 12 V from the
+- **[00:18](https://www.youtube.com/watch?v=16bB95Bb4LI&t=18s)** slot reading high. Just making sure it's
+- **[00:21](https://www.youtube.com/watch?v=16bB95Bb4LI&t=21s)** not a blown fuse, which it's not.
+- **[00:24](https://www.youtube.com/watch?v=16bB95Bb4LI&t=24s)** 5 V is good. 3.3 also good.
+- **[00:29](https://www.youtube.com/watch?v=16bB95Bb4LI&t=29s)** Think this is 1.2 V.
+- **[00:31](https://www.youtube.com/watch?v=16bB95Bb4LI&t=31s)** That's our 12.
+- **[00:33](https://www.youtube.com/watch?v=16bB95Bb4LI&t=33s)** Then pecs, memory
+- **[00:36](https://www.youtube.com/watch?v=16bB95Bb4LI&t=36s)** measuring 1.8 off the BIOS chip, which
+- **[00:39](https://www.youtube.com/watch?v=16bB95Bb4LI&t=39s)** it's reading good. This is kind of a
+- **[00:40](https://www.youtube.com/watch?v=16bB95Bb4LI&t=40s)** rare 4070 Ti Super. It's using the AD102
+- **[00:44](https://www.youtube.com/watch?v=16bB95Bb4LI&t=44s)** core, which is the same as the 4090.
+- **[00:46](https://www.youtube.com/watch?v=16bB95Bb4LI&t=46s)** Since there's plenty of 4090 donor
+- **[00:48](https://www.youtube.com/watch?v=16bB95Bb4LI&t=48s)** boards, I decided to pick one up. And we
+- **[00:52](https://www.youtube.com/watch?v=16bB95Bb4LI&t=52s)** can swap over all the core and the
+- **[00:54](https://www.youtube.com/watch?v=16bB95Bb4LI&t=54s)** memory.
+- **[00:55](https://www.youtube.com/watch?v=16bB95Bb4LI&t=55s)** Looks like we have all of our voltages.
+- **[00:57](https://www.youtube.com/watch?v=16bB95Bb4LI&t=57s)** We had pecs, core, and memory.
+- **[00:59](https://www.youtube.com/watch?v=16bB95Bb4LI&t=59s)** And I did test it. I didn't get it on
+- **[01:02](https://www.youtube.com/watch?v=16bB95Bb4LI&t=62s)** camera, but we are getting an error on
+- **[01:05](https://www.youtube.com/watch?v=16bB95Bb4LI&t=65s)** F0, which is the last chip, the memory
+- **[01:08](https://www.youtube.com/watch?v=16bB95Bb4LI&t=68s)** chip on the bottom left of the core.
+- **[01:11](https://www.youtube.com/watch?v=16bB95Bb4LI&t=71s)** And when you get an error on F0, that
+- **[01:13](https://www.youtube.com/watch?v=16bB95Bb4LI&t=73s)** means you need to reball the core.
+- **[01:15](https://www.youtube.com/watch?v=16bB95Bb4LI&t=75s)** So, we're reballing the core anyway. So,
+- **[01:18](https://www.youtube.com/watch?v=16bB95Bb4LI&t=78s)** why not just swap boards to a nicer
+- **[01:20](https://www.youtube.com/watch?v=16bB95Bb4LI&t=80s)** board? This is like the
+- **[01:22](https://www.youtube.com/watch?v=16bB95Bb4LI&t=82s)** MSRP model from Gigabyte. I'm pretty
+- **[01:25](https://www.youtube.com/watch?v=16bB95Bb4LI&t=85s)** sure these were in pre-builts and stuff.
+- **[01:28](https://www.youtube.com/watch?v=16bB95Bb4LI&t=88s)** So, it's not a super nice cooler and the
+- **[01:31](https://www.youtube.com/watch?v=16bB95Bb4LI&t=91s)** board is very bare-bones. Just enough
+- **[01:34](https://www.youtube.com/watch?v=16bB95Bb4LI&t=94s)** power stages for this thing to work.
+- **[01:36](https://www.youtube.com/watch?v=16bB95Bb4LI&t=96s)** And I thought it'd be cool to swap it to
+- **[01:38](https://www.youtube.com/watch?v=16bB95Bb4LI&t=98s)** a white 4090 Strix. So, that's what
+- **[01:41](https://www.youtube.com/watch?v=16bB95Bb4LI&t=101s)** we're going to do today.
+- **[01:44](https://www.youtube.com/watch?v=16bB95Bb4LI&t=104s)** Going to get all the chips cleaned up,
+- **[01:45](https://www.youtube.com/watch?v=16bB95Bb4LI&t=105s)** wick all the pads to get everything
+- **[01:48](https://www.youtube.com/watch?v=16bB95Bb4LI&t=108s)** reballed. As you saw on the PCB, there
+- **[01:51](https://www.youtube.com/watch?v=16bB95Bb4LI&t=111s)** was four empty memory chips. If we
+- **[01:53](https://www.youtube.com/watch?v=16bB95Bb4LI&t=113s)** populate those four chips, that core is
+- **[01:56](https://www.youtube.com/watch?v=16bB95Bb4LI&t=116s)** fused off, so it's not going to detect
+- **[01:59](https://www.youtube.com/watch?v=16bB95Bb4LI&t=119s)** them.
+- **[02:00](https://www.youtube.com/watch?v=16bB95Bb4LI&t=120s)** Possibly, it's not fused off in the
+- **[02:02](https://www.youtube.com/watch?v=16bB95Bb4LI&t=122s)** actual core and it's the firmware thing.
+- **[02:05](https://www.youtube.com/watch?v=16bB95Bb4LI&t=125s)** But, I I don't know. I doubt it. Maybe
+- **[02:09](https://www.youtube.com/watch?v=16bB95Bb4LI&t=129s)** we can see that in the future. I already
+- **[02:11](https://www.youtube.com/watch?v=16bB95Bb4LI&t=131s)** prepped the donor board, cleaned off all
+- **[02:13](https://www.youtube.com/watch?v=16bB95Bb4LI&t=133s)** the solder. All the pads are flat. Going
+- **[02:15](https://www.youtube.com/watch?v=16bB95Bb4LI&t=135s)** to go ahead and power it on. We have
+- **[02:17](https://www.youtube.com/watch?v=16bB95Bb4LI&t=137s)** core, we have memory, 1.8, 1.2,
+- **[02:21](https://www.youtube.com/watch?v=16bB95Bb4LI&t=141s)** and pecs,
+- **[02:23](https://www.youtube.com/watch?v=16bB95Bb4LI&t=143s)** 5 V,
+- **[02:25](https://www.youtube.com/watch?v=16bB95Bb4LI&t=145s)** and 12, and I think that's it.
+- **[02:29](https://www.youtube.com/watch?v=16bB95Bb4LI&t=149s)** You're looking good. So, I'm going to go
+- **[02:31](https://www.youtube.com/watch?v=16bB95Bb4LI&t=151s)** ahead and use the thermal camera.
+- **[02:34](https://www.youtube.com/watch?v=16bB95Bb4LI&t=154s)** The board was barely pulling any
+- **[02:36](https://www.youtube.com/watch?v=16bB95Bb4LI&t=156s)** current, but this one has that power
+- **[02:38](https://www.youtube.com/watch?v=16bB95Bb4LI&t=158s)** saving feature, which we'll get more
+- **[02:40](https://www.youtube.com/watch?v=16bB95Bb4LI&t=160s)** into later.
+- **[02:42](https://www.youtube.com/watch?v=16bB95Bb4LI&t=162s)** Going to put our chips down and solder
+- **[02:44](https://www.youtube.com/watch?v=16bB95Bb4LI&t=164s)** them to the board.
+- **[02:45](https://www.youtube.com/watch?v=16bB95Bb4LI&t=165s)** And again, just coming in with the hot
+- **[02:47](https://www.youtube.com/watch?v=16bB95Bb4LI&t=167s)** air and then nudging the chips, making
+- **[02:49](https://www.youtube.com/watch?v=16bB95Bb4LI&t=169s)** sure they're soldered. They should
+- **[02:50](https://www.youtube.com/watch?v=16bB95Bb4LI&t=170s)** bounce back into place.
+- **[02:52](https://www.youtube.com/watch?v=16bB95Bb4LI&t=172s)** Everything is looking good. I didn't
+- **[02:54](https://www.youtube.com/watch?v=16bB95Bb4LI&t=174s)** bump anything too much. Nothing's
+- **[02:56](https://www.youtube.com/watch?v=16bB95Bb4LI&t=176s)** crooked.
+- **[02:57](https://www.youtube.com/watch?v=16bB95Bb4LI&t=177s)** Burned myself on the core. If you're not
+- **[02:59](https://www.youtube.com/watch?v=16bB95Bb4LI&t=179s)** burning yourself, are you really
+- **[03:00](https://www.youtube.com/watch?v=16bB95Bb4LI&t=180s)** repairing electronics?
+- **[03:03](https://www.youtube.com/watch?v=16bB95Bb4LI&t=183s)** Take some measurements. Nothing is
+- **[03:05](https://www.youtube.com/watch?v=16bB95Bb4LI&t=185s)** shorted.
+- **[03:08](https://www.youtube.com/watch?v=16bB95Bb4LI&t=188s)** We're looking good.
+- **[03:10](https://www.youtube.com/watch?v=16bB95Bb4LI&t=190s)** Going to go ahead and power it up.
+- **[03:12](https://www.youtube.com/watch?v=16bB95Bb4LI&t=192s)** Take a look under a thermal camera to
+- **[03:13](https://www.youtube.com/watch?v=16bB95Bb4LI&t=193s)** see what the phases are doing. See if
+- **[03:15](https://www.youtube.com/watch?v=16bB95Bb4LI&t=195s)** the board's coming to life.
+- **[03:19](https://www.youtube.com/watch?v=16bB95Bb4LI&t=199s)** And we have two phases in the top left
+- **[03:21](https://www.youtube.com/watch?v=16bB95Bb4LI&t=201s)** and one memory phase lighting up. So,
+- **[03:25](https://www.youtube.com/watch?v=16bB95Bb4LI&t=205s)** this is that power saving feature.
+- **[03:27](https://www.youtube.com/watch?v=16bB95Bb4LI&t=207s)** And I was not familiar with this on the
+- **[03:30](https://www.youtube.com/watch?v=16bB95Bb4LI&t=210s)** 4090. I know the 3080 and 3090 strix has
+- **[03:33](https://www.youtube.com/watch?v=16bB95Bb4LI&t=213s)** this as well.
+- **[03:35](https://www.youtube.com/watch?v=16bB95Bb4LI&t=215s)** But, anyway, going to go ahead and flash
+- **[03:38](https://www.youtube.com/watch?v=16bB95Bb4LI&t=218s)** the BIOS cuz this card will not post. It
+- **[03:40](https://www.youtube.com/watch?v=16bB95Bb4LI&t=220s)** has a 4090 BIOS on it. And the memory
+- **[03:43](https://www.youtube.com/watch?v=16bB95Bb4LI&t=223s)** test will also fail to run if it has the
+- **[03:45](https://www.youtube.com/watch?v=16bB95Bb4LI&t=225s)** wrong BIOS.
+- **[03:46](https://www.youtube.com/watch?v=16bB95Bb4LI&t=226s)** So, using the NVFlash K to bypass the
+- **[03:50](https://www.youtube.com/watch?v=16bB95Bb4LI&t=230s)** board mismatch or whatever mismatch.
+- **[03:56](https://www.youtube.com/watch?v=16bB95Bb4LI&t=236s)** And it looks like it flashed. This has
+- **[03:58](https://www.youtube.com/watch?v=16bB95Bb4LI&t=238s)** two BIOS chips on it, so I flipped the
+- **[04:00](https://www.youtube.com/watch?v=16bB95Bb4LI&t=240s)** switch and then flashed the same BIOS
+- **[04:02](https://www.youtube.com/watch?v=16bB95Bb4LI&t=242s)** again to the other chip. And it posted
+- **[04:04](https://www.youtube.com/watch?v=16bB95Bb4LI&t=244s)** first try,
+- **[04:05](https://www.youtube.com/watch?v=16bB95Bb4LI&t=245s)** which is amazing. Going to wait for the
+- **[04:07](https://www.youtube.com/watch?v=16bB95Bb4LI&t=247s)** driver to install.
+- **[04:09](https://www.youtube.com/watch?v=16bB95Bb4LI&t=249s)** And there we are.
+- **[04:11](https://www.youtube.com/watch?v=16bB95Bb4LI&t=251s)** Look at GPU-Z.
+- **[04:13](https://www.youtube.com/watch?v=16bB95Bb4LI&t=253s)** Everything looks correct. Our 16 GB are
+- **[04:16](https://www.youtube.com/watch?v=16bB95Bb4LI&t=256s)** showing correctly.
+- **[04:17](https://www.youtube.com/watch?v=16bB95Bb4LI&t=257s)** Nothing's grayed out or unknown.
+- **[04:20](https://www.youtube.com/watch?v=16bB95Bb4LI&t=260s)** And now I'm looking at the board under a
+- **[04:23](https://www.youtube.com/watch?v=16bB95Bb4LI&t=263s)** thermal camera.
+- **[04:24](https://www.youtube.com/watch?v=16bB95Bb4LI&t=264s)** And as we can see those two phases are
+- **[04:27](https://www.youtube.com/watch?v=16bB95Bb4LI&t=267s)** still the only ones lighting up. So here
+- **[04:30](https://www.youtube.com/watch?v=16bB95Bb4LI&t=270s)** I was super confused. I'm like, maybe
+- **[04:32](https://www.youtube.com/watch?v=16bB95Bb4LI&t=272s)** this board is bad. I don't know what's
+- **[04:36](https://www.youtube.com/watch?v=16bB95Bb4LI&t=276s)** going on. Like more stuff should be
+- **[04:38](https://www.youtube.com/watch?v=16bB95Bb4LI&t=278s)** lighting up cuz on the 3090 3080
+- **[04:40](https://www.youtube.com/watch?v=16bB95Bb4LI&t=280s)** streaks, once the drivers load this
+- **[04:44](https://www.youtube.com/watch?v=16bB95Bb4LI&t=284s)** all the phases come to life.
+- **[04:46](https://www.youtube.com/watch?v=16bB95Bb4LI&t=286s)** So I don't know how much power we're
+- **[04:48](https://www.youtube.com/watch?v=16bB95Bb4LI&t=288s)** really saving here, but
+- **[04:51](https://www.youtube.com/watch?v=16bB95Bb4LI&t=291s)** I [snorts] was really confused. I
+- **[04:52](https://www.youtube.com/watch?v=16bB95Bb4LI&t=292s)** thought the PWM controller was bad.
+- **[04:55](https://www.youtube.com/watch?v=16bB95Bb4LI&t=295s)** I didn't know what was going on. I
+- **[04:57](https://www.youtube.com/watch?v=16bB95Bb4LI&t=297s)** wasted a bunch of time trying to reflow
+- **[04:59](https://www.youtube.com/watch?v=16bB95Bb4LI&t=299s)** it and use another one, but you can't
+- **[05:02](https://www.youtube.com/watch?v=16bB95Bb4LI&t=302s)** use another one
+- **[05:03](https://www.youtube.com/watch?v=16bB95Bb4LI&t=303s)** because there has firmware loaded onto
+- **[05:05](https://www.youtube.com/watch?v=16bB95Bb4LI&t=305s)** it and you need the firmware. So anyway,
+- **[05:08](https://www.youtube.com/watch?v=16bB95Bb4LI&t=308s)** I wasted a bunch of time on this.
+- **[05:10](https://www.youtube.com/watch?v=16bB95Bb4LI&t=310s)** And my cheap Chinese oscilloscope is
+- **[05:14](https://www.youtube.com/watch?v=16bB95Bb4LI&t=314s)** just not not good enough, I guess, for
+- **[05:17](https://www.youtube.com/watch?v=16bB95Bb4LI&t=317s)** this. And then I hit auto and it screwed
+- **[05:20](https://www.youtube.com/watch?v=16bB95Bb4LI&t=320s)** everything up. So
+- **[05:23](https://www.youtube.com/watch?v=16bB95Bb4LI&t=323s)** essentially just wasted a bunch of time
+- **[05:25](https://www.youtube.com/watch?v=16bB95Bb4LI&t=325s)** with this power saving feature.
+- **[05:29](https://www.youtube.com/watch?v=16bB95Bb4LI&t=329s)** So yeah, anyway, we're just going to
+- **[05:32](https://www.youtube.com/watch?v=16bB95Bb4LI&t=332s)** we're just going to assume it works.
+- **[05:34](https://www.youtube.com/watch?v=16bB95Bb4LI&t=334s)** Clean out all the flux from under the
+- **[05:36](https://www.youtube.com/watch?v=16bB95Bb4LI&t=336s)** core.
+- **[05:38](https://www.youtube.com/watch?v=16bB95Bb4LI&t=338s)** Make sure take that sticker off so it
+- **[05:40](https://www.youtube.com/watch?v=16bB95Bb4LI&t=340s)** doesn't read 4090 cuz this is not a
+- **[05:42](https://www.youtube.com/watch?v=16bB95Bb4LI&t=342s)** 4090. Going to redo the thermal pads
+- **[05:44](https://www.youtube.com/watch?v=16bB95Bb4LI&t=344s)** now.
+- **[05:45](https://www.youtube.com/watch?v=16bB95Bb4LI&t=345s)** I think it was 1.5 for the driver
+- **[05:48](https://www.youtube.com/watch?v=16bB95Bb4LI&t=348s)** MOSFETs and I think it was 1.2 for the
+- **[05:52](https://www.youtube.com/watch?v=16bB95Bb4LI&t=352s)** memory
+- **[05:53](https://www.youtube.com/watch?v=16bB95Bb4LI&t=353s)** or 1.25,
+- **[05:55](https://www.youtube.com/watch?v=16bB95Bb4LI&t=355s)** but I didn't have 1.5 or 1.25, so I
+- **[05:58](https://www.youtube.com/watch?v=16bB95Bb4LI&t=358s)** stacked 0.5 and 1 mm to give us our 1.5.
+- **[06:02](https://www.youtube.com/watch?v=16bB95Bb4LI&t=362s)** Use the GD2
+- **[06:04](https://www.youtube.com/watch?v=16bB95Bb4LI&t=364s)** thermal paste, put everything back
+- **[06:06](https://www.youtube.com/watch?v=16bB95Bb4LI&t=366s)** together. My hope was that the mounting
+- **[06:08](https://www.youtube.com/watch?v=16bB95Bb4LI&t=368s)** pressure was enough to squish the pads
+- **[06:10](https://www.youtube.com/watch?v=16bB95Bb4LI&t=370s)** so that we could get that extra 0.25
+- **[06:13](https://www.youtube.com/watch?v=16bB95Bb4LI&t=373s)** clearance and our core was contacting
+- **[06:15](https://www.youtube.com/watch?v=16bB95Bb4LI&t=375s)** enough.
+- **[06:17](https://www.youtube.com/watch?v=16bB95Bb4LI&t=377s)** Great looking heat sink. I don't know
+- **[06:19](https://www.youtube.com/watch?v=16bB95Bb4LI&t=379s)** about you.
+- **[06:20](https://www.youtube.com/watch?v=16bB95Bb4LI&t=380s)** Fantastic.
+- **[06:21](https://www.youtube.com/watch?v=16bB95Bb4LI&t=381s)** Going to check in FurMark here.
+- **[06:23](https://www.youtube.com/watch?v=16bB95Bb4LI&t=383s)** And right away, core temperatures jumped
+- **[06:26](https://www.youtube.com/watch?v=16bB95Bb4LI&t=386s)** 20° delta on the hot spot. And
+- **[06:28](https://www.youtube.com/watch?v=16bB95Bb4LI&t=388s)** meanwhile, our memory is sitting at 32.
+- **[06:31](https://www.youtube.com/watch?v=16bB95Bb4LI&t=391s)** So, if you see something like that, you
+- **[06:33](https://www.youtube.com/watch?v=16bB95Bb4LI&t=393s)** know your memory pads are too thick.
+- **[06:36](https://www.youtube.com/watch?v=16bB95Bb4LI&t=396s)** We're going to do something illegal here
+- **[06:38](https://www.youtube.com/watch?v=16bB95Bb4LI&t=398s)** and reuse the old ones.
+- **[06:40](https://www.youtube.com/watch?v=16bB95Bb4LI&t=400s)** They shouldn't be too bad. Need to
+- **[06:41](https://www.youtube.com/watch?v=16bB95Bb4LI&t=401s)** straighten out the IO shield real quick
+- **[06:43](https://www.youtube.com/watch?v=16bB95Bb4LI&t=403s)** cuz it was bent.
+- **[06:45](https://www.youtube.com/watch?v=16bB95Bb4LI&t=405s)** Probably dropped in the warehouse this
+- **[06:47](https://www.youtube.com/watch?v=16bB95Bb4LI&t=407s)** thing's been sitting in.
+- **[06:49](https://www.youtube.com/watch?v=16bB95Bb4LI&t=409s)** Very nice.
+- **[06:50](https://www.youtube.com/watch?v=16bB95Bb4LI&t=410s)** And we are back. Everything looks good.
+- **[06:53](https://www.youtube.com/watch?v=16bB95Bb4LI&t=413s)** Memory temps are good. Core temps are
+- **[06:55](https://www.youtube.com/watch?v=16bB95Bb4LI&t=415s)** good.
+- **[06:58](https://www.youtube.com/watch?v=16bB95Bb4LI&t=418s)** Great success.
+- **[07:00](https://www.youtube.com/watch?v=16bB95Bb4LI&t=420s)** Raise the power limit.
+- **[07:02](https://www.youtube.com/watch?v=16bB95Bb4LI&t=422s)** Yep.
+- **[07:03](https://www.youtube.com/watch?v=16bB95Bb4LI&t=423s)** We are looking good. So, this cooler is
+- **[07:05](https://www.youtube.com/watch?v=16bB95Bb4LI&t=425s)** obviously for a 4090. I believe they're
+- **[07:08](https://www.youtube.com/watch?v=16bB95Bb4LI&t=428s)** designed for 600 watts.
+- **[07:11](https://www.youtube.com/watch?v=16bB95Bb4LI&t=431s)** So, we're using less than 300. And then
+- **[07:13](https://www.youtube.com/watch?v=16bB95Bb4LI&t=433s)** in actual game or benchmark, it's going
+- **[07:15](https://www.youtube.com/watch?v=16bB95Bb4LI&t=435s)** to be more like 250
+- **[07:17](https://www.youtube.com/watch?v=16bB95Bb4LI&t=437s)** cuz we're really voltage limited.
+- **[07:20](https://www.youtube.com/watch?v=16bB95Bb4LI&t=440s)** And I'm trying to overclock here and
+- **[07:22](https://www.youtube.com/watch?v=16bB95Bb4LI&t=442s)** immediately up to 3 GHz, no problem.
+- **[07:26](https://www.youtube.com/watch?v=16bB95Bb4LI&t=446s)** So,
+- **[07:28](https://www.youtube.com/watch?v=16bB95Bb4LI&t=448s)** yeah. 3030
+- **[07:31](https://www.youtube.com/watch?v=16bB95Bb4LI&t=451s)** This is looking really good.
+- **[07:33](https://www.youtube.com/watch?v=16bB95Bb4LI&t=453s)** So, I'm wondering how much can we get
+- **[07:36](https://www.youtube.com/watch?v=16bB95Bb4LI&t=456s)** out of this card?
+- **[07:38](https://www.youtube.com/watch?v=16bB95Bb4LI&t=458s)** So,
+- **[07:39](https://www.youtube.com/watch?v=16bB95Bb4LI&t=459s)** just quit heaven there. Going to run
+- **[07:41](https://www.youtube.com/watch?v=16bB95Bb4LI&t=461s)** Superposition. See if we crash in
+- **[07:43](https://www.youtube.com/watch?v=16bB95Bb4LI&t=463s)** Superposition. This crash would be from
+- **[07:46](https://www.youtube.com/watch?v=16bB95Bb4LI&t=466s)** an unstable overclock, not or hopefully
+- **[07:48](https://www.youtube.com/watch?v=16bB95Bb4LI&t=468s)** not from uh
+- **[07:50](https://www.youtube.com/watch?v=16bB95Bb4LI&t=470s)** cold solder joint or something.
+- **[07:54](https://www.youtube.com/watch?v=16bB95Bb4LI&t=474s)** Here's our score. That's pretty good. I
+- **[07:57](https://www.youtube.com/watch?v=16bB95Bb4LI&t=477s)** think that's similar to uh 7900 XTX or
+- **[08:01](https://www.youtube.com/watch?v=16bB95Bb4LI&t=481s)** maybe like a 4080. Going to run
+- **[08:04](https://www.youtube.com/watch?v=16bB95Bb4LI&t=484s)** Blacksmith Wukong with the cinematic
+- **[08:06](https://www.youtube.com/watch?v=16bB95Bb4LI&t=486s)** preset and ray tracing on high.
+- **[08:09](https://www.youtube.com/watch?v=16bB95Bb4LI&t=489s)** And we are holding. This is a This looks
+- **[08:13](https://www.youtube.com/watch?v=16bB95Bb4LI&t=493s)** like a really, really good bin. A really
+- **[08:15](https://www.youtube.com/watch?v=16bB95Bb4LI&t=495s)** good chip.
+- **[08:16](https://www.youtube.com/watch?v=16bB95Bb4LI&t=496s)** So, I think I'm going to do another
+- **[08:18](https://www.youtube.com/watch?v=16bB95Bb4LI&t=498s)** video on this card. Try and put it on an
+- **[08:21](https://www.youtube.com/watch?v=16bB95Bb4LI&t=501s)** Apex board with the 14900K.
+- **[08:24](https://www.youtube.com/watch?v=16bB95Bb4LI&t=504s)** See if we can break some records on it
+- **[08:26](https://www.youtube.com/watch?v=16bB95Bb4LI&t=506s)** with just air cooling.
+- **[08:28](https://www.youtube.com/watch?v=16bB95Bb4LI&t=508s)** Maybe we can do some other mods to it.
+- **[08:30](https://www.youtube.com/watch?v=16bB95Bb4LI&t=510s)** See if we can get the number one score
+- **[08:33](https://www.youtube.com/watch?v=16bB95Bb4LI&t=513s)** on 3D Mark. What do you guys think?
+- **[08:35](https://www.youtube.com/watch?v=16bB95Bb4LI&t=515s)** I'm overall extremely pleased with this
+- **[08:39](https://www.youtube.com/watch?v=16bB95Bb4LI&t=519s)** card. I haven't sold it yet. As of
+- **[08:42](https://www.youtube.com/watch?v=16bB95Bb4LI&t=522s)** making this video.
+- **[08:44](https://www.youtube.com/watch?v=16bB95Bb4LI&t=524s)** After doing more testing, I was able to
+- **[08:45](https://www.youtube.com/watch?v=16bB95Bb4LI&t=525s)** get 3.1 GHz stable for Superposition.
+- **[08:49](https://www.youtube.com/watch?v=16bB95Bb4LI&t=529s)** So, I think it's looking like a golden
+- **[08:53](https://www.youtube.com/watch?v=16bB95Bb4LI&t=533s)** bin here. Even after a reball full heat
+- **[08:55](https://www.youtube.com/watch?v=16bB95Bb4LI&t=535s)** cycle.
+- **[08:56](https://www.youtube.com/watch?v=16bB95Bb4LI&t=536s)** I mean, this is looking amazing.
+- **[08:59](https://www.youtube.com/watch?v=16bB95Bb4LI&t=539s)** So, no profits for today.
+- **[09:03](https://www.youtube.com/watch?v=16bB95Bb4LI&t=543s)** But, maybe maybe we can break some
+- **[09:06](https://www.youtube.com/watch?v=16bB95Bb4LI&t=546s)** records with this. Let me know if you
+- **[09:08](https://www.youtube.com/watch?v=16bB95Bb4LI&t=548s)** guys have got 3.1 GHz on your
+- **[09:11](https://www.youtube.com/watch?v=16bB95Bb4LI&t=551s)** 40 series, anything 40 series. I mean,
+- **[09:15](https://www.youtube.com/watch?v=16bB95Bb4LI&t=555s)** it's kind of crazy. It's the first time
+- **[09:17](https://www.youtube.com/watch?v=16bB95Bb4LI&t=557s)** I've seen a chip this good.
+- **[09:19](https://www.youtube.com/watch?v=16bB95Bb4LI&t=559s)** But, yeah. Uh if you want to support the
+- **[09:21](https://www.youtube.com/watch?v=16bB95Bb4LI&t=561s)** channel, you can turn off the ad
+- **[09:23](https://www.youtube.com/watch?v=16bB95Bb4LI&t=563s)** blockers to watch the video.
+- **[09:25](https://www.youtube.com/watch?v=16bB95Bb4LI&t=565s)** And make sure to subscribe for more.
+- **[09:27](https://www.youtube.com/watch?v=16bB95Bb4LI&t=567s)** I'll see you in the next one.

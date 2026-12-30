@@ -1,0 +1,199 @@
+# Upgrading the RTX 4090 to 48GB at Home — Home Datacenter Part 1
+
+- **Canal:** BlightedAgent67
+- **URL:** https://www.youtube.com/watch?v=dcMln2zAIl0
+
+---
+
+- **[00:00](https://www.youtube.com/watch?v=dcMln2zAIl0&t=0s)** Hoje vou mostrar como fiz o upgrade da
+- **[00:02](https://www.youtube.com/watch?v=dcMln2zAIl0&t=2s)** minha RTX 4090 de 24 gigabytes para 48
+- **[00:05](https://www.youtube.com/watch?v=dcMln2zAIl0&t=5s)** gigabytes. Infelizmente, não é possível
+- **[00:08](https://www.youtube.com/watch?v=dcMln2zAIl0&t=8s)** fazer um upgrade nativo como se faz na
+- **[00:10](https://www.youtube.com/watch?v=dcMln2zAIl0&t=10s)** série 20 e na 3070. Você precisa desta
+- **[00:12](https://www.youtube.com/watch?v=dcMln2zAIl0&t=12s)** placa da China.
+- **[00:13](https://www.youtube.com/watch?v=dcMln2zAIl0&t=13s)** É uma placa de fileira dupla, que tem
+- **[00:16](https://www.youtube.com/watch?v=dcMln2zAIl0&t=16s)** memória na frente e atrás.
+- **[00:18](https://www.youtube.com/watch?v=dcMln2zAIl0&t=18s)** Veja, a frente é igual à da nossa placa
+- **[00:20](https://www.youtube.com/watch?v=dcMln2zAIl0&t=20s)** 4090 original, mas a parte de trás tem
+- **[00:22](https://www.youtube.com/watch?v=dcMln2zAIl0&t=22s)** 12 slots para chips de memória, enquanto
+- **[00:24](https://www.youtube.com/watch?v=dcMln2zAIl0&t=24s)** a nossa 4090 original só tem vários
+- **[00:26](https://www.youtube.com/watch?v=dcMln2zAIl0&t=26s)** capacitores.
+- **[00:28](https://www.youtube.com/watch?v=dcMln2zAIl0&t=28s)** Você pode estar se perguntando: por que
+- **[00:29](https://www.youtube.com/watch?v=dcMln2zAIl0&t=29s)** não usar simplesmente uma placa de 3090
+- **[00:31](https://www.youtube.com/watch?v=dcMln2zAIl0&t=31s)** ? Ela parece exatamente igual. E isso
+- **[00:33](https://www.youtube.com/watch?v=dcMln2zAIl0&t=33s)** ocorre porque a série 30 usa 1,8 volts
+- **[00:36](https://www.youtube.com/watch?v=dcMln2zAIl0&t=36s)** para o núcleo, enquanto a série 40 usa
+- **[00:38](https://www.youtube.com/watch?v=dcMln2zAIl0&t=38s)** 1,2 volts para o núcleo. Então você
+- **[00:41](https://www.youtube.com/watch?v=dcMln2zAIl0&t=41s)** estaria enviando 1,8 volts em um
+- **[00:42](https://www.youtube.com/watch?v=dcMln2zAIl0&t=42s)** barramento de 1,2 volts, provavelmente
+- **[00:44](https://www.youtube.com/watch?v=dcMln2zAIl0&t=44s)** matando seu núcleo. O primeiro passo que
+- **[00:46](https://www.youtube.com/watch?v=dcMln2zAIl0&t=46s)** vou dar é remover o núcleo e a memória
+- **[00:49](https://www.youtube.com/watch?v=dcMln2zAIl0&t=49s)** desta placa. Vou colocá-la em um pré-
+- **[00:51](https://www.youtube.com/watch?v=dcMln2zAIl0&t=51s)** aquecedor e aplicar um pouco de fluxo
+- **[00:53](https://www.youtube.com/watch?v=dcMln2zAIl0&t=53s)** sob os chips, todos os 12 chips de
+- **[00:54](https://www.youtube.com/watch?v=dcMln2zAIl0&t=54s)** memória e o núcleo. Você não precisa
+- **[00:57](https://www.youtube.com/watch?v=dcMln2zAIl0&t=57s)** aplicar fluxo para dessoldar chips, mas
+- **[00:58](https://www.youtube.com/watch?v=dcMln2zAIl0&t=58s)** eu gosto porque assim ele já estará lá
+- **[01:00](https://www.youtube.com/watch?v=dcMln2zAIl0&t=60s)** quando você for limpá-los depois. Então
+- **[01:02](https://www.youtube.com/watch?v=dcMln2zAIl0&t=62s)** , vou remover a memória primeiro e
+- **[01:04](https://www.youtube.com/watch?v=dcMln2zAIl0&t=64s)** depois partir para o núcleo. É por isso
+- **[01:06](https://www.youtube.com/watch?v=dcMln2zAIl0&t=66s)** que você vê todas essas placas de 4090,
+- **[01:10](https://www.youtube.com/watch?v=dcMln2zAIl0&t=70s)** 3090 e 5090 sem núcleo e sem VRAM no
+- **[01:13](https://www.youtube.com/watch?v=dcMln2zAIl0&t=73s)** eBay. É porque na China eles fazem
+- **[01:15](https://www.youtube.com/watch?v=dcMln2zAIl0&t=75s)** exatamente este processo, onde desmontam
+- **[01:18](https://www.youtube.com/watch?v=dcMln2zAIl0&t=78s)** essas placas, as transferem para placas
+- **[01:20](https://www.youtube.com/watch?v=dcMln2zAIl0&t=80s)** de dois slots tipo blower e/ou fazem o
+- **[01:23](https://www.youtube.com/watch?v=dcMln2zAIl0&t=83s)** upgrade da VRAM ao mesmo tempo. Devido à
+- **[01:26](https://www.youtube.com/watch?v=dcMln2zAIl0&t=86s)** disponibilidade dessas placas de 4090
+- **[01:28](https://www.youtube.com/watch?v=dcMln2zAIl0&t=88s)** sem núcleo e sem VRAM, quero tentar
+- **[01:31](https://www.youtube.com/watch?v=dcMln2zAIl0&t=91s)** colocar um núcleo de 3080 ou de 3080 Ti
+- **[01:34](https://www.youtube.com/watch?v=dcMln2zAIl0&t=94s)** nesta placa.
+- **[01:35](https://www.youtube.com/watch?v=dcMln2zAIl0&t=95s)** Não nesta placa, vou optar por uma
+- **[01:38](https://www.youtube.com/watch?v=dcMln2zAIl0&t=98s)** melhor, como uma MSI Supreme ou ASUS
+- **[01:40](https://www.youtube.com/watch?v=dcMln2zAIl0&t=100s)** Strix. Trarei esse vídeo em breve, então
+- **[01:42](https://www.youtube.com/watch?v=dcMln2zAIl0&t=102s)** não esqueça de se inscrever para não
+- **[01:44](https://www.youtube.com/watch?v=dcMln2zAIl0&t=104s)** perder. Agora que o núcleo e a memória
+- **[01:46](https://www.youtube.com/watch?v=dcMln2zAIl0&t=106s)** foram removidos, preciso limpar todos os
+- **[01:47](https://www.youtube.com/watch?v=dcMln2zAIl0&t=107s)** resíduos de solda da parte de trás do
+- **[01:49](https://www.youtube.com/watch?v=dcMln2zAIl0&t=109s)** núcleo e dos chips de memória para que
+- **[01:51](https://www.youtube.com/watch?v=dcMln2zAIl0&t=111s)** tudo fique limpo e pronto para o
+- **[01:52](https://www.youtube.com/watch?v=dcMln2zAIl0&t=112s)** processo de reballing. Fazendo o
+- **[01:54](https://www.youtube.com/watch?v=dcMln2zAIl0&t=114s)** reballing do núcleo primeiro, observando
+- **[01:55](https://www.youtube.com/watch?v=dcMln2zAIl0&t=115s)** todas as esferas de solda derreterem no
+- **[01:57](https://www.youtube.com/watch?v=dcMln2zAIl0&t=117s)** lugar. Esta aqui tentou escapar. Mesmo
+- **[01:59](https://www.youtube.com/watch?v=dcMln2zAIl0&t=119s)** um pequeno erro como este, você tem que
+- **[02:02](https://www.youtube.com/watch?v=dcMln2zAIl0&t=122s)** refazer tudo. Portanto, tem que ser
+- **[02:03](https://www.youtube.com/watch?v=dcMln2zAIl0&t=123s)** muito preciso. Reballing de todos os 12
+- **[02:06](https://www.youtube.com/watch?v=dcMln2zAIl0&t=126s)** chips de memória acelerado na velocidade
+- **[02:08](https://www.youtube.com/watch?v=dcMln2zAIl0&t=128s)** máxima. Uma vez feito isso, preciso
+- **[02:10](https://www.youtube.com/watch?v=dcMln2zAIl0&t=130s)** refazer a solda deles também. Na minha
+- **[02:12](https://www.youtube.com/watch?v=dcMln2zAIl0&t=132s)** experiência, esses chips são sensíveis
+- **[02:14](https://www.youtube.com/watch?v=dcMln2zAIl0&t=134s)** ao calor, ao contrário dos GDDR6X de 1
+- **[02:16](https://www.youtube.com/watch?v=dcMln2zAIl0&t=136s)** GB. Essas coisas você pode usar 1.000 °
+- **[02:18](https://www.youtube.com/watch?v=dcMln2zAIl0&t=138s)** e eles não se importam. Não que você
+- **[02:20](https://www.youtube.com/watch?v=dcMln2zAIl0&t=140s)** deva fazer isso. Mas enfim, nós fizemos
+- **[02:22](https://www.youtube.com/watch?v=dcMln2zAIl0&t=142s)** o reballing de todos os 12 chips, junto
+- **[02:25](https://www.youtube.com/watch?v=dcMln2zAIl0&t=145s)** com nosso núcleo 80102 300, nossa RTX
+- **[02:28](https://www.youtube.com/watch?v=dcMln2zAIl0&t=148s)** 4090. Parece bom. Reballing limpo. E
+- **[02:31](https://www.youtube.com/watch?v=dcMln2zAIl0&t=151s)** agora precisamos preparar a placa.
+- **[02:34](https://www.youtube.com/watch?v=dcMln2zAIl0&t=154s)** Mas também precisamos de mais 12 chips
+- **[02:36](https://www.youtube.com/watch?v=dcMln2zAIl0&t=156s)** porque esta placa comporta 24 chips, de
+- **[02:38](https://www.youtube.com/watch?v=dcMln2zAIl0&t=158s)** 2 GB cada, para chegarmos a 48.
+- **[02:41](https://www.youtube.com/watch?v=dcMln2zAIl0&t=161s)** Esses chips vêm de placas doadoras e eu
+- **[02:43](https://www.youtube.com/watch?v=dcMln2zAIl0&t=163s)** comprei alguns. Custam de 50 a 80
+- **[02:46](https://www.youtube.com/watch?v=dcMln2zAIl0&t=166s)** dólares cada. É bem insano.
+- **[02:49](https://www.youtube.com/watch?v=dcMln2zAIl0&t=169s)** E você não sabe se funcionam porque, na
+- **[02:51](https://www.youtube.com/watch?v=dcMln2zAIl0&t=171s)** China, eles usam temperaturas de
+- **[02:52](https://www.youtube.com/watch?v=dcMln2zAIl0&t=172s)** superfície do sol para lidar com o
+- **[02:54](https://www.youtube.com/watch?v=dcMln2zAIl0&t=174s)** retrabalho.
+- **[02:55](https://www.youtube.com/watch?v=dcMln2zAIl0&t=175s)** Nunca se sabe o que se vai receber da
+- **[02:57](https://www.youtube.com/watch?v=dcMln2zAIl0&t=177s)** China. É por isso que gosto de usar
+- **[02:59](https://www.youtube.com/watch?v=dcMln2zAIl0&t=179s)** chips que removi de placas das quais
+- **[03:00](https://www.youtube.com/watch?v=dcMln2zAIl0&t=180s)** conheço o estado, assim sei no que estou
+- **[03:02](https://www.youtube.com/watch?v=dcMln2zAIl0&t=182s)** me metendo. O mesmo processo de limpar
+- **[03:05](https://www.youtube.com/watch?v=dcMln2zAIl0&t=185s)** os chips, preciso limpar a placa porque
+- **[03:07](https://www.youtube.com/watch?v=dcMln2zAIl0&t=187s)** há esferas de solda nela.
+- **[03:09](https://www.youtube.com/watch?v=dcMln2zAIl0&t=189s)** Certificando-me de usar malha de
+- **[03:10](https://www.youtube.com/watch?v=dcMln2zAIl0&t=190s)** dessoldagem para deixar esses pads o
+- **[03:12](https://www.youtube.com/watch?v=dcMln2zAIl0&t=192s)** mais planos possível, para facilitar a
+- **[03:14](https://www.youtube.com/watch?v=dcMln2zAIl0&t=194s)** soldagem dos chips. Espalhando um pouco
+- **[03:16](https://www.youtube.com/watch?v=dcMln2zAIl0&t=196s)** de fluxo nos pads e alinhando os chips
+- **[03:18](https://www.youtube.com/watch?v=dcMln2zAIl0&t=198s)** com o ponto em direção à seta na placa.
+- **[03:21](https://www.youtube.com/watch?v=dcMln2zAIl0&t=201s)** E então uso o ar quente e uma sonda
+- **[03:22](https://www.youtube.com/watch?v=dcMln2zAIl0&t=202s)** odontológica para tocar nos chips e
+- **[03:24](https://www.youtube.com/watch?v=dcMln2zAIl0&t=204s)** garantir que a solda esteja fundida por
+- **[03:26](https://www.youtube.com/watch?v=dcMln2zAIl0&t=206s)** baixo. Isso dá uma chance maior de os
+- **[03:28](https://www.youtube.com/watch?v=dcMln2zAIl0&t=208s)** chips serem soldados corretamente de
+- **[03:30](https://www.youtube.com/watch?v=dcMln2zAIl0&t=210s)** primeira.
+- **[03:32](https://www.youtube.com/watch?v=dcMln2zAIl0&t=212s)** Vou virar a placa, limpar qualquer
+- **[03:33](https://www.youtube.com/watch?v=dcMln2zAIl0&t=213s)** resíduo de fluxo do processo de
+- **[03:35](https://www.youtube.com/watch?v=dcMln2zAIl0&t=215s)** dessoldagem anterior.
+- **[03:36](https://www.youtube.com/watch?v=dcMln2zAIl0&t=216s)** Vou precisar soldar mais 12 chips e o
+- **[03:39](https://www.youtube.com/watch?v=dcMln2zAIl0&t=219s)** núcleo na placa. Então, a mesma coisa,
+- **[03:42](https://www.youtube.com/watch?v=dcMln2zAIl0&t=222s)** alinhar tudo, todos os pontos no canto
+- **[03:44](https://www.youtube.com/watch?v=dcMln2zAIl0&t=224s)** certo e dar um toque em cada chip. Tenho
+- **[03:47](https://www.youtube.com/watch?v=dcMln2zAIl0&t=227s)** que garantir que cada chip esteja
+- **[03:48](https://www.youtube.com/watch?v=dcMln2zAIl0&t=228s)** soldado, ou terei que fazer tudo de novo
+- **[03:50](https://www.youtube.com/watch?v=dcMln2zAIl0&t=230s)** . Um bom toque no núcleo aqui. Está tudo
+- **[03:53](https://www.youtube.com/watch?v=dcMln2zAIl0&t=233s)** fundido por baixo. Deixar as coisas
+- **[03:54](https://www.youtube.com/watch?v=dcMln2zAIl0&t=234s)** esfriarem, fazer algumas medições de
+- **[03:56](https://www.youtube.com/watch?v=dcMln2zAIl0&t=236s)** resistência.
+- **[03:57](https://www.youtube.com/watch?v=dcMln2zAIl0&t=237s)** Você quer fazer medições de resistência
+- **[03:59](https://www.youtube.com/watch?v=dcMln2zAIl0&t=239s)** após soldar o núcleo e a memória, porque
+- **[04:01](https://www.youtube.com/watch?v=dcMln2zAIl0&t=241s)** se algo estiver em curto, você não quer
+- **[04:03](https://www.youtube.com/watch?v=dcMln2zAIl0&t=243s)** ligar a placa e queimar seu núcleo,
+- **[04:05](https://www.youtube.com/watch?v=dcMln2zAIl0&t=245s)** especialmente neste caso em que é uma
+- **[04:07](https://www.youtube.com/watch?v=dcMln2zAIl0&t=247s)** 4090 com quase 1.000 dólares de memória
+- **[04:09](https://www.youtube.com/watch?v=dcMln2zAIl0&t=249s)** extra adicionada.
+- **[04:10](https://www.youtube.com/watch?v=dcMln2zAIl0&t=250s)** Vou cuidar bem desta placa. Ela vai para
+- **[04:12](https://www.youtube.com/watch?v=dcMln2zAIl0&t=252s)** um water block depois de passar nos
+- **[04:14](https://www.youtube.com/watch?v=dcMln2zAIl0&t=254s)** testes de estabilidade.
+- **[04:16](https://www.youtube.com/watch?v=dcMln2zAIl0&t=256s)** Tinha fita Kapton naquele slot PCIe, e
+- **[04:18](https://www.youtube.com/watch?v=dcMln2zAIl0&t=258s)** vamos remover essas pequenas abas.
+- **[04:21](https://www.youtube.com/watch?v=dcMln2zAIl0&t=261s)** Eu me certifiquei de que ela desse vídeo
+- **[04:23](https://www.youtube.com/watch?v=dcMln2zAIl0&t=263s)** fora das câmeras antes de fazer o
+- **[04:25](https://www.youtube.com/watch?v=dcMln2zAIl0&t=265s)** processo de limpeza, caso precisasse
+- **[04:26](https://www.youtube.com/watch?v=dcMln2zAIl0&t=266s)** fazer mais algum retrabalho, corrigir
+- **[04:28](https://www.youtube.com/watch?v=dcMln2zAIl0&t=268s)** erros, o que não foi o caso. Limpei todo
+- **[04:30](https://www.youtube.com/watch?v=dcMln2zAIl0&t=270s)** o fluxo debaixo dos chips. E preciso
+- **[04:32](https://www.youtube.com/watch?v=dcMln2zAIl0&t=272s)** preparar o cooler de ar. Este já tem
+- **[04:34](https://www.youtube.com/watch?v=dcMln2zAIl0&t=274s)** todos os pads térmicos. Só preciso
+- **[04:35](https://www.youtube.com/watch?v=dcMln2zAIl0&t=275s)** reaplicar a pasta. Vou entrar no Windows
+- **[04:37](https://www.youtube.com/watch?v=dcMln2zAIl0&t=277s)** , rodar alguns testes de estabilidade,
+- **[04:39](https://www.youtube.com/watch?v=dcMln2zAIl0&t=279s)** para garantir que não há chips de
+- **[04:40](https://www.youtube.com/watch?v=dcMln2zAIl0&t=280s)** memória com falha. Tenho um adesivo
+- **[04:41](https://www.youtube.com/watch?v=dcMln2zAIl0&t=281s)** falso da Nvidia bem bonitinho ali.
+- **[04:43](https://www.youtube.com/watch?v=dcMln2zAIl0&t=283s)** Obrigado, China. E vamos nessa. No
+- **[04:46](https://www.youtube.com/watch?v=dcMln2zAIl0&t=286s)** Windows, rodando um teste de memória
+- **[04:48](https://www.youtube.com/watch?v=dcMln2zAIl0&t=288s)** Vulkan e o FurMark ao mesmo tempo. Como
+- **[04:50](https://www.youtube.com/watch?v=dcMln2zAIl0&t=290s)** você pode ver nas informações de
+- **[04:52](https://www.youtube.com/watch?v=dcMln2zAIl0&t=292s)** hardware, dá para ver todos os chips de
+- **[04:53](https://www.youtube.com/watch?v=dcMln2zAIl0&t=293s)** memória e suas temperaturas.
+- **[04:55](https://www.youtube.com/watch?v=dcMln2zAIl0&t=295s)** E no GPU-Z, você pode ver nossos 49.152
+- **[04:59](https://www.youtube.com/watch?v=dcMln2zAIl0&t=299s)** megabytes de VRAM, o que é incrível. Vou
+- **[05:02](https://www.youtube.com/watch?v=dcMln2zAIl0&t=302s)** rodar o Superposition agora. Este é um
+- **[05:04](https://www.youtube.com/watch?v=dcMln2zAIl0&t=304s)** benchmark com uma engine de jogos,
+- **[05:06](https://www.youtube.com/watch?v=dcMln2zAIl0&t=306s)** apenas para estressar ainda mais nossa
+- **[05:08](https://www.youtube.com/watch?v=dcMln2zAIl0&t=308s)** placa. Os 48 gigabytes de VRAM não vão
+- **[05:10](https://www.youtube.com/watch?v=dcMln2zAIl0&t=310s)** te ajudar em nada nos jogos. Mais VRAM
+- **[05:13](https://www.youtube.com/watch?v=dcMln2zAIl0&t=313s)** só ajuda quando você é limitado por ela
+- **[05:15](https://www.youtube.com/watch?v=dcMln2zAIl0&t=315s)** , e não creio que nenhum jogo passe de
+- **[05:17](https://www.youtube.com/watch?v=dcMln2zAIl0&t=317s)** 24 gigabytes.
+- **[05:19](https://www.youtube.com/watch?v=dcMln2zAIl0&t=319s)** Na verdade, isso é uma redução de
+- **[05:21](https://www.youtube.com/watch?v=dcMln2zAIl0&t=321s)** desempenho para jogos, porque o limite
+- **[05:23](https://www.youtube.com/watch?v=dcMln2zAIl0&t=323s)** de energia fica travado em 450 watts, e
+- **[05:25](https://www.youtube.com/watch?v=dcMln2zAIl0&t=325s)** ela é muito, muito, muito barulhenta.
+- **[05:28](https://www.youtube.com/watch?v=dcMln2zAIl0&t=328s)** Parece uma turbina de jato. Boa sorte
+- **[05:31](https://www.youtube.com/watch?v=dcMln2zAIl0&t=331s)** tentando falar no microfone com esse
+- **[05:32](https://www.youtube.com/watch?v=dcMln2zAIl0&t=332s)** negócio ligado. Eu queria fazer um teste
+- **[05:34](https://www.youtube.com/watch?v=dcMln2zAIl0&t=334s)** no Speed Way, ver se conseguia uma
+- **[05:36](https://www.youtube.com/watch?v=dcMln2zAIl0&t=336s)** pontuação alta, porque sou o único
+- **[05:38](https://www.youtube.com/watch?v=dcMln2zAIl0&t=338s)** rodando uma 4090 de 48 gigas, mas
+- **[05:40](https://www.youtube.com/watch?v=dcMln2zAIl0&t=340s)** infelizmente ele não diferencia as duas
+- **[05:42](https://www.youtube.com/watch?v=dcMln2zAIl0&t=342s)** .
+- **[05:43](https://www.youtube.com/watch?v=dcMln2zAIl0&t=343s)** Então, eu só consegui uma pontuação
+- **[05:45](https://www.youtube.com/watch?v=dcMln2zAIl0&t=345s)** muito, muito baixa para uma 4090 porque
+- **[05:47](https://www.youtube.com/watch?v=dcMln2zAIl0&t=347s)** estou usando um i7 de 7ª geração.
+- **[05:49](https://www.youtube.com/watch?v=dcMln2zAIl0&t=349s)** Definitivamente valeu a tentativa. Esta
+- **[05:50](https://www.youtube.com/watch?v=dcMln2zAIl0&t=350s)** placa agora é um acelerador de IA, uma
+- **[05:53](https://www.youtube.com/watch?v=dcMln2zAIl0&t=353s)** placa de processamento de IA com seus 48
+- **[05:55](https://www.youtube.com/watch?v=dcMln2zAIl0&t=355s)** gigas de VRAM. Esta é minha placa-mãe
+- **[05:58](https://www.youtube.com/watch?v=dcMln2zAIl0&t=358s)** TRX40. Ela tem quatro slots x16 que
+- **[06:00](https://www.youtube.com/watch?v=dcMln2zAIl0&t=360s)** rodam em 16 8 16 na geração 4. Tenho 128
+- **[06:04](https://www.youtube.com/watch?v=dcMln2zAIl0&t=364s)** gigas de DDR4 4000. Essas são as G.Skill
+- **[06:07](https://www.youtube.com/watch?v=dcMln2zAIl0&t=367s)** Trident Royals. Definitivamente a
+- **[06:09](https://www.youtube.com/watch?v=dcMln2zAIl0&t=369s)** memória DDR4 mais bonita. E esta é minha
+- **[06:12](https://www.youtube.com/watch?v=dcMln2zAIl0&t=372s)** placa-mãe WRX90. Ainda preciso de uma
+- **[06:14](https://www.youtube.com/watch?v=dcMln2zAIl0&t=374s)** CPU e RAM para ela. Infelizmente,
+- **[06:17](https://www.youtube.com/watch?v=dcMln2zAIl0&t=377s)** preciso de um Threadripper Pro e
+- **[06:19](https://www.youtube.com/watch?v=dcMln2zAIl0&t=379s)** memórias DDR5 R-DIMMs. Esta placa tem
+- **[06:22](https://www.youtube.com/watch?v=dcMln2zAIl0&t=382s)** sete slots PCIe Gen 5 x16. Existe o
+- **[06:25](https://www.youtube.com/watch?v=dcMln2zAIl0&t=385s)** potencial para oito 4090s de 48 gigas
+- **[06:28](https://www.youtube.com/watch?v=dcMln2zAIl0&t=388s)** nesta placa. Eu só precisaria bifurcar
+- **[06:31](https://www.youtube.com/watch?v=dcMln2zAIl0&t=391s)** um dos slots. Essa será minha montagem
+- **[06:32](https://www.youtube.com/watch?v=dcMln2zAIl0&t=392s)** definitiva para o meu data center
+- **[06:34](https://www.youtube.com/watch?v=dcMln2zAIl0&t=394s)** doméstico. O próximo vídeo terá os
+- **[06:36](https://www.youtube.com/watch?v=dcMln2zAIl0&t=396s)** benchmarks completos desta placa. Se
+- **[06:37](https://www.youtube.com/watch?v=dcMln2zAIl0&t=397s)** você gosta de vídeos assim, inscreva-se
+- **[06:39](https://www.youtube.com/watch?v=dcMln2zAIl0&t=399s)** para não perder o próximo. E obrigado
+- **[06:41](https://www.youtube.com/watch?v=dcMln2zAIl0&t=401s)** por assistir.

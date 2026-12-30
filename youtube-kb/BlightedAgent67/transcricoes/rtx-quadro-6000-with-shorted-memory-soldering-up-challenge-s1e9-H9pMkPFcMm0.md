@@ -1,0 +1,423 @@
+# RTX Quadro 6000 With Shorted Memory... — Soldering Up Challenge S1E9
+
+- **Canal:** BlightedAgent67
+- **URL:** https://www.youtube.com/watch?v=H9pMkPFcMm0
+
+---
+
+- **[00:00](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=0s)** Então, é, acho que nós o matamos.
+- **[00:03](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=3s)** O episódio de hoje é um conserto de
+- **[00:06](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=6s)** pesadelo nesta Quadro 6000.
+- **[00:08](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=8s)** A Fnirsi, ou F-N-I-R-S-I, me enviou esta
+- **[00:10](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=10s)** fonte de alimentação portátil, e vou usá
+- **[00:13](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=13s)** -la para ajudar a consertar esta Quadro
+- **[00:15](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=15s)** .
+- **[00:16](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=16s)** Para consertar uma GPU, você geralmente
+- **[00:19](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=19s)** quer algo que faça pelo menos 12 V e 5
+- **[00:21](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=21s)** A. Esta diz até 30 V, mas tenho certeza
+- **[00:24](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=24s)** de que não é via USB-C, e 5 A no máximo
+- **[00:27](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=27s)** . Acho que 5 A deveria ser o mínimo em
+- **[00:29](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=29s)** uma fonte se você está tentando
+- **[00:31](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=31s)** alimentar GPUs. Eu sei que uma 5090
+- **[00:34](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=34s)** precisa de uns 8 A de inicialização só
+- **[00:36](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=36s)** para ligar a placa, mas para todo o
+- **[00:38](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=38s)** resto, 5 A é tudo o que você precisa.
+- **[00:41](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=41s)** Se você é como eu, você não lê as
+- **[00:43](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=43s)** instruções, mexe nela, fica frustrado e
+- **[00:45](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=45s)** depois volta para as instruções.
+- **[00:47](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=47s)** Mas esta foi muito intuitiva, então não
+- **[00:49](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=49s)** precisei fazer isso. Liga com o botão de
+- **[00:51](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=51s)** energia na lateral e não gosta quando eu
+- **[00:53](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=53s)** curto os terminais, mas vamos seguir com
+- **[00:55](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=55s)** o conserto. Esta está ruim. Temos um
+- **[00:58](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=58s)** curto na memória e um curto em 1,8 V.
+- **[01:01](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=61s)** Então, eu já medi tudo quando fui
+- **[01:04](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=64s)** comprar pessoalmente, e ofereci 250
+- **[01:07](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=67s)** dólares para o cara. Portanto, isso é um
+- **[01:10](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=70s)** risco enorme da minha parte. Eu diria
+- **[01:12](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=72s)** que, em 90%das vezes que você tem
+- **[01:14](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=74s)** memória em curto ou 1,8 V em curto, o
+- **[01:17](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=77s)** núcleo estará morto. Ambos estão em
+- **[01:19](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=79s)** curto, então só espero que seja um chip
+- **[01:21](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=81s)** de memória e que tenhamos algo para
+- **[01:23](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=83s)** salvar aqui. As chances disso são muito
+- **[01:25](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=85s)** , muito baixas, e também 12 V não está
+- **[01:27](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=87s)** em curto, então é um palpite de qualquer
+- **[01:29](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=89s)** um neste momento. Então, olhando na
+- **[01:31](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=91s)** câmera térmica, injetando 1 V e 1 A,
+- **[01:33](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=93s)** consigo ver que este chip de memória
+- **[01:35](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=95s)** está esquentando. Parece ser a metade
+- **[01:36](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=96s)** superior do chip, mas ainda não estamos
+- **[01:39](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=99s)** fora de perigo, porque precisamos
+- **[01:40](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=100s)** remover este chip e ver se o curto
+- **[01:42](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=102s)** desaparece. Mas são boas notícias. 1,8 V
+- **[01:44](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=104s)** também está em curto no mesmo chip, a
+- **[01:46](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=106s)** mesma metade superior, então talvez seja
+- **[01:49](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=109s)** apenas este chip e o núcleo possa estar
+- **[01:51](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=111s)** vivo aqui. Agora estamos no pré-
+- **[01:53](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=113s)** aquecedor, aquecendo a placa e vou
+- **[01:55](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=115s)** limpar a pasta térmica super ressecada
+- **[01:57](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=117s)** no nosso lindo núcleo TU 102. A Nvidia
+- **[02:00](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=120s)** decidiu fixar estes quatro chips na
+- **[02:02](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=122s)** parte inferior. Então, enquanto eu
+- **[02:04](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=124s)** removia um, o outro começou a estufar a
+- **[02:06](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=126s)** solda, e depois o próximo e o próximo.
+- **[02:09](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=129s)** Então eu só tive que remover todos os
+- **[02:11](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=131s)** chips e preciso remover toda esta cola,
+- **[02:12](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=132s)** este adesivo aqui.
+- **[02:14](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=134s)** É extremamente duro e sai com o ferro de
+- **[02:17](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=137s)** solda, mas é muito trabalhoso lidar com
+- **[02:20](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=140s)** isso e, obviamente, não ajudou neste
+- **[02:22](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=142s)** caso.
+- **[02:23](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=143s)** Também tem um cheiro muito ruim porque
+- **[02:24](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=144s)** você está basicamente queimando para
+- **[02:25](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=145s)** conseguir remover.
+- **[02:27](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=147s)** Eu não teria problemas com isso se
+- **[02:29](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=149s)** saísse apenas com um pouco de calor, mas
+- **[02:31](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=151s)** este material é extremamente duro.
+- **[02:33](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=153s)** Mas enfim, removi todos os chips e a
+- **[02:35](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=155s)** placa está limpa e bonita. Momento da
+- **[02:37](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=157s)** verdade, medindo a memória e não estamos
+- **[02:39](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=159s)** em curto. O núcleo está um pouco quente
+- **[02:41](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=161s)** , por isso a medição está um pouco baixa
+- **[02:42](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=162s)** , mas como podem ver, está subindo, o
+- **[02:44](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=164s)** que é uma notícia muito boa. E 1,8
+- **[02:46](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=166s)** quiloohms. Isso significa que nosso
+- **[02:48](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=168s)** núcleo provavelmente está vivo e agora
+- **[02:51](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=171s)** podemos prosseguir com o conserto. Isso
+- **[02:53](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=173s)** é uma sorte insana e muito promissor
+- **[02:55](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=175s)** para um reparo. Geralmente, memória em
+- **[02:57](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=177s)** curto é apenas uma sentença de morte.
+- **[02:59](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=179s)** Também 1,8, então o fato de remover
+- **[03:01](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=181s)** esses chips ter eliminado o curto é
+- **[03:03](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=183s)** inacreditável.
+- **[03:04](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=184s)** Então, talvez minha aposta compense aqui
+- **[03:06](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=186s)** . Agora estou tirando todo esse
+- **[03:08](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=188s)** underfill dos meus chips de memória.
+- **[03:10](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=190s)** Isso demora uma eternidade.
+- **[03:12](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=192s)** Provavelmente acrescentou de 30 minutos
+- **[03:14](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=194s)** a uma hora a todo este reparo, contando
+- **[03:16](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=196s)** a limpeza da placa e desses chips de
+- **[03:18](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=198s)** memória. Tenho que garantir que todos os
+- **[03:21](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=201s)** pads aceitem solda nova antes de removê
+- **[03:23](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=203s)** -la com a malha, porque parece haver
+- **[03:25](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=205s)** muitos pads cinzas ou oxidados. Então,
+- **[03:27](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=207s)** limpei tudo com a malha. Agora preciso
+- **[03:29](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=209s)** medir. Parece que tivemos um pad
+- **[03:30](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=210s)** arrancado naquele ali.
+- **[03:32](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=212s)** Vou medir os 1,8 volts e os barramentos
+- **[03:34](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=214s)** de memória.
+- **[03:36](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=216s)** Acredito que esses chips tenham dois
+- **[03:37](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=217s)** barramentos de memória separados que
+- **[03:39](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=219s)** ficam em paralelo quando conectados à
+- **[03:41](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=221s)** placa. Portanto, um lado pode estar em
+- **[03:43](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=223s)** curto e o outro pode estar com uma
+- **[03:44](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=224s)** leitura normal. Então cabe a mim
+- **[03:46](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=226s)** verificar ambos. Passando para o nosso
+- **[03:47](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=227s)** último chip, estávamos em curto no 1,8,
+- **[03:49](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=229s)** mas não parecia estar em curto na
+- **[03:51](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=231s)** memória. Então, de qualquer forma, 1,8
+- **[03:53](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=233s)** volt e um pad arrancado é sinal de fim
+- **[03:55](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=235s)** de linha. Agora os chips estão prontos
+- **[03:57](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=237s)** para serem reballados e colocados de
+- **[03:58](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=238s)** volta na placa. Quero verificar se a
+- **[04:00](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=240s)** placa está realmente funcionando antes
+- **[04:02](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=242s)** de soldar os chips de volta. Tenho um
+- **[04:04](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=244s)** chip de substituição.
+- **[04:05](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=245s)** Este é um HC16 e os da placa são HC14.
+- **[04:10](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=250s)** Então o substituto é um pouco mais
+- **[04:12](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=252s)** rápido, 16 gigabits por segundo em vez
+- **[04:14](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=254s)** de 14. Você pode usar um mais rápido,
+- **[04:15](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=255s)** mas não um mais lento. Então, se tudo
+- **[04:17](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=257s)** fosse HC16, eu não poderia colocar um
+- **[04:20](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=260s)** HC14. Então está tudo bem. Adicionaremos
+- **[04:22](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=262s)** 25 dólares ao nosso custo total por isso
+- **[04:24](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=264s)** . Aqui está minha configuração para
+- **[04:26](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=266s)** alimentar GPUs para testar tensões. É
+- **[04:28](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=268s)** como uma placa adaptadora de servidor,
+- **[04:29](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=269s)** uma placa adaptadora de fonte de
+- **[04:30](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=270s)** alimentação de servidor. Eu acabei de
+- **[04:32](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=272s)** soldar alguns fios e conectei os cabos.
+- **[04:34](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=274s)** Coloquei 12 volts e 3 amperes de carga.
+- **[04:37](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=277s)** Você pode ver que estamos consumindo
+- **[04:39](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=279s)** apenas 160 miliamperes. Temos apenas 12
+- **[04:41](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=281s)** volts e 5 volts. Então, está faltando
+- **[04:44](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=284s)** 1,8. Obviamente, não temos o núcleo, nem
+- **[04:45](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=285s)** a memória, nem o hex. Agora tem outra
+- **[04:48](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=288s)** falha, eu acho. Então, um chip de
+- **[04:50](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=290s)** memória em curto e sem 1,8. O próximo
+- **[04:53](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=293s)** passo seria ligá-la e olhar com uma
+- **[04:55](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=295s)** câmera térmica, ver se nos dá mais
+- **[04:56](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=296s)** pistas sobre o que está acontecendo.
+- **[04:58](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=298s)** Algo está brilhando aqui.
+- **[05:01](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=301s)** Verificando a parte de trás enquanto
+- **[05:02](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=302s)** você olha para a fonte de alimentação.
+- **[05:03](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=303s)** Passamos a consumir 1,7 amperes. Tem
+- **[05:06](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=306s)** alguém na sua porta pela câmera Ring.
+- **[05:08](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=308s)** E agora eu viro e já era.
+- **[05:10](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=310s)** Então a placa estava ligada ali.
+- **[05:12](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=312s)** Tudo estava funcionando.
+- **[05:14](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=314s)** Você pode ver que o núcleo da placa
+- **[05:16](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=316s)** estava esquentando. O riser ECI parece
+- **[05:18](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=318s)** estar quente também.
+- **[05:20](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=320s)** Então não sei o que está acontecendo.
+- **[05:23](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=323s)** Este é um comportamento muito estranho.
+- **[05:24](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=324s)** Aquele chip está um pouco quente. É um
+- **[05:26](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=326s)** chip de controle de 12 volts. Vou
+- **[05:28](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=328s)** substituí-lo e ver se algo muda. Eu o
+- **[05:30](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=330s)** substituí fora da câmera porque esqueci
+- **[05:32](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=332s)** de gravar. Parece tudo soldado ali.
+- **[05:34](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=334s)** Verificando as resistências novamente,
+- **[05:36](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=336s)** garantindo que está tudo certo antes de
+- **[05:38](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=338s)** ligar. E parece que está tudo bem.
+- **[05:39](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=339s)** Ligando, a mesma coisa, 160 miliamperes
+- **[05:42](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=342s)** . Temos 5 volts e nada de 1,8. Então não
+- **[05:45](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=345s)** temos mais nada. Bem, descartamos aquele
+- **[05:47](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=347s)** chip. Então o chip que removi
+- **[05:49](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=349s)** provavelmente estava bom, porque nada
+- **[05:51](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=351s)** mudou. Nada mudou, nem para melhor nem
+- **[05:53](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=353s)** para pior. Acredito que deveríamos ter 3
+- **[05:55](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=355s)** volts nesta bobina, o que não estamos
+- **[05:56](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=356s)** conseguindo. Então isso é um pouco
+- **[05:58](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=358s)** estranho.
+- **[05:59](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=359s)** Verificando novamente com a câmera
+- **[06:01](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=361s)** térmica, apenas procurando por pistas. E
+- **[06:04](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=364s)** percebo novamente que o riser está
+- **[06:07](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=367s)** esquentando, mas nada de novo. Estou
+- **[06:09](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=369s)** verificando o pino de habilitação. Isto
+- **[06:12](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=372s)** é no nosso conversor buck de 1,8 V, e
+- **[06:14](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=374s)** temos 0 V. Agora no conversor buck de 5
+- **[06:17](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=377s)** V, verificando o sinal de power good, e
+- **[06:20](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=380s)** ele estava lá.
+- **[06:21](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=381s)** Então temos o sinal de power good dos 5
+- **[06:24](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=384s)** V, mas ele não está habilitando nosso
+- **[06:26](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=386s)** 1,8 V. Então passei um bom tempo
+- **[06:28](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=388s)** analisando o esquema.
+- **[06:31](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=391s)** Este é um esquema da 2080 Ti, apenas
+- **[06:33](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=393s)** observando e fazendo referências
+- **[06:35](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=395s)** cruzadas com a placa.
+- **[06:37](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=397s)** Algumas coisas são iguais, outras são
+- **[06:40](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=400s)** diferentes, e parei neste aqui.
+- **[06:42](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=402s)** Este é um pequeno MOSFET, e a saída
+- **[06:45](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=405s)** habilita nosso 1,8, e ele está realmente
+- **[06:47](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=407s)** em curto.
+- **[06:49](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=409s)** Então ele marca 0 ohms, eu acho, quando
+- **[06:52](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=412s)** ligado e quando desligado. Portanto,
+- **[06:54](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=414s)** este resistor o conecta a esta porta AND
+- **[06:57](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=417s)** , que então habilita nosso 1,8. Ao
+- **[06:59](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=419s)** remover este resistor, posso ver em qual
+- **[07:02](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=422s)** lado está o curto.
+- **[07:03](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=423s)** No lado da porta AND, estamos lendo alta
+- **[07:06](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=426s)** resistência, e no lado do transistor,
+- **[07:09](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=429s)** estamos lendo 0 ohms.
+- **[07:11](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=431s)** Então, acho que esta coisa já era, vou
+- **[07:14](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=434s)** removê-la e depois substituí-la.
+- **[07:17](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=437s)** Acho que ele morreu, então vou detoná-
+- **[07:20](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=440s)** lo com o ferro de solda, levantá-lo e
+- **[07:23](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=443s)** tirá-lo daqui, colocar outro que não
+- **[07:26](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=446s)** esteja tão detonado e, ao medir, ainda
+- **[07:29](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=449s)** temos um curto. Então, o que você faz?
+- **[07:32](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=452s)** Você vai injetar mais tensão. É apenas
+- **[07:34](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=454s)** um episódio de injeção de tensão aqui.
+- **[07:37](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=457s)** Com a câmera térmica, algo acendeu,
+- **[07:39](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=459s)** injetando 1 V a 1 ampère, consumindo
+- **[07:42](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=462s)** apenas 30 mA, mas é o suficiente para
+- **[07:45](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=465s)** ver que é este pequeno transistor NPN.
+- **[07:49](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=469s)** Este aqui, K72.
+- **[07:52](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=472s)** Hora de ir embora.
+- **[07:53](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=473s)** Vou adicionar um pouco de solda com
+- **[07:55](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=475s)** chumbo e depois soprar ar quente, e ele
+- **[07:57](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=477s)** sai de lá.
+- **[07:59](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=479s)** Vou tirar um da placa doadora, ser um
+- **[08:01](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=481s)** pouco mais cuidadoso desta vez, porque
+- **[08:03](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=483s)** este deve estar funcionando.
+- **[08:05](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=485s)** Gosto de limpar os pads aqui apenas para
+- **[08:07](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=487s)** facilitar a soldagem. Não preciso usar
+- **[08:09](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=489s)** ar quente novamente.
+- **[08:11](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=491s)** Basta colocar um pouco de fluxo, alinhar
+- **[08:14](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=494s)** o chip e tocar em cada perna, uma por
+- **[08:17](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=497s)** uma, com o ferro. Indo com a mão
+- **[08:19](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=499s)** esquerda aqui.
+- **[08:20](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=500s)** Tendo algumas dificuldades. Aqui vamos
+- **[08:22](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=502s)** nós.
+- **[08:24](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=504s)** Limpo tudo e precisamos colocar este
+- **[08:26](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=506s)** resistor de volta no lugar para que ele
+- **[08:27](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=507s)** se conecte à nossa porta AND.
+- **[08:29](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=509s)** Obtemos nosso sinal.
+- **[08:31](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=511s)** Perfeito. Ligando a placa, 160
+- **[08:33](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=513s)** miliamperes, sem energia.
+- **[08:35](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=515s)** Então, o que vou fazer é injetar 1,5 V
+- **[08:38](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=518s)** na saída daquele transistor. Como você
+- **[08:41](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=521s)** pode ver, a placa liga. Obtemos nossa
+- **[08:43](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=523s)** habilitação de 1,8 V e então todos os
+- **[08:45](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=525s)** trilhos sobem. Mas na câmera térmica,
+- **[08:47](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=527s)** parece que nosso transistor não gostou
+- **[08:50](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=530s)** de eu injetar tensão em sua saída.
+- **[08:52](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=532s)** Então sim, acho que nós o matamos.
+- **[08:56](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=536s)** Portanto, teremos que substituir esse.
+- **[08:58](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=538s)** Mas nada mudou. Mas pelo menos sei que
+- **[09:01](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=541s)** este é o nosso problema.
+- **[09:02](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=542s)** Não estamos obtendo nossa habilitação de
+- **[09:05](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=545s)** 1,8 V e, quando a temos, ligamos.
+- **[09:08](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=548s)** Então vou remover este, já que eu o
+- **[09:12](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=552s)** matei com a injeção de tensão.
+- **[09:16](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=556s)** Pegar outro.
+- **[09:17](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=557s)** Limpar bem os pads desta vez.
+- **[09:20](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=560s)** Não estamos mais em curto. Acredito que
+- **[09:22](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=562s)** ele entrou em curto após a injeção de
+- **[09:24](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=564s)** tensão.
+- **[09:25](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=565s)** E a mesma coisa.
+- **[09:29](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=569s)** Então, o que vou fazer é apenas removê-
+- **[09:32](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=572s)** lo.
+- **[09:33](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=573s)** Se funciona, funciona.
+- **[09:37](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=577s)** E aí está. Então, quando removo aquele
+- **[09:40](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=580s)** transistor, a placa funciona. Talvez
+- **[09:42](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=582s)** tenham colocado ali por acidente e não
+- **[09:44](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=584s)** precisamos desse.
+- **[09:45](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=585s)** Então temos memória, temos núcleo, temos
+- **[09:49](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=589s)** 1.8 e temos PECS. Um grande sucesso.
+- **[09:52](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=592s)** Agora vou rodar o teste de memória.
+- **[09:54](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=594s)** Temos erros nos quatro primeiros chips,
+- **[09:56](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=596s)** como esperado, pois não temos chips na
+- **[09:59](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=599s)** placa ali.
+- **[10:00](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=600s)** Então está perfeito.
+- **[10:02](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=602s)** Agora vou colocar nossos chips, aplicar
+- **[10:04](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=604s)** um pouco de fluxo, espalhar bem e
+- **[10:06](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=606s)** garantir que os chips estejam virados
+- **[10:08](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=608s)** para o lado certo.
+- **[10:10](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=610s)** Há uma seta na placa no canto, basta
+- **[10:13](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=613s)** alinhar o ponto do chip com essa seta.
+- **[10:16](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=616s)** Soldar tudo e não estamos em curto no
+- **[10:19](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=619s)** 1.8 nem na memória.
+- **[10:22](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=622s)** Então isso é uma ótima notícia. Ligando
+- **[10:24](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=624s)** a placa. Ainda estamos ligando. Tem
+- **[10:26](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=626s)** alguém na sua frente.
+- **[10:28](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=628s)** Estamos indo bem. E no teste de memória
+- **[10:31](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=631s)** , temos um erro no zero. Este é o mesmo
+- **[10:34](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=634s)** chip que estava em curto antes.
+- **[10:36](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=636s)** E acredito que foi porque havia cola que
+- **[10:39](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=639s)** eu não removi. Acabei de pegar ali.
+- **[10:41](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=641s)** Estava impedindo o chip de assentar
+- **[10:43](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=643s)** totalmente. Vou refazer as esferas desse
+- **[10:45](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=645s)** cara rapidinho. Colocar de volta na
+- **[10:47](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=647s)** placa.
+- **[10:48](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=648s)** Verificar as medições. Deixar tudo limpo
+- **[10:51](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=651s)** . Eu rodei um teste de memória fora da
+- **[10:54](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=654s)** câmera, que passou. Então, montando tudo
+- **[10:57](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=657s)** . Vou colocar no computador.
+- **[11:00](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=660s)** Parece estar tudo bem.
+- **[11:01](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=661s)** Mas algo aconteceu quando conectei.
+- **[11:05](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=665s)** Tenho luzes LED na placa-mãe e, ao
+- **[11:07](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=667s)** conectar, os LEDs se apagaram.
+- **[11:09](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=669s)** E estou testando aqui.
+- **[11:11](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=671s)** Quando conecto o riser, ele entra em
+- **[11:14](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=674s)** curto nos 3,3 V. Então como e por quê?
+- **[11:18](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=678s)** Como e por quê? Por que isso está
+- **[11:20](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=680s)** acontecendo?
+- **[11:21](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=681s)** Então vou garantir que não esteja em
+- **[11:23](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=683s)** curto com um pino de dados. Usando fita
+- **[11:25](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=685s)** para cobrir as linhas de dados. E ainda
+- **[11:28](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=688s)** estamos em curto. Então é naquele lado
+- **[11:30](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=690s)** menor do entalhe, o lado pequeno. Vou
+- **[11:33](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=693s)** injetar um pouco de voltagem agora. Como
+- **[11:35](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=695s)** eu disse, este é o episódio de injeção
+- **[11:37](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=697s)** de voltagem. Vou aplicar 1 V a 3 A. Vou
+- **[11:40](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=700s)** olhar sob uma câmera térmica.
+- **[11:43](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=703s)** Estamos consumindo 3 A e algo está
+- **[11:45](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=705s)** esquentando na área do gancho. Acho que
+- **[11:47](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=707s)** a placa está rachada. É, dá para ver um
+- **[11:50](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=710s)** pouco ali.
+- **[11:51](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=711s)** Está vendo o reflexo?
+- **[11:53](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=713s)** Talvez um pouco na frente.
+- **[11:55](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=715s)** E ali está. A placa está rachada.
+- **[11:58](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=718s)** Então os 3,3 V estavam entrando em curto
+- **[12:01](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=721s)** quando conectávamos no slot.
+- **[12:05](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=725s)** E é por isso que, mais cedo, quando
+- **[12:06](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=726s)** virei a placa, tivemos energia, porque
+- **[12:08](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=728s)** aliviava o curto nessa rachadura.
+- **[12:11](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=731s)** Então, eu não sei.
+- **[12:14](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=734s)** Eu ia executar o teste de memória
+- **[12:16](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=736s)** através do adaptador PCIe, porque ele
+- **[12:18](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=738s)** tem sua própria fonte de 3,3 V que está
+- **[12:20](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=740s)** alimentando o curto.
+- **[12:23](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=743s)** É por isso que estava esquentando.
+- **[12:24](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=744s)** Resolvi substituir aquele transistor,
+- **[12:26](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=746s)** porque talvez a gente precise dele,
+- **[12:28](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=748s)** afinal.
+- **[12:30](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=750s)** É por isso que esse reparo foi tão
+- **[12:31](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=751s)** confuso, pois tínhamos duas falhas
+- **[12:33](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=753s)** aparentemente sem relação, mas estavam
+- **[12:34](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=754s)** relacionadas.
+- **[12:36](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=756s)** A placa trincou e isso destruiu o chip
+- **[12:38](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=758s)** de memória, por impacto, dano no
+- **[12:39](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=759s)** transporte ou algo assim. Se eu tivesse
+- **[12:42](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=762s)** visto a trinca antes, este episódio
+- **[12:43](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=763s)** teria sido muito mais curto. Para
+- **[12:45](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=765s)** completar, nossa ventoinha não está
+- **[12:47](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=767s)** girando. Então, precisamos descobrir o
+- **[12:49](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=769s)** motivo.
+- **[12:50](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=770s)** Nosso pino PWM está marcando zero.
+- **[12:52](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=772s)** Isso geralmente passa por uma porta AND
+- **[12:55](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=775s)** e temos o sinal na entrada da porta AND
+- **[12:57](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=777s)** , mas nada no pino propriamente dito.
+- **[13:00](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=780s)** Então, estou supondo que seja apenas a
+- **[13:02](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=782s)** nossa porta AND. Vou pegar uma de uma
+- **[13:04](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=784s)** placa doadora. A maioria das GPUs tem o
+- **[13:07](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=787s)** mesmo circuito, a porta AND indo para o
+- **[13:09](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=789s)** pino PWM.
+- **[13:10](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=790s)** Vamos limpar os pads com malha, aplicar
+- **[13:12](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=792s)** fluxo novo e soldar os pinos. Este é o
+- **[13:14](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=794s)** meu método preferido para esse tipo de
+- **[13:16](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=796s)** chip.
+- **[13:17](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=797s)** E então precisamos medir novamente e
+- **[13:19](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=799s)** nada.
+- **[13:20](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=800s)** Mas ainda temos nossa entrada na porta
+- **[13:22](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=802s)** AND. Então, agora preciso medir todos os
+- **[13:23](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=803s)** pinos como deveria ter feito desde o
+- **[13:25](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=805s)** início.
+- **[13:26](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=806s)** Veja, temos 0 V. Esse é o nosso VCC. Vem
+- **[13:29](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=809s)** da parte de trás desta bobina. Temos 3,3
+- **[13:31](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=811s)** nela e do outro lado. Aí estão nossos
+- **[13:35](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=815s)** 3,3 e sumiram. Verificando a
+- **[13:37](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=817s)** continuidade na bobina. É apenas um fio
+- **[13:38](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=818s)** , então deveria ser zero.
+- **[13:40](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=820s)** Mas não estamos lendo zero. Estamos
+- **[13:42](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=822s)** recebendo megaohms e valores saltando
+- **[13:44](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=824s)** para todo lado. Então, vamos trocar essa
+- **[13:47](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=827s)** bobina. Claro, tem mais alguma coisa
+- **[13:49](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=829s)** errada com isso.
+- **[13:51](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=831s)** Precisa ser substituída. A ventoinha
+- **[13:52](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=832s)** está girando. Então, terminamos. Eu
+- **[13:55](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=835s)** terminei. Chega. Chega de Quadro.
+- **[13:59](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=839s)** Essa coisa foi um pesadelo absoluto.
+- **[14:02](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=842s)** Então, estamos no Windows. Carregamos os
+- **[14:06](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=846s)** drivers. Estamos rodando o FurMark e o
+- **[14:08](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=848s)** Vulkan Mem Test. Terminamos. Isso aqui
+- **[14:11](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=851s)** foi insano. Levou três dias. Não o dia
+- **[14:15](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=855s)** todo, mas provavelmente umas 10 ou 12
+- **[14:18](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=858s)** horas. Não faço ideia. Apenas analisando
+- **[14:21](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=861s)** o esquema, a visão da placa, injeção de
+- **[14:24](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=864s)** voltagem, descobrindo por que estou
+- **[14:26](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=866s)** perdendo voltagens, por que liga se eu
+- **[14:29](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=869s)** viro a placa. Eu estava pensando em
+- **[14:32](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=872s)** corrosão, em componentes arrancados, e a
+- **[14:34](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=874s)** última coisa que imaginei foi uma placa
+- **[14:37](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=877s)** trincada.
+- **[14:38](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=878s)** Sem mencionar que ele deu vídeo e rodou
+- **[14:41](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=881s)** o teste de memória no riser, mas não
+- **[14:43](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=883s)** ligava quando eu o colocava no slot.
+- **[14:46](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=886s)** Ele nem chegava a ligar o computador.
+- **[14:48](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=888s)** Isso por si só já me deixou confuso.
+- **[14:50](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=890s)** Obrigado à Finersi por me enviar esta
+- **[14:52](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=892s)** fonte de alimentação para avaliação.
+- **[14:54](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=894s)** Deixarei links de onde você pode comprá
+- **[14:57](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=897s)** -la na descrição abaixo, junto com o
+- **[14:59](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=899s)** anúncio desta GPU no Silicon Exchange.
+- **[15:02](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=902s)** Se você ainda não viu, recomendo
+- **[15:04](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=904s)** conferir meu último vídeo. Estou
+- **[15:06](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=906s)** sorteando uma GPU, então não deixe de
+- **[15:08](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=908s)** conferir para saber como você pode
+- **[15:09](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=909s)** ganhar. Isso é tudo por hoje. Não deixe
+- **[15:11](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=911s)** de se inscrever se quiser ver mais
+- **[15:13](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=913s)** vídeos como este, e nos vemos no próximo
+- **[15:14](https://www.youtube.com/watch?v=H9pMkPFcMm0&t=914s)** .

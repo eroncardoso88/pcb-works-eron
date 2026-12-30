@@ -1,0 +1,211 @@
+# GPU Sag Killed Your Graphics Card. Now What?
+
+- **Canal:** BlightedAgent67
+- **URL:** https://www.youtube.com/watch?v=8cegyUsWF4o
+
+---
+
+- **[00:00](https://www.youtube.com/watch?v=8cegyUsWF4o&t=0s)** Today I'm repairing an EVGA RTX3080.
+- **[00:04](https://www.youtube.com/watch?v=8cegyUsWF4o&t=4s)** This is one of the 12 GB models. The
+- **[00:06](https://www.youtube.com/watch?v=8cegyUsWF4o&t=6s)** factory seal sticker was still intact,
+- **[00:09](https://www.youtube.com/watch?v=8cegyUsWF4o&t=9s)** which is a good sign. Because if
+- **[00:11](https://www.youtube.com/watch?v=8cegyUsWF4o&t=11s)** somebody had tried to repair this before
+- **[00:13](https://www.youtube.com/watch?v=8cegyUsWF4o&t=13s)** and failed, they probably caused more
+- **[00:15](https://www.youtube.com/watch?v=8cegyUsWF4o&t=15s)** problems, which you'd have to fix on top
+- **[00:18](https://www.youtube.com/watch?v=8cegyUsWF4o&t=18s)** of the original problem, which they
+- **[00:20](https://www.youtube.com/watch?v=8cegyUsWF4o&t=20s)** couldn't fix. Definitely going to be a
+- **[00:22](https://www.youtube.com/watch?v=8cegyUsWF4o&t=22s)** higher chance for success when the
+- **[00:24](https://www.youtube.com/watch?v=8cegyUsWF4o&t=24s)** factory seal is still intact.
+- **[00:26](https://www.youtube.com/watch?v=8cegyUsWF4o&t=26s)** Going to clean up all this thermal paste
+- **[00:28](https://www.youtube.com/watch?v=8cegyUsWF4o&t=28s)** and thermal pad and then I'm going to
+- **[00:30](https://www.youtube.com/watch?v=8cegyUsWF4o&t=30s)** take some measurements. The reported
+- **[00:33](https://www.youtube.com/watch?v=8cegyUsWF4o&t=33s)** issue with this card was no display or
+- **[00:36](https://www.youtube.com/watch?v=8cegyUsWF4o&t=36s)** no post stuck on the VGA light. I always
+- **[00:39](https://www.youtube.com/watch?v=8cegyUsWF4o&t=39s)** put the screws in a little bag cuz I
+- **[00:41](https://www.youtube.com/watch?v=8cegyUsWF4o&t=41s)** lose them very very often then find them
+- **[00:44](https://www.youtube.com/watch?v=8cegyUsWF4o&t=44s)** months later. Taking some measurements
+- **[00:46](https://www.youtube.com/watch?v=8cegyUsWF4o&t=46s)** here. I went ahead checked all the
+- **[00:48](https://www.youtube.com/watch?v=8cegyUsWF4o&t=48s)** fuses. 12vt 5vt everything looked good.
+- **[00:52](https://www.youtube.com/watch?v=8cegyUsWF4o&t=52s)** Now I'm booting into mods. This is an
+- **[00:54](https://www.youtube.com/watch?v=8cegyUsWF4o&t=54s)** Nvidia testing software. I have the GPU
+- **[00:58](https://www.youtube.com/watch?v=8cegyUsWF4o&t=58s)** plugged in as a secondary device. And as
+- **[01:01](https://www.youtube.com/watch?v=8cegyUsWF4o&t=61s)** you can see here, highlighted in red, we
+- **[01:03](https://www.youtube.com/watch?v=8cegyUsWF4o&t=63s)** have a two at the end. That indicates
+- **[01:06](https://www.youtube.com/watch?v=8cegyUsWF4o&t=66s)** the error is with the second chip in
+- **[01:09](https://www.youtube.com/watch?v=8cegyUsWF4o&t=69s)** that last channel, which is channel F.
+- **[01:12](https://www.youtube.com/watch?v=8cegyUsWF4o&t=72s)** If it was an eight, that would mean F1,
+- **[01:15](https://www.youtube.com/watch?v=8cegyUsWF4o&t=75s)** the first chip in the channel, is
+- **[01:17](https://www.youtube.com/watch?v=8cegyUsWF4o&t=77s)** causing problems. In this case, it's F0.
+- **[01:21](https://www.youtube.com/watch?v=8cegyUsWF4o&t=81s)** As you can see, channels 0 through 4 or
+- **[01:24](https://www.youtube.com/watch?v=8cegyUsWF4o&t=84s)** A through E all have zeros. So that
+- **[01:28](https://www.youtube.com/watch?v=8cegyUsWF4o&t=88s)** means there's no issues there. Our
+- **[01:30](https://www.youtube.com/watch?v=8cegyUsWF4o&t=90s)** issues in the F channel with the second
+- **[01:32](https://www.youtube.com/watch?v=8cegyUsWF4o&t=92s)** chip. Now I have the board on the
+- **[01:34](https://www.youtube.com/watch?v=8cegyUsWF4o&t=94s)** preheater and I'm going to apply some
+- **[01:35](https://www.youtube.com/watch?v=8cegyUsWF4o&t=95s)** flux under the first chip and the last
+- **[01:37](https://www.youtube.com/watch?v=8cegyUsWF4o&t=97s)** chip. So the first chip was A1 and the
+- **[01:41](https://www.youtube.com/watch?v=8cegyUsWF4o&t=101s)** last chip is F0. I'm deciding to reball
+- **[01:44](https://www.youtube.com/watch?v=8cegyUsWF4o&t=104s)** A1 as well because it probably also has
+- **[01:46](https://www.youtube.com/watch?v=8cegyUsWF4o&t=106s)** issues. So I can get ahead of those.
+- **[01:49](https://www.youtube.com/watch?v=8cegyUsWF4o&t=109s)** Here I'm taking the chips off the board
+- **[01:51](https://www.youtube.com/watch?v=8cegyUsWF4o&t=111s)** with the hot air once the board's up to
+- **[01:53](https://www.youtube.com/watch?v=8cegyUsWF4o&t=113s)** a decent temperature. The reason why you
+- **[01:56](https://www.youtube.com/watch?v=8cegyUsWF4o&t=116s)** want to rebal these chips is because
+- **[01:58](https://www.youtube.com/watch?v=8cegyUsWF4o&t=118s)** underneath of them is unled solder and
+- **[02:02](https://www.youtube.com/watch?v=8cegyUsWF4o&t=122s)** that tends to crack when these heavy
+- **[02:04](https://www.youtube.com/watch?v=8cegyUsWF4o&t=124s)** GPUs are left unsupported and they'll
+- **[02:07](https://www.youtube.com/watch?v=8cegyUsWF4o&t=127s)** slowly start developing more issues,
+- **[02:10](https://www.youtube.com/watch?v=8cegyUsWF4o&t=130s)** especially if the board's already bent.
+- **[02:12](https://www.youtube.com/watch?v=8cegyUsWF4o&t=132s)** Taking off the core here and then mixing
+- **[02:15](https://www.youtube.com/watch?v=8cegyUsWF4o&t=135s)** the factory unleted solder with some
+- **[02:17](https://www.youtube.com/watch?v=8cegyUsWF4o&t=137s)** leaded solder and then using a solder
+- **[02:19](https://www.youtube.com/watch?v=8cegyUsWF4o&t=139s)** wick to wick it all flat. Once the board
+- **[02:22](https://www.youtube.com/watch?v=8cegyUsWF4o&t=142s)** is wicked, we need to clean off the flux
+- **[02:24](https://www.youtube.com/watch?v=8cegyUsWF4o&t=144s)** residue with a Q-tip. Got the core
+- **[02:27](https://www.youtube.com/watch?v=8cegyUsWF4o&t=147s)** cleaned. Got the solder balls placed.
+- **[02:29](https://www.youtube.com/watch?v=8cegyUsWF4o&t=149s)** Now I have it on the preheater. Ready to
+- **[02:31](https://www.youtube.com/watch?v=8cegyUsWF4o&t=151s)** melt the balls to the chip.
+- **[02:37](https://www.youtube.com/watch?v=8cegyUsWF4o&t=157s)** Always looks super nice watching all the
+- **[02:39](https://www.youtube.com/watch?v=8cegyUsWF4o&t=159s)** balls flow into place.
+- **[02:41](https://www.youtube.com/watch?v=8cegyUsWF4o&t=161s)** Everything looks good.
+- **[02:44](https://www.youtube.com/watch?v=8cegyUsWF4o&t=164s)** So now moving on to those two memory
+- **[02:46](https://www.youtube.com/watch?v=8cegyUsWF4o&t=166s)** chips. Going to apply flux stencil. Pour
+- **[02:50](https://www.youtube.com/watch?v=8cegyUsWF4o&t=170s)** the balls
+- **[02:52](https://www.youtube.com/watch?v=8cegyUsWF4o&t=172s)** and repeat. There's an oxidized pad on
+- **[02:54](https://www.youtube.com/watch?v=8cegyUsWF4o&t=174s)** this chip. I was just scratching it with
+- **[02:56](https://www.youtube.com/watch?v=8cegyUsWF4o&t=176s)** the tweezers to making sure that it
+- **[02:58](https://www.youtube.com/watch?v=8cegyUsWF4o&t=178s)** would accept new solder. Now I'm going
+- **[03:00](https://www.youtube.com/watch?v=8cegyUsWF4o&t=180s)** to melt the solder balls onto the chip
+- **[03:02](https://www.youtube.com/watch?v=8cegyUsWF4o&t=182s)** here. Using a low temperature and a low
+- **[03:04](https://www.youtube.com/watch?v=8cegyUsWF4o&t=184s)** air speed.
+- **[03:06](https://www.youtube.com/watch?v=8cegyUsWF4o&t=186s)** I'm going to clean everything up. Just
+- **[03:09](https://www.youtube.com/watch?v=8cegyUsWF4o&t=189s)** using 99% isopropyl alcohol and a
+- **[03:12](https://www.youtube.com/watch?v=8cegyUsWF4o&t=192s)** toothbrush. Spider-Man toothbrush. Now
+- **[03:15](https://www.youtube.com/watch?v=8cegyUsWF4o&t=195s)** that both the core and the memory chips
+- **[03:18](https://www.youtube.com/watch?v=8cegyUsWF4o&t=198s)** are ready and reballed, we need to get
+- **[03:20](https://www.youtube.com/watch?v=8cegyUsWF4o&t=200s)** after the board. So, we got three ripped
+- **[03:22](https://www.youtube.com/watch?v=8cegyUsWF4o&t=202s)** pads here, and I'm just nudging these
+- **[03:24](https://www.youtube.com/watch?v=8cegyUsWF4o&t=204s)** pads. And if they move, I'm going to be
+- **[03:27](https://www.youtube.com/watch?v=8cegyUsWF4o&t=207s)** fully taking them off and replacing
+- **[03:28](https://www.youtube.com/watch?v=8cegyUsWF4o&t=208s)** them. Even though most of these are
+- **[03:31](https://www.youtube.com/watch?v=8cegyUsWF4o&t=211s)** still connected right now, I'd rather
+- **[03:33](https://www.youtube.com/watch?v=8cegyUsWF4o&t=213s)** not have it fail later. I like to fix
+- **[03:36](https://www.youtube.com/watch?v=8cegyUsWF4o&t=216s)** things once.
+- **[03:37](https://www.youtube.com/watch?v=8cegyUsWF4o&t=217s)** I'm going through and scratching the
+- **[03:39](https://www.youtube.com/watch?v=8cegyUsWF4o&t=219s)** solder mask, exposing some of the trace
+- **[03:42](https://www.youtube.com/watch?v=8cegyUsWF4o&t=222s)** so I can solder a new pad to it. This is
+- **[03:44](https://www.youtube.com/watch?v=8cegyUsWF4o&t=224s)** also why you shouldn't refflow your GPU
+- **[03:47](https://www.youtube.com/watch?v=8cegyUsWF4o&t=227s)** because you don't know what's under it.
+- **[03:49](https://www.youtube.com/watch?v=8cegyUsWF4o&t=229s)** You could have one ripped pad and unless
+- **[03:52](https://www.youtube.com/watch?v=8cegyUsWF4o&t=232s)** you're refflowing at a high enough
+- **[03:53](https://www.youtube.com/watch?v=8cegyUsWF4o&t=233s)** temperature to melt the copper back
+- **[03:55](https://www.youtube.com/watch?v=8cegyUsWF4o&t=235s)** together, you're never going to fix it
+- **[03:57](https://www.youtube.com/watch?v=8cegyUsWF4o&t=237s)** with a reflow. I don't remember exactly
+- **[04:00](https://www.youtube.com/watch?v=8cegyUsWF4o&t=240s)** how long repairing all these rip pads
+- **[04:02](https://www.youtube.com/watch?v=8cegyUsWF4o&t=242s)** took. I think around 30 45 minutes
+- **[04:05](https://www.youtube.com/watch?v=8cegyUsWF4o&t=245s)** total. It wasn't too bad.
+- **[04:09](https://www.youtube.com/watch?v=8cegyUsWF4o&t=249s)** Just tapping the tail of the pad with
+- **[04:11](https://www.youtube.com/watch?v=8cegyUsWF4o&t=251s)** the soldering iron because I already put
+- **[04:13](https://www.youtube.com/watch?v=8cegyUsWF4o&t=253s)** some solder on the trace and then
+- **[04:15](https://www.youtube.com/watch?v=8cegyUsWF4o&t=255s)** holding the pad with the tweezers so it
+- **[04:18](https://www.youtube.com/watch?v=8cegyUsWF4o&t=258s)** doesn't move.
+- **[04:20](https://www.youtube.com/watch?v=8cegyUsWF4o&t=260s)** Whenever you see errors on the F0 chip
+- **[04:23](https://www.youtube.com/watch?v=8cegyUsWF4o&t=263s)** or A1, you're probably going to have to
+- **[04:25](https://www.youtube.com/watch?v=8cegyUsWF4o&t=265s)** reball the core anyway. F0 is for sure
+- **[04:29](https://www.youtube.com/watch?v=8cegyUsWF4o&t=269s)** originating under the core. and A1.
+- **[04:33](https://www.youtube.com/watch?v=8cegyUsWF4o&t=273s)** Sometimes you can get away with rebaling
+- **[04:36](https://www.youtube.com/watch?v=8cegyUsWF4o&t=276s)** A1, just the memory chip, but most
+- **[04:39](https://www.youtube.com/watch?v=8cegyUsWF4o&t=279s)** likely it's going to fail with errors
+- **[04:41](https://www.youtube.com/watch?v=8cegyUsWF4o&t=281s)** under the core sooner or later. These
+- **[04:44](https://www.youtube.com/watch?v=8cegyUsWF4o&t=284s)** chips usually just don't die, so the
+- **[04:46](https://www.youtube.com/watch?v=8cegyUsWF4o&t=286s)** chip isn't actually bad. It's usually a
+- **[04:49](https://www.youtube.com/watch?v=8cegyUsWF4o&t=289s)** ripped pad or a cracked solder
+- **[04:51](https://www.youtube.com/watch?v=8cegyUsWF4o&t=291s)** connection underneath the core or the
+- **[04:53](https://www.youtube.com/watch?v=8cegyUsWF4o&t=293s)** chip. In the case that it's not A1 or
+- **[04:56](https://www.youtube.com/watch?v=8cegyUsWF4o&t=296s)** F-0 or A Z, then it could be a dead chip
+- **[05:03](https://www.youtube.com/watch?v=8cegyUsWF4o&t=303s)** or it could be a blown resistor on the
+- **[05:05](https://www.youtube.com/watch?v=8cegyUsWF4o&t=305s)** front or the back of the board or the
+- **[05:08](https://www.youtube.com/watch?v=8cegyUsWF4o&t=308s)** core could be dead. There are some
+- **[05:10](https://www.youtube.com/watch?v=8cegyUsWF4o&t=310s)** BIOSes out there that you can flash to
+- **[05:13](https://www.youtube.com/watch?v=8cegyUsWF4o&t=313s)** disable memory channels. Definitely for
+- **[05:16](https://www.youtube.com/watch?v=8cegyUsWF4o&t=316s)** the 30 series. I've seen some for the 40
+- **[05:20](https://www.youtube.com/watch?v=8cegyUsWF4o&t=320s)** series and I think there's some for the
+- **[05:22](https://www.youtube.com/watch?v=8cegyUsWF4o&t=322s)** 50 series as well. Um I don't know where
+- **[05:26](https://www.youtube.com/watch?v=8cegyUsWF4o&t=326s)** to get these. I think they're
+- **[05:28](https://www.youtube.com/watch?v=8cegyUsWF4o&t=328s)** originating in Russia and China. If
+- **[05:30](https://www.youtube.com/watch?v=8cegyUsWF4o&t=330s)** there's a data or signal line that's not
+- **[05:33](https://www.youtube.com/watch?v=8cegyUsWF4o&t=333s)** connected on the core side. There is
+- **[05:36](https://www.youtube.com/watch?v=8cegyUsWF4o&t=336s)** hope that there might be a BIOS to
+- **[05:38](https://www.youtube.com/watch?v=8cegyUsWF4o&t=338s)** disable that channel. I just don't know
+- **[05:40](https://www.youtube.com/watch?v=8cegyUsWF4o&t=340s)** where you'd go and find that. As I was
+- **[05:43](https://www.youtube.com/watch?v=8cegyUsWF4o&t=343s)** applying the UV solder mask, I found
+- **[05:46](https://www.youtube.com/watch?v=8cegyUsWF4o&t=346s)** three more pads that I wanted to
+- **[05:48](https://www.youtube.com/watch?v=8cegyUsWF4o&t=348s)** replace. So, went ahead and replaced
+- **[05:50](https://www.youtube.com/watch?v=8cegyUsWF4o&t=350s)** those. I know this seems like a lot of
+- **[05:53](https://www.youtube.com/watch?v=8cegyUsWF4o&t=353s)** work, but doing it once and never having
+- **[05:56](https://www.youtube.com/watch?v=8cegyUsWF4o&t=356s)** to do it again is definitely less work
+- **[06:00](https://www.youtube.com/watch?v=8cegyUsWF4o&t=360s)** than having to do it twice or three
+- **[06:02](https://www.youtube.com/watch?v=8cegyUsWF4o&t=362s)** times or whatever. All the pads are
+- **[06:05](https://www.youtube.com/watch?v=8cegyUsWF4o&t=365s)** repaired now. So, I'm going to go ahead
+- **[06:08](https://www.youtube.com/watch?v=8cegyUsWF4o&t=368s)** and apply flux everywhere. Protect the
+- **[06:10](https://www.youtube.com/watch?v=8cegyUsWF4o&t=370s)** electrolytic capacitors.
+- **[06:12](https://www.youtube.com/watch?v=8cegyUsWF4o&t=372s)** and put my chips down.
+- **[06:16](https://www.youtube.com/watch?v=8cegyUsWF4o&t=376s)** Heating up the board a little so the
+- **[06:17](https://www.youtube.com/watch?v=8cegyUsWF4o&t=377s)** flux will spread easier. I also put flux
+- **[06:20](https://www.youtube.com/watch?v=8cegyUsWF4o&t=380s)** on the core itself to make sure
+- **[06:22](https://www.youtube.com/watch?v=8cegyUsWF4o&t=382s)** everything flows properly. I did have to
+- **[06:25](https://www.youtube.com/watch?v=8cegyUsWF4o&t=385s)** reflow this after. I don't think I used
+- **[06:28](https://www.youtube.com/watch?v=8cegyUsWF4o&t=388s)** enough heat the first time around.
+- **[06:30](https://www.youtube.com/watch?v=8cegyUsWF4o&t=390s)** Refflowing after you do the reball is
+- **[06:32](https://www.youtube.com/watch?v=8cegyUsWF4o&t=392s)** fine. One, because it's leaded solder,
+- **[06:36](https://www.youtube.com/watch?v=8cegyUsWF4o&t=396s)** and two, because you know why you're
+- **[06:38](https://www.youtube.com/watch?v=8cegyUsWF4o&t=398s)** doing it. You're not just taking shots
+- **[06:39](https://www.youtube.com/watch?v=8cegyUsWF4o&t=399s)** in the dark.
+- **[06:41](https://www.youtube.com/watch?v=8cegyUsWF4o&t=401s)** I'm soldering on these memory chips
+- **[06:43](https://www.youtube.com/watch?v=8cegyUsWF4o&t=403s)** first and tapping them with the dental
+- **[06:45](https://www.youtube.com/watch?v=8cegyUsWF4o&t=405s)** pick. Making sure they're soldered
+- **[06:47](https://www.youtube.com/watch?v=8cegyUsWF4o&t=407s)** properly. Then I'm using the big nozzle
+- **[06:49](https://www.youtube.com/watch?v=8cegyUsWF4o&t=409s)** for the core. Tapping it every once in a
+- **[06:52](https://www.youtube.com/watch?v=8cegyUsWF4o&t=412s)** while. Waiting for it to bounce back.
+- **[06:56](https://www.youtube.com/watch?v=8cegyUsWF4o&t=416s)** Going to zoom in here so you can see the
+- **[06:58](https://www.youtube.com/watch?v=8cegyUsWF4o&t=418s)** core. It's molten. Now it's moving.
+- **[07:02](https://www.youtube.com/watch?v=8cegyUsWF4o&t=422s)** Take some measurements after the rebol.
+- **[07:04](https://www.youtube.com/watch?v=8cegyUsWF4o&t=424s)** Make sure everything's looking good so
+- **[07:06](https://www.youtube.com/watch?v=8cegyUsWF4o&t=426s)** it's safe to power. Mainly looking at
+- **[07:08](https://www.youtube.com/watch?v=8cegyUsWF4o&t=428s)** 1.8 8 volt memory in PEX. Making sure
+- **[07:11](https://www.youtube.com/watch?v=8cegyUsWF4o&t=431s)** nothing's shorted, which it's not. I
+- **[07:13](https://www.youtube.com/watch?v=8cegyUsWF4o&t=433s)** already made sure that it posted off
+- **[07:15](https://www.youtube.com/watch?v=8cegyUsWF4o&t=435s)** camera. So now I'm going to try and get
+- **[07:17](https://www.youtube.com/watch?v=8cegyUsWF4o&t=437s)** all the flux out of under the core. I'm
+- **[07:20](https://www.youtube.com/watch?v=8cegyUsWF4o&t=440s)** using alcohol and one of those handheld
+- **[07:22](https://www.youtube.com/watch?v=8cegyUsWF4o&t=442s)** air dusters to blow out all the flux
+- **[07:24](https://www.youtube.com/watch?v=8cegyUsWF4o&t=444s)** from under the core and the memory
+- **[07:26](https://www.youtube.com/watch?v=8cegyUsWF4o&t=446s)** chips. Also, flooding the core with
+- **[07:28](https://www.youtube.com/watch?v=8cegyUsWF4o&t=448s)** alcohol and then using a Q-tip on the
+- **[07:31](https://www.youtube.com/watch?v=8cegyUsWF4o&t=451s)** corners to wick it out also works well.
+- **[07:33](https://www.youtube.com/watch?v=8cegyUsWF4o&t=453s)** This card didn't have any thermal pads
+- **[07:35](https://www.youtube.com/watch?v=8cegyUsWF4o&t=455s)** on the back contacting the back plate.
+- **[07:38](https://www.youtube.com/watch?v=8cegyUsWF4o&t=458s)** So, I reused the original ones, folded
+- **[07:40](https://www.youtube.com/watch?v=8cegyUsWF4o&t=460s)** them in half, so the back plate will be
+- **[07:43](https://www.youtube.com/watch?v=8cegyUsWF4o&t=463s)** actually working instead of trapping
+- **[07:44](https://www.youtube.com/watch?v=8cegyUsWF4o&t=464s)** heat against the back of the card. Once
+- **[07:47](https://www.youtube.com/watch?v=8cegyUsWF4o&t=467s)** again, RIP EVGA. Going ahead test this
+- **[07:51](https://www.youtube.com/watch?v=8cegyUsWF4o&t=471s)** in the computer.
+- **[07:53](https://www.youtube.com/watch?v=8cegyUsWF4o&t=473s)** Ran Super Position. It didn't get
+- **[07:55](https://www.youtube.com/watch?v=8cegyUsWF4o&t=475s)** recorded, but there's the score. Running
+- **[07:57](https://www.youtube.com/watch?v=8cegyUsWF4o&t=477s)** Blacksmith Wukong. These are my settings
+- **[08:00](https://www.youtube.com/watch?v=8cegyUsWF4o&t=480s)** using low RT. and then the very high
+- **[08:04](https://www.youtube.com/watch?v=8cegyUsWF4o&t=484s)** preset. Keep in mind I'm using a seventh
+- **[08:06](https://www.youtube.com/watch?v=8cegyUsWF4o&t=486s)** gen i7, so all these scores and FPS
+- **[08:10](https://www.youtube.com/watch?v=8cegyUsWF4o&t=490s)** numbers are going to be a little bit
+- **[08:11](https://www.youtube.com/watch?v=8cegyUsWF4o&t=491s)** lower than what they would on a modern
+- **[08:13](https://www.youtube.com/watch?v=8cegyUsWF4o&t=493s)** computer with a modern CPU. All the
+- **[08:16](https://www.youtube.com/watch?v=8cegyUsWF4o&t=496s)** sensors seem to be reading correctly.
+- **[08:18](https://www.youtube.com/watch?v=8cegyUsWF4o&t=498s)** Our temperatures are looking really
+- **[08:20](https://www.youtube.com/watch?v=8cegyUsWF4o&t=500s)** good, and it's performing as expected. I
+- **[08:23](https://www.youtube.com/watch?v=8cegyUsWF4o&t=503s)** think it's safe to say that this is a
+- **[08:24](https://www.youtube.com/watch?v=8cegyUsWF4o&t=504s)** successful repair. I'll leave links in
+- **[08:27](https://www.youtube.com/watch?v=8cegyUsWF4o&t=507s)** the description for all the tools and
+- **[08:28](https://www.youtube.com/watch?v=8cegyUsWF4o&t=508s)** materials I use to do this repair. I'll
+- **[08:31](https://www.youtube.com/watch?v=8cegyUsWF4o&t=511s)** let this benchmark run a little more and
+- **[08:34](https://www.youtube.com/watch?v=8cegyUsWF4o&t=514s)** I'll see you in the next one.

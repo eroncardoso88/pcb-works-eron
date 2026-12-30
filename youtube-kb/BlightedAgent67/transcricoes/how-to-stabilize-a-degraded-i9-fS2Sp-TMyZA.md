@@ -1,0 +1,151 @@
+# How to Stabilize a Degraded i9
+
+- **Canal:** BlightedAgent67
+- **URL:** https://www.youtube.com/watch?v=fS2Sp-TMyZA
+
+---
+
+- **[00:00](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=0s)** Quero fazer um vídeo rápido sobre a
+- **[00:03](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=3s)** degradação do erro do Intel i9 Raptor
+- **[00:06](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=6s)** Lake aqui. Tenho a CPU com defeito nas
+- **[00:09](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=9s)** configurações de estoque.
+- **[00:11](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=11s)** Queria mostrar a vocês como consegui
+- **[00:13](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=13s)** estabilizá-la.
+- **[00:15](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=15s)** E como podem ver, travei em 5,4 GHz nos
+- **[00:18](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=18s)** núcleos P e apresentou erro após cerca
+- **[00:22](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=22s)** de 40 minutos no OCCT.
+- **[00:26](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=26s)** E vocês podem ver os VIDs do núcleo E, o
+- **[00:29](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=29s)** mesmo com os núcleos P. Está em 1,45 V.
+- **[00:31](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=31s)** É um pouco alto para o meu gosto.
+- **[00:36](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=36s)** Então, provavelmente terei que diminuí-
+- **[00:37](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=37s)** lo um pouco mais ou definir um
+- **[00:39](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=39s)** deslocamento maior.
+- **[00:42](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=42s)** Então, o que farei na BIOS agora é
+- **[00:45](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=45s)** diminuir a frequência para que não
+- **[00:47](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=47s)** usemos tanta voltagem, o que nos dará um
+- **[00:49](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=49s)** pouco mais de margem térmica.
+- **[00:53](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=53s)** E então definirei um pequeno
+- **[00:55](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=55s)** deslocamento de voltagem, deslocamento
+- **[00:57](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=57s)** positivo para um pouco mais de
+- **[00:58](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=58s)** estabilidade.
+- **[01:01](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=61s)** Então, vou descer e definir a proporção
+- **[01:03](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=63s)** de todos os núcleos para 5,2. Em seguida
+- **[01:06](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=66s)** , sincronizarei os núcleos E também.
+- **[01:08](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=68s)** Vou para o multiplicador ou razão de 4,2
+- **[01:11](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=71s)** ou 42. Então vou adicionar uma ligeira
+- **[01:14](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=74s)** sobretensão.
+- **[01:16](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=76s)** Portanto, um desvio de tensão positivo
+- **[01:20](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=80s)** de apenas 0,005 V ou 5 mV.
+- **[01:24](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=84s)** Isso deve fornecer um pouco mais de
+- **[01:26](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=86s)** estabilidade porque a CPU provavelmente
+- **[01:28](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=88s)** está um pouco degradada.
+- **[01:32](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=92s)** E dependendo de quão degradada está sua
+- **[01:34](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=94s)** CPU, você pode precisar continuar
+- **[01:36](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=96s)** aumentando isso e eu recomendo 5 mV por
+- **[01:38](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=98s)** vez.
+- **[01:39](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=99s)** Então comece com 5, depois vá para 10 e
+- **[01:42](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=102s)** depois para 15 até estabilizar.
+- **[01:45](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=105s)** Obviamente, se você puder fazer o RMA,
+- **[01:47](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=107s)** apenas faça o RMA e depois compre um
+- **[01:49](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=109s)** novo.
+- **[01:51](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=111s)** Mas este parece bom e 5,2 GHz com o leve
+- **[01:58](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=118s)** aspecto estável.
+- **[02:02](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=122s)** Executei isso por uma hora e passou.
+- **[02:05](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=125s)** Também estamos em 1,3 V, o que eu acho
+- **[02:07](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=127s)** muito mais seguro do que 1,45.
+- **[02:10](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=130s)** Não acho que 1,45 vá degradar a CPU, mas
+- **[02:13](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=133s)** apenas ter uma voltagem um pouco menor.
+- **[02:17](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=137s)** Estamos economizando algo em torno de
+- **[02:19](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=139s)** 100 ou 200 MHz. Não é muito.
+- **[02:21](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=141s)** Como isso passou, vou tentar aumentar
+- **[02:25](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=145s)** para 5,3 ou 53 na taxa P-core e 43 na
+- **[02:29](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=149s)** taxa E-core.
+- **[02:31](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=151s)** Ainda vou manter nosso deslocamento
+- **[02:33](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=153s)** positivo de 5 mV e vou executar o teste
+- **[02:35](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=155s)** novamente.
+- **[02:38](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=158s)** Então agora estamos em algo em torno de
+- **[02:42](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=162s)** 1,35 V. Então estamos perdendo 100 MHz
+- **[02:45](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=165s)** em comparação com 5,4 e também estamos
+- **[02:49](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=169s)** economizando 100 mV em nossa voltagem, o
+- **[02:52](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=172s)** que parece ser um ponto ideal com 5,3
+- **[02:55](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=175s)** GHz.
+- **[02:57](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=177s)** Novamente, isso não é um conserto para a
+- **[03:01](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=181s)** CPU. Uma vez que ela se degrada, ela se
+- **[03:03](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=183s)** degrada. Você não vai se recuperar disso
+- **[03:04](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=184s)** .
+- **[03:05](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=185s)** Mas isso não vai se degradar mais do que
+- **[03:08](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=188s)** já está.
+- **[03:10](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=190s)** Então, se você estiver em uma situação
+- **[03:12](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=192s)** em que não pode fazer a RMA do seu i9,
+- **[03:14](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=194s)** esta é uma boa solução paliativa para
+- **[03:16](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=196s)** você, e deve durar muito tempo,
+- **[03:18](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=198s)** assumindo que suas temperaturas estejam
+- **[03:20](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=200s)** todas sob controle, e não esteja
+- **[03:22](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=202s)** operando a 90 ° C ou 100 ° C o tempo
+- **[03:24](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=204s)** todo.
+- **[03:25](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=205s)** Eu meio que gosto dessas CPUs i 9-14900
+- **[03:28](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=208s)** K e 13900K agora, só porque todo mundo
+- **[03:31](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=211s)** acha que elas são lixo e estão
+- **[03:34](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=214s)** basicamente as dando de graça.
+- **[03:37](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=217s)** Comprei duas por cerca de US $ 200 cada
+- **[03:39](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=219s)** , e há placas-mãe que suportam DDR4 para
+- **[03:42](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=222s)** elas também.
+- **[03:44](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=224s)** Então você provavelmente pode obter uma
+- **[03:47](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=227s)** construção econômica bem legal com um i9
+- **[03:49](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=229s)** ou i7 barato com um pouco de DDR4.
+- **[03:52](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=232s)** Claro, essas placas são caras agora.
+- **[03:55](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=235s)** Mas se você já tem a memória, pode ir em
+- **[03:58](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=238s)** frente. Mesmo com a atualização do BIOS
+- **[04:00](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=240s)** , ainda é muita voltagem para a CPU. Ela
+- **[04:02](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=242s)** ainda vai se degradar, talvez não tão
+- **[04:04](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=244s)** rápido. Se estiver preocupado com isso,
+- **[04:07](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=247s)** basta bloquear os núcleos em uma
+- **[04:09](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=249s)** determinada frequência e executar o OCCT
+- **[04:11](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=251s)** ou outro teste de estresse da CPU e
+- **[04:14](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=254s)** certificar-se de que consegue compilar
+- **[04:16](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=256s)** shaders com sua CPU nos jogos que joga,
+- **[04:18](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=258s)** e pronto. Nas placas-mãe ASUS, elas
+- **[04:21](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=261s)** informam qual é a curva de frequência VF
+- **[04:24](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=264s)** .
+- **[04:25](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=265s)** Elas informam qual é a voltagem
+- **[04:26](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=266s)** necessária para obter uma determinada
+- **[04:28](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=268s)** frequência.
+- **[04:29](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=269s)** Isso ocorreu na minha 13900KS.
+- **[04:33](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=273s)** Como você pode ver, a 1,35 V, está
+- **[04:36](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=276s)** dizendo 5,8 GHz ou 5800 MHz.
+- **[04:41](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=281s)** Então, a 1,35 V nesta CPU, eu estava
+- **[04:43](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=283s)** obtendo apenas 5,3.
+- **[04:45](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=285s)** Essa é apenas a variação dos chips
+- **[04:48](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=288s)** individuais.
+- **[04:49](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=289s)** E se estiver degradado, você precisará
+- **[04:51](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=291s)** de uma voltagem maior para atingir uma
+- **[04:53](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=293s)** determinada frequência.
+- **[04:55](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=295s)** Só mais uma coisa para se ter em mente:
+- **[04:58](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=298s)** esses chips estão por todo o lugar. Você
+- **[05:00](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=300s)** pode obter um bin muito bom ou um bin
+- **[05:02](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=302s)** muito ruim. Eu não compraria um desses
+- **[05:05](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=305s)** por mais de 250 dólares usados.
+- **[05:08](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=308s)** Eu também não compraria um 14900KS usado
+- **[05:10](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=310s)** só porque eles têm tolerâncias de
+- **[05:12](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=312s)** voltagem muito altas.
+- **[05:14](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=314s)** Pelo que vi, eles não são tão agrupados
+- **[05:16](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=316s)** quanto o 13900KS.
+- **[05:18](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=318s)** Portanto, um compartimento pior com
+- **[05:20](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=320s)** voltagem mais alta só vai se degradar
+- **[05:22](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=322s)** mais rápido. O caminho para ajustes e
+- **[05:25](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=325s)** otimizações do i9 é infinito.
+- **[05:28](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=328s)** Só queria mostrar uma solução rápida
+- **[05:30](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=330s)** bloqueando todos os núcleos e
+- **[05:32](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=332s)** adicionando um pequeno deslocamento.
+- **[05:34](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=334s)** E se sua CPU estiver muito degradada,
+- **[05:36](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=336s)** continue adicionando o deslocamento até
+- **[05:38](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=338s)** que esteja estável.
+- **[05:39](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=339s)** Pode ser necessário diminuir muito mais
+- **[05:41](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=341s)** a frequência, dependendo da sua CPU.
+- **[05:44](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=344s)** E no final do dia, apenas faça um RMA se
+- **[05:47](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=347s)** puder. Esta é uma solução paliativa. Uma
+- **[05:50](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=350s)** vez degradado, está degradado. Não há
+- **[05:52](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=352s)** como voltar atrás.
+- **[05:54](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=354s)** Mas, de qualquer forma, espero que
+- **[05:56](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=356s)** algumas pessoas tenham achado isso útil
+- **[05:58](https://www.youtube.com/watch?v=fS2Sp-TMyZA&t=358s)** e nos vemos no próximo.

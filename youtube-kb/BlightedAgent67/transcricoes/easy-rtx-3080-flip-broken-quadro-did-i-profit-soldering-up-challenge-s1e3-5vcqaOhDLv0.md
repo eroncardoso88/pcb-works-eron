@@ -1,0 +1,403 @@
+# Easy RTX 3080 Flip + Broken Quadro: Did I Profit? — Soldering Up Challenge S1E3
+
+- **Canal:** BlightedAgent67
+- **URL:** https://www.youtube.com/watch?v=5vcqaOhDLv0
+
+---
+
+- **[00:00](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=0s)** Starting off episode 3, I bought this
+- **[00:02](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=2s)** 3080 Ventus off of eBay for $141.
+- **[00:07](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=7s)** So, leaving us with 158
+- **[00:10](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=10s)** in cash.
+- **[00:11](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=11s)** Taking measurements right away, all
+- **[00:14](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=14s)** three 12-V rails are good.
+- **[00:16](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=16s)** 3.3
+- **[00:18](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=18s)** is good.
+- **[00:20](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=20s)** 5-V. Basically, for these power rails,
+- **[00:23](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=23s)** I'm just looking for a short.
+- **[00:25](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=25s)** 1.8 should be around 1K, 1K or higher.
+- **[00:29](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=29s)** Memory should be like 50.
+- **[00:31](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=31s)** Yeah, 50 and climbing. PECs should be 5
+- **[00:35](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=35s)** to 10 ohms.
+- **[00:37](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=37s)** Even I've seen like three is fine. And
+- **[00:40](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=40s)** then, MSVDD and NVVDD or your Vcore,
+- **[00:45](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=45s)** it's just going to be zero. You need a
+- **[00:47](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=47s)** milliohm meter to properly measure it.
+- **[00:50](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=50s)** It should be
+- **[00:51](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=51s)** like below 1 ohm, like 0.1 something or
+- **[00:55](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=55s)** 0.0 something.
+- **[00:57](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=57s)** Now, I'm powering it up cuz everything
+- **[00:59](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=59s)** looked good. We have PECs.
+- **[01:03](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=63s)** We have memory.
+- **[01:06](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=66s)** We have, surely, NVVDD
+- **[01:10](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=70s)** and MSVDD. We're going backwards on the
+- **[01:13](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=73s)** power sequence, so the fact that we have
+- **[01:15](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=75s)** PECs means that we should have all of
+- **[01:17](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=77s)** our other voltages.
+- **[01:19](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=79s)** But,
+- **[01:20](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=80s)** 1.8, 5-V is the first one to come up.
+- **[01:23](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=83s)** So, usually you can just check PECs and
+- **[01:25](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=85s)** then check with a thermal camera real
+- **[01:27](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=87s)** quick
+- **[01:28](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=88s)** to make sure you have everything heating
+- **[01:30](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=90s)** up evenly, which we do.
+- **[01:33](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=93s)** I went ahead and test booted this off
+- **[01:34](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=94s)** camera just to see if it would post,
+- **[01:37](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=97s)** which it did, surprisingly. So, I'm
+- **[01:40](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=100s)** going to just clean this up, put some
+- **[01:42](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=102s)** paste on, and new pads, and see if it's
+- **[01:45](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=105s)** going to crash.
+- **[01:47](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=107s)** If not, maybe this just needed a heat
+- **[01:50](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=110s)** sink. So,
+- **[01:51](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=111s)** that could be just an easy repair
+- **[01:53](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=113s)** starting off episode 3.
+- **[01:56](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=116s)** Now, we're in Windows. Drivers installed
+- **[01:58](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=118s)** already.
+- **[01:59](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=119s)** Want to make sure we're seeing by 16 in
+- **[02:01](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=121s)** GPU-Z. Make sure there's no issues with
+- **[02:04](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=124s)** the PCIE lanes. The new hardware info
+- **[02:06](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=126s)** lets you see the memory temperatures for
+- **[02:08](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=128s)** each chip, which is really helpful when
+- **[02:10](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=130s)** you're redoing the thermal pads. I know
+- **[02:12](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=132s)** GDDR6X and GDDR7 have this for Nvidia,
+- **[02:17](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=137s)** and I believe 7000 and 9000 series for
+- **[02:20](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=140s)** AMD have this as well.
+- **[02:22](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=142s)** But, I don't think the GDDR6 cards for
+- **[02:25](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=145s)** Nvidia have this, at least on the 30
+- **[02:27](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=147s)** series.
+- **[02:29](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=149s)** Maybe the 50 series has this for the
+- **[02:31](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=151s)** 5060, but I don't know.
+- **[02:34](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=154s)** Superposition went fine.
+- **[02:37](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=157s)** Running FurMark in the Vulcan mem test,
+- **[02:39](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=159s)** making sure everything's all right.
+- **[02:42](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=162s)** I had the extra cooler on hand.
+- **[02:44](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=164s)** If I didn't, I would have had to buy
+- **[02:46](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=166s)** one. I think the 3090 cooler works as
+- **[02:49](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=169s)** well. It's the same PCB.
+- **[02:51](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=171s)** So, just lucked out having the cooler
+- **[02:53](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=173s)** this time.
+- **[02:55](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=175s)** But, maybe next season I'll do like a
+- **[02:57](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=177s)** hardcore mode where
+- **[02:59](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=179s)** everything,
+- **[03:01](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=181s)** even if I have it already, will have to
+- **[03:03](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=183s)** be factored into the price.
+- **[03:05](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=185s)** So, we're on we're on peaceful mode
+- **[03:07](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=187s)** right now. Blacksmith Wukong seems to be
+- **[03:09](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=189s)** performing as expected. Did a lot more
+- **[03:12](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=192s)** testing off camera, including a few heat
+- **[03:14](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=194s)** cycles.
+- **[03:15](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=195s)** So, everything checked out. Sold it on
+- **[03:17](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=197s)** Facebook Marketplace for $350, leaving
+- **[03:20](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=200s)** us with $500 to buy our next card, which
+- **[03:23](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=203s)** I have already. So, let's get on with
+- **[03:25](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=205s)** that repair.
+- **[03:26](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=206s)** I got this RTX Quadro 6000. This is a 24
+- **[03:30](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=210s)** GB model. I bought this on Facebook
+- **[03:32](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=212s)** Marketplace for $456,
+- **[03:35](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=215s)** including tax and shipping.
+- **[03:37](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=217s)** So, let's take some resistance
+- **[03:39](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=219s)** measurements and see what's wrong with
+- **[03:41](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=221s)** this. In the listing, it showed a bunch
+- **[03:44](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=224s)** of knocked-off components, cuz they
+- **[03:45](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=225s)** didn't put a backplate on these for some
+- **[03:47](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=227s)** reason. So, I'm hoping that's all that's
+- **[03:49](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=229s)** wrong with this one. There's no board
+- **[03:51](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=231s)** view for this exact card, but it's close
+- **[03:53](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=233s)** enough to a 2080 Ti that we can
+- **[03:55](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=235s)** reference a 2080 Ti schematic to figure
+- **[03:58](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=238s)** out what these components are.
+- **[04:00](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=240s)** Just scanning the board here looking for
+- **[04:02](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=242s)** damage. There's our PWM controller and
+- **[04:05](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=245s)** some resistors knocked off and chipped.
+- **[04:08](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=248s)** Bunch of stuff is chipped. There's a
+- **[04:10](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=250s)** resistor there.
+- **[04:13](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=253s)** Got a cracked coil there. If stuff has
+- **[04:16](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=256s)** small chips on it or nicks, you don't
+- **[04:19](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=259s)** really need to replace it unless it's
+- **[04:21](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=261s)** blown or reading improperly. Like this
+- **[04:23](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=263s)** diode definitely needs to be replaced.
+- **[04:26](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=266s)** It's just completely gone.
+- **[04:28](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=268s)** Some of the pads are not populated and
+- **[04:31](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=271s)** still chipped. So, you got to make sure
+- **[04:32](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=272s)** that there was nothing there to begin
+- **[04:34](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=274s)** with. I'm checking the legs of the
+- **[04:36](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=276s)** transistors and diodes to make sure that
+- **[04:38](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=278s)** they're actually soldered to the board
+- **[04:40](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=280s)** and not broken off the chip themselves.
+- **[04:43](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=283s)** Looking for more stuff, more damage.
+- **[04:47](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=287s)** Seems to be resistor knocked off there.
+- **[04:52](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=292s)** Checking the pins. There's little
+- **[04:54](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=294s)** scratches on them, but that should be
+- **[04:56](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=296s)** all right. Got some knocked off
+- **[04:58](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=298s)** capacitors behind the memory chips.
+- **[05:00](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=300s)** If you have a knocked off resistor
+- **[05:02](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=302s)** behind the memory chips, that can
+- **[05:03](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=303s)** sometimes lead to memory errors. So, you
+- **[05:06](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=306s)** got to check those resistors first
+- **[05:08](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=308s)** before getting after the chip,
+- **[05:10](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=310s)** reballing, or replacing the chips.
+- **[05:13](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=313s)** I've reballed cores because of knocked
+- **[05:15](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=315s)** off or blown resistors on the memory
+- **[05:18](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=318s)** chips. So,
+- **[05:19](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=319s)** definitely definitely good thing to
+- **[05:21](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=321s)** check before going into the reball.
+- **[05:24](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=324s)** Go with the full disassembly here. 1,000
+- **[05:27](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=327s)** screws. Make sure you don't miss any of
+- **[05:29](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=329s)** those. Looks like this has never been
+- **[05:30](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=330s)** taken apart before, which is a really
+- **[05:32](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=332s)** good sign. Nobody's messing around on
+- **[05:34](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=334s)** this side of the board yet.
+- **[05:36](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=336s)** This actually the same core as a 2080
+- **[05:39](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=339s)** Ti.
+- **[05:40](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=340s)** It's just more complete. Has more the
+- **[05:43](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=343s)** cores available.
+- **[05:45](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=345s)** And doesn't have a disabled chip like
+- **[05:46](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=346s)** the 2080 Ti.
+- **[05:48](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=348s)** We have 12 chips here. 2080 Ti uses 11.
+- **[05:51](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=351s)** Going to inspect the core under the
+- **[05:53](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=353s)** microscope, make sure there's no cracks
+- **[05:55](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=355s)** or chips.
+- **[05:57](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=357s)** Really don't want any cracked corners on
+- **[05:59](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=359s)** the die.
+- **[06:00](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=360s)** It's just lint from the Q-tip.
+- **[06:05](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=365s)** Make sure there's no scratches. Looks
+- **[06:07](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=367s)** like it's just leftover. Might be a
+- **[06:08](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=368s)** little chip right there.
+- **[06:11](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=371s)** That should be okay. Looks good. So, I'm
+- **[06:14](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=374s)** going to go ahead and take some more
+- **[06:15](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=375s)** resistance measurements so I know what
+- **[06:16](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=376s)** I'm measuring.
+- **[06:18](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=378s)** This is 12 V and 5 V down in this
+- **[06:21](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=381s)** corner. All these inductors. Just
+- **[06:24](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=384s)** checking for shorts.
+- **[06:26](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=386s)** Everything looks fine.
+- **[06:30](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=390s)** Measure memory. This is important. 13
+- **[06:32](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=392s)** ohms, that's fine. We have Samsung.
+- **[06:35](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=395s)** If we had Micron, PAX is good. Micron
+- **[06:37](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=397s)** should be around 60.
+- **[06:40](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=400s)** Same with Hynix.
+- **[06:43](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=403s)** Everything is looking good.
+- **[06:46](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=406s)** Going to use some standoffs so I can
+- **[06:48](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=408s)** flip over the board and it's flat.
+- **[06:50](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=410s)** Going to go ahead and replace the PWM
+- **[06:53](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=413s)** controller. I have a 2080 Ti donor board
+- **[06:55](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=415s)** here.
+- **[06:57](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=417s)** Same same layout, same controller.
+- **[07:01](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=421s)** So, I'm going to grab it off of this
+- **[07:02](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=422s)** board.
+- **[07:03](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=423s)** If you never worked on a GPU board
+- **[07:05](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=425s)** before, they're really good at
+- **[07:07](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=427s)** dissipating all the heat you're putting
+- **[07:09](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=429s)** in.
+- **[07:10](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=430s)** So, these videos are cut and sped up.
+- **[07:14](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=434s)** So, this takes a little while,
+- **[07:16](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=436s)** especially if the board isn't preheated.
+- **[07:19](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=439s)** So, this isn't like a blast it with a
+- **[07:22](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=442s)** thousand degrees and
+- **[07:24](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=444s)** rip off the chip. You got to
+- **[07:26](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=446s)** take it slow. You're not trying to burn
+- **[07:28](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=448s)** your chips as you're taking them off. I
+- **[07:30](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=450s)** need these two resistors. I'm going to
+- **[07:32](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=452s)** replace that one that was partially
+- **[07:33](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=453s)** knocked off cuz I don't trust it.
+- **[07:36](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=456s)** But, we're going to go back to the
+- **[07:37](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=457s)** Quadro board and I'm going to replace
+- **[07:39](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=459s)** this diode first.
+- **[07:43](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=463s)** I have to find it again. So, there's one
+- **[07:46](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=466s)** of the legs is still on the board, so I
+- **[07:48](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=468s)** need to knock that off with the
+- **[07:49](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=469s)** soldering iron, and I'm putting some new
+- **[07:51](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=471s)** leaded solder on the pads, so it's going
+- **[07:54](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=474s)** to solder down easier at a lower
+- **[07:56](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=476s)** temperature.
+- **[07:59](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=479s)** Using hot air and the soldering iron
+- **[08:01](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=481s)** just to make sure it flows in place.
+- **[08:05](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=485s)** And that's pretty good. It's a little
+- **[08:07](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=487s)** crooked, but should work. Even though
+- **[08:09](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=489s)** the corner is completely gone off of
+- **[08:11](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=491s)** this, it might still be working,
+- **[08:14](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=494s)** but I have the donor board, so
+- **[08:17](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=497s)** may as well not risk it. Just replacing
+- **[08:20](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=500s)** it's fine.
+- **[08:21](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=501s)** If I'm in hardcore mode, we might see
+- **[08:23](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=503s)** some more dodgy repairs, see what I can
+- **[08:25](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=505s)** get away with.
+- **[08:27](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=507s)** But,
+- **[08:28](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=508s)** yeah, we're going to we're going to
+- **[08:30](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=510s)** replace this. If this was my card and I
+- **[08:32](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=512s)** was using it,
+- **[08:34](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=514s)** I would probably try and see if that
+- **[08:35](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=515s)** chip works.
+- **[08:37](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=517s)** But, if I'm going to be selling this,
+- **[08:39](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=519s)** it's probably best to replace it. Put
+- **[08:41](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=521s)** way too much solder on that ground pad,
+- **[08:43](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=523s)** so I'm going to use some hot air and a
+- **[08:44](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=524s)** solder wick to get rid of it.
+- **[08:47](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=527s)** I want to iron all the pins with leaded
+- **[08:48](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=528s)** solder.
+- **[08:50](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=530s)** Make sure there's enough solder on the
+- **[08:51](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=531s)** board. Probably going to have to iron
+- **[08:53](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=533s)** out the edges after to make sure
+- **[08:55](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=535s)** everything's connected properly. Since
+- **[08:57](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=537s)** the board's already hot and we're using
+- **[08:59](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=539s)** leaded solder,
+- **[09:01](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=541s)** it goes down a little easier.
+- **[09:03](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=543s)** Pushing down with the tweezers, make
+- **[09:05](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=545s)** sure it's flat onto the board.
+- **[09:09](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=549s)** And then this soldering tip was a little
+- **[09:11](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=551s)** too big. I couldn't get in there.
+- **[09:13](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=553s)** So, cleaning off the flux, reapplying,
+- **[09:15](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=555s)** and then switching to a smaller
+- **[09:17](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=557s)** soldering tip. Make sure to iron out all
+- **[09:19](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=559s)** those edges.
+- **[09:21](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=561s)** And it's looking good. Chip's on there
+- **[09:23](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=563s)** nice and square.
+- **[09:25](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=565s)** Going to go ahead move on to these
+- **[09:26](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=566s)** resistors. Get them soldered into place.
+- **[09:29](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=569s)** I think these were zero ohm resistors. I
+- **[09:31](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=571s)** could have gotten away with just putting
+- **[09:33](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=573s)** a solder blob bridging those pads, but
+- **[09:36](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=576s)** we had the donor board, so
+- **[09:39](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=579s)** may as well
+- **[09:41](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=581s)** may as well replace them. No dodgy
+- **[09:42](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=582s)** repairs today.
+- **[09:46](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=586s)** Make sure there's flux. I want to see
+- **[09:47](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=587s)** the resistors kind of move, kind of
+- **[09:49](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=589s)** bounce back.
+- **[09:51](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=591s)** And I'm touching with the soldering
+- **[09:53](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=593s)** iron, making sure it's attached
+- **[09:54](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=594s)** underneath, just like that.
+- **[09:57](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=597s)** We need to replace this coil.
+- **[10:00](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=600s)** This thing is cracked.
+- **[10:01](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=601s)** It was still continuous, like the coil
+- **[10:04](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=604s)** itself
+- **[10:06](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=606s)** wasn't broken or blown, but
+- **[10:10](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=610s)** it's not a good look.
+- **[10:13](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=613s)** Get the new one in there.
+- **[10:17](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=617s)** Make sure we're not bridging to the
+- **[10:18](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=618s)** nearby components.
+- **[10:21](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=621s)** And then, I think we have one more
+- **[10:23](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=623s)** resistor to replace. You don't need to
+- **[10:25](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=625s)** replace the filtering capacitors to test
+- **[10:28](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=628s)** it.
+- **[10:29](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=629s)** You can do that after
+- **[10:32](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=632s)** cuz if the core is dead or there's other
+- **[10:34](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=634s)** issues
+- **[10:35](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=635s)** you want to figure those out first
+- **[10:37](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=637s)** before replacing filtering capacitors.
+- **[10:39](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=639s)** You can find out if it's a filtering
+- **[10:40](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=640s)** capacitor by measuring both sides of the
+- **[10:43](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=643s)** pad. If one of them's ground, there's a
+- **[10:45](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=645s)** really good chance that that's just a
+- **[10:47](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=647s)** filtering capacitor.
+- **[10:48](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=648s)** There are capacitors, like bootstrap
+- **[10:51](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=651s)** capacitors or on your feedback uh
+- **[10:54](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=654s)** circuit for PWM or buck converters
+- **[10:59](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=659s)** that are necessary
+- **[11:01](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=661s)** and can cause problems if they're not
+- **[11:03](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=663s)** replaced.
+- **[11:05](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=665s)** But, we just had a bunch of filtering
+- **[11:07](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=667s)** caps knocked off, so I'm going to go
+- **[11:09](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=669s)** ahead and power this up.
+- **[11:11](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=671s)** Check if we have all our voltages.
+- **[11:13](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=673s)** Got 12
+- **[11:14](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=674s)** 5 V.
+- **[11:16](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=676s)** I think these are all 12 V. That corner.
+- **[11:19](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=679s)** Doesn't matter.
+- **[11:21](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=681s)** We have 1.8 V.
+- **[11:24](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=684s)** We have core.
+- **[11:27](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=687s)** We have pecs.
+- **[11:29](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=689s)** And we have memory. All right. Looking
+- **[11:31](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=691s)** good. Since we did replace the PWM
+- **[11:33](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=693s)** controller.
+- **[11:34](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=694s)** I need to make sure all the phases are
+- **[11:36](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=696s)** operating properly. Everything lights up
+- **[11:39](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=699s)** evenly, which is good. I'm going to go
+- **[11:41](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=701s)** ahead and check each phase with an
+- **[11:42](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=702s)** oscilloscope.
+- **[11:44](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=704s)** Make sure everything looks good.
+- **[11:46](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=706s)** See the same waveform on all of them.
+- **[11:48](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=708s)** The memory one's going to be a little
+- **[11:50](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=710s)** wider cuz it's a higher voltage.
+- **[11:53](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=713s)** But, so far, so good.
+- **[11:56](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=716s)** Looks good. Now, I'm going to test boot
+- **[11:58](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=718s)** this card from the PC.
+- **[12:01](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=721s)** Looks like we are detected, but the
+- **[12:03](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=723s)** drivers aren't installed. I don't have
+- **[12:05](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=725s)** the studio drivers on my test bench yet,
+- **[12:07](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=727s)** so I'm going to need to install those.
+- **[12:09](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=729s)** Now is a good time to replace all these
+- **[12:11](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=731s)** filtering capacitors.
+- **[12:13](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=733s)** I don't know how much these really
+- **[12:15](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=735s)** matter.
+- **[12:16](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=736s)** You probably leave them and it's fine,
+- **[12:17](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=737s)** but
+- **[12:18](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=738s)** they were put there for a reason, I
+- **[12:20](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=740s)** guess. So, going to take them off the
+- **[12:22](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=742s)** donor board
+- **[12:23](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=743s)** using leaded solder and hot air to
+- **[12:25](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=745s)** desolder them.
+- **[12:27](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=747s)** And then prep the pads with leaded
+- **[12:28](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=748s)** solder.
+- **[12:30](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=750s)** Get these on the board. These are really
+- **[12:32](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=752s)** hard to solder down cuz you're soldering
+- **[12:34](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=754s)** onto the ground and the core rails,
+- **[12:36](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=756s)** which have a bunch of heat capacity cuz
+- **[12:38](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=758s)** they're so wide.
+- **[12:40](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=760s)** Going to go ahead and clean everything
+- **[12:42](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=762s)** up here. That paste is really dried on
+- **[12:44](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=764s)** there.
+- **[12:45](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=765s)** Apply some new paste. Thermal pads
+- **[12:48](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=768s)** should be good.
+- **[12:51](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=771s)** Screw in our 1,000 screws and run full
+- **[12:54](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=774s)** tests.
+- **[12:56](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=776s)** So, we're looking good already. It was
+- **[12:57](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=777s)** just a bunch of knocked off components.
+- **[12:59](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=779s)** Luckily, I was able to use the 2080 Ti
+- **[13:03](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=783s)** uh board view and donor board
+- **[13:05](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=785s)** to replace everything.
+- **[13:07](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=787s)** Thought I got a sticker on there. I
+- **[13:09](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=789s)** guess not.
+- **[13:10](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=790s)** Getting the capture out of my
+- **[13:12](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=792s)** motherboard because this card only has
+- **[13:14](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=794s)** display ports and my capture card's only
+- **[13:16](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=796s)** HDMI.
+- **[13:18](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=798s)** I can get a splitter later.
+- **[13:20](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=800s)** But, we are looking good so far. We're
+- **[13:22](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=802s)** by 16. Sensors are looking good. Going
+- **[13:25](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=805s)** to go run Superposition.
+- **[13:30](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=810s)** We are looking good. No crashes.
+- **[13:33](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=813s)** No artifacts. Got our score.
+- **[13:38](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=818s)** Going to go ahead and run some FurMark
+- **[13:41](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=821s)** with the MemTest Vulcan. Make sure all
+- **[13:43](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=823s)** our memory is okay.
+- **[13:45](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=825s)** Don't really need to run mats or mods
+- **[13:47](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=827s)** here.
+- **[13:48](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=828s)** If it posts and drivers load with no
+- **[13:50](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=830s)** artifacts, then the memory should be
+- **[13:53](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=833s)** okay.
+- **[13:55](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=835s)** And this MemTest is just confirming
+- **[13:57](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=837s)** that. Everything checked out, so I went
+- **[13:59](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=839s)** to list this on Facebook Marketplace for
+- **[14:02](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=842s)** $800.
+- **[14:04](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=844s)** And someone wanted to trade, and he
+- **[14:06](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=846s)** happened to have a server board
+- **[14:08](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=848s)** with a Threadripper 3970X
+- **[14:11](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=851s)** and 128 GB of Trident Royal.
+- **[14:16](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=856s)** So, of course, I had to trade for that.
+- **[14:18](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=858s)** But, this is around like $2,000, so I
+- **[14:21](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=861s)** threw in another 3090. So, it would be a
+- **[14:24](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=864s)** fair trade. We tested both the board and
+- **[14:27](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=867s)** the graphics cards in person to make
+- **[14:29](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=869s)** sure everything was working properly. I
+- **[14:31](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=871s)** have big plans for this TRX board.
+- **[14:34](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=874s)** I'm going to put four 48 GB 4090s in
+- **[14:37](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=877s)** here. So, stay tuned for that one.
+- **[14:39](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=879s)** Total's now at $852.
+- **[14:42](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=882s)** So, I'm going to be targeting a 4070 Ti
+- **[14:44](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=884s)** or a 3090 for our next repair. I am
+- **[14:47](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=887s)** monetized now, so if you want to support
+- **[14:49](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=889s)** this channel and this series, I would
+- **[14:51](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=891s)** ask if you just turn off the ad blockers
+- **[14:53](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=893s)** to watch the video.
+- **[14:55](https://www.youtube.com/watch?v=5vcqaOhDLv0&t=895s)** But, that's all. Subscribe for more.

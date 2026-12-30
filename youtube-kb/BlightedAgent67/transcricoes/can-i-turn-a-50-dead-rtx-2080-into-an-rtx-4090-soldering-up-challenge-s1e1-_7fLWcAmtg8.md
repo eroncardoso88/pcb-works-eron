@@ -1,0 +1,410 @@
+# Can I Turn a $50 Dead RTX 2080 Into an RTX 4090? — Soldering Up Challenge S1E1
+
+- **Canal:** BlightedAgent67
+- **URL:** https://www.youtube.com/watch?v=_7fLWcAmtg8
+
+---
+
+- **[00:00](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=0s)** I wanted to start a repair series on my
+- **[00:02](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=2s)** channel, like soldering up challenge,
+- **[00:04](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=4s)** sort of like a trade-up challenge. We're
+- **[00:06](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=6s)** going to start with $50.
+- **[00:09](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=9s)** $50. We're going to buy broken graphics
+- **[00:12](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=12s)** cards, repair them, resell them, all the
+- **[00:16](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=16s)** way up
+- **[00:18](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=18s)** to a 4090.
+- **[00:20](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=20s)** So, the rules.
+- **[00:22](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=22s)** Buying broken, essentially anywhere I
+- **[00:24](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=24s)** can find it. eBay, Facebook, OfferUp, or
+- **[00:28](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=28s)** anyone else I know.
+- **[00:31](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=31s)** Can buy broken.
+- **[00:33](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=33s)** And then, if there's something I don't
+- **[00:35](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=35s)** have, like MOSFETs or memory chips,
+- **[00:39](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=39s)** heat sinks, I'll have to buy those, and
+- **[00:42](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=42s)** those will cut into my profits.
+- **[00:44](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=44s)** Cannot sell failed repair attempts. You
+- **[00:47](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=47s)** shouldn't do that anyway.
+- **[00:49](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=49s)** Especially graphics cards.
+- **[00:51](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=51s)** And then, last rule is you can I can buy
+- **[00:55](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=55s)** out of order. So, that means if week
+- **[00:57](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=57s)** one, I find a broken 4090, which is
+- **[01:00](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=60s)** going to be super rare,
+- **[01:02](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=62s)** I'm going to have to buy that. And then,
+- **[01:05](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=65s)** whenever we have enough money,
+- **[01:07](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=67s)** then I can do the repair and make the
+- **[01:10](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=70s)** video. So, things might be out of order,
+- **[01:14](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=74s)** but that's just kind of the nature of
+- **[01:16](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=76s)** the market. Like, if there's a good
+- **[01:17](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=77s)** deal, we're just going to have to go
+- **[01:18](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=78s)** into debt and then pay it off when that
+- **[01:21](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=81s)** week comes around.
+- **[01:23](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=83s)** For the first repair,
+- **[01:25](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=85s)** we have
+- **[01:27](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=87s)** RTX 2080 for $50. Bought it locally.
+- **[01:31](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=91s)** Just like any repair,
+- **[01:33](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=93s)** going to have to take some measurements.
+- **[01:36](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=96s)** Do a quick visual inspection, make sure
+- **[01:38](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=98s)** everything looks good.
+- **[01:40](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=100s)** So, getting out the multimeter, going
+- **[01:42](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=102s)** into resistance mode. So, we're checking
+- **[01:44](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=104s)** the resistance of the power rails.
+- **[01:47](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=107s)** Got a lot on the back here. So, I'm
+- **[01:49](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=109s)** going to go ahead and measure what I
+- **[01:51](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=111s)** can. The listing said that it was
+- **[01:55](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=115s)** displaying,
+- **[01:56](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=116s)** but it would crash under any sort of
+- **[01:58](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=118s)** load.
+- **[01:59](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=119s)** So, I'm going to go ahead, check the
+- **[02:01](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=121s)** 12-V inputs here. We're getting kiloohms
+- **[02:03](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=123s)** and rising. It's charging the
+- **[02:05](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=125s)** capacitors, so nothing shorted. I'm
+- **[02:07](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=127s)** checking on the back. These are
+- **[02:09](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=129s)** capacitors behind the memory. 63 ohms is
+- **[02:12](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=132s)** telling me this is Micron memory or
+- **[02:15](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=135s)** Hynix. This is not Samsung memory. If it
+- **[02:18](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=138s)** was Samsung, it'd be like 10 to 12 ohms
+- **[02:21](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=141s)** on the memory rail.
+- **[02:22](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=142s)** And there is a problem with these
+- **[02:25](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=145s)** 20-series cards with a defective batch
+- **[02:27](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=147s)** of Micron memory or early Micron.
+- **[02:31](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=151s)** The symptoms of early Micron memory is
+- **[02:34](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=154s)** essentially like a failing core, like
+- **[02:37](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=157s)** just random stuff, pixelation,
+- **[02:40](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=160s)** crashing,
+- **[02:42](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=162s)** rainbow artifacts, Space Invader
+- **[02:45](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=165s)** artifacts.
+- **[02:46](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=166s)** So, that could be what we're dealing
+- **[02:49](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=169s)** with.
+- **[02:50](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=170s)** Posted right away.
+- **[02:52](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=172s)** So, we're getting the picture out of the
+- **[02:53](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=173s)** graphics card here. Picked up the
+- **[02:55](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=175s)** drivers.
+- **[02:57](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=177s)** Opening up GPU-Z.
+- **[03:01](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=181s)** And we are greeted with Micron, as I
+- **[03:03](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=183s)** suspected.
+- **[03:05](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=185s)** So,
+- **[03:06](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=186s)** going to go ahead and try and run Heaven
+- **[03:08](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=188s)** benchmark here.
+- **[03:12](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=192s)** And DirectX error.
+- **[03:14](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=194s)** That's weird.
+- **[03:17](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=197s)** Try it again.
+- **[03:19](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=199s)** See what happens.
+- **[03:21](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=201s)** And black screen.
+- **[03:26](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=206s)** And not responding.
+- **[03:29](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=209s)** Going to kill GPU-Z here.
+- **[03:32](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=212s)** Whoa, okay, yeah. So,
+- **[03:34](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=214s)** that's sort of that's sort of par for
+- **[03:36](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=216s)** the course with early Micron. Normally,
+- **[03:39](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=219s)** if you see something like that, I'd be
+- **[03:41](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=221s)** thinking this is a dead core. GDDR6
+- **[03:44](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=224s)** artifacts are usually green lines, green
+- **[03:46](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=226s)** horizontal lines across the screen, and
+- **[03:49](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=229s)** superposition is just not running here.
+- **[03:52](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=232s)** At this point, I'm pretty positive we
+- **[03:54](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=234s)** just have early Micron memory.
+- **[03:56](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=236s)** So, how to fix that? Got to replace all
+- **[04:00](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=240s)** eight chips with
+- **[04:02](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=242s)** eight non-early Micron chips. So,
+- **[04:06](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=246s)** so 1 GB Samsung, Hynix, or Micron.
+- **[04:11](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=251s)** And I'm going to zoom in here on the
+- **[04:13](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=253s)** chip.
+- **[04:14](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=254s)** You're going to see it starts the date
+- **[04:16](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=256s)** code starts with the number eight.
+- **[04:19](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=259s)** That means it was made in 2018.
+- **[04:22](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=262s)** And that just confirms our early Micron
+- **[04:24](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=264s)** problem.
+- **[04:26](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=266s)** Can go ahead and clean this up.
+- **[04:28](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=268s)** Then I need to reball eight Samsung
+- **[04:31](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=271s)** chips that I have on hand.
+- **[04:34](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=274s)** I think these were off of a 2080 Ti.
+- **[04:37](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=277s)** So, these are
+- **[04:39](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=279s)** should be used and working chips. So, I
+- **[04:42](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=282s)** need to clean these up. Get some fresh
+- **[04:46](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=286s)** solder balls on there.
+- **[04:48](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=288s)** And then replace them.
+- **[04:50](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=290s)** Since I already have these chips, we're
+- **[04:51](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=291s)** not going to factor that into the cost.
+- **[04:55](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=295s)** Maybe next season we can do like a
+- **[04:57](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=297s)** hardcore mode where I have to pay for
+- **[05:00](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=300s)** stuff that I already have or at least
+- **[05:03](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=303s)** in theory pay for it
+- **[05:05](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=305s)** for the sake of the challenge. But got
+- **[05:07](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=307s)** everything cleaned up, got all the
+- **[05:09](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=309s)** solder wicked off. Have to remove all
+- **[05:11](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=311s)** the flux residue with a Q-tip and some
+- **[05:14](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=314s)** IPA.
+- **[05:15](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=315s)** Go into the microscope and start with
+- **[05:17](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=317s)** the reballing.
+- **[05:19](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=319s)** So, just getting the chip in there.
+- **[05:22](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=322s)** Tightening it down.
+- **[05:24](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=324s)** Making sure it's clean. Applying a
+- **[05:26](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=326s)** little bit of flux. And then just going
+- **[05:28](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=328s)** to use a brush.
+- **[05:31](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=331s)** Come through and spread it evenly. As of
+- **[05:34](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=334s)** now, there's no solder on these pads to
+- **[05:36](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=336s)** connect them to the board. So, what I'm
+- **[05:39](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=339s)** doing here is I'm going to pour solder
+- **[05:41](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=341s)** balls through this stencil.
+- **[05:44](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=344s)** And then so each one of these pads on
+- **[05:46](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=346s)** the chip is going to have one solder
+- **[05:48](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=348s)** ball.
+- **[05:49](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=349s)** And then I'm going to reflow that or
+- **[05:51](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=351s)** melt the solder to the chip.
+- **[05:54](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=354s)** And then the chip will be ready to be
+- **[05:55](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=355s)** soldered onto the board. Going to lift
+- **[05:58](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=358s)** the stencil.
+- **[06:01](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=361s)** And as you can see, we have all the
+- **[06:02](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=362s)** solder balls nicely in place on those
+- **[06:04](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=364s)** pads.
+- **[06:05](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=365s)** Going to set this aside to reflow it
+- **[06:07](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=367s)** later.
+- **[06:09](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=369s)** I didn't clean all of them perfectly, so
+- **[06:10](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=370s)** some of them I got to clean
+- **[06:12](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=372s)** once they're on the reballing jig.
+- **[06:15](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=375s)** That one fell a little.
+- **[06:17](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=377s)** It's all good though.
+- **[06:20](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=380s)** Got to make sure you have a solder ball
+- **[06:22](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=382s)** on every single pad. If you don't have
+- **[06:24](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=384s)** connection on one data signal or command
+- **[06:28](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=388s)** line, all it takes is one.
+- **[06:30](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=390s)** The chips can be reporting errors and
+- **[06:32](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=392s)** you're going to have green line
+- **[06:33](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=393s)** artifacts and then you have to desolder
+- **[06:36](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=396s)** the chip, clean the chip, clean the
+- **[06:38](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=398s)** board, reball the chip, preheat the
+- **[06:41](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=401s)** board, and then solder the chip. And
+- **[06:44](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=404s)** then surely that time it works.
+- **[06:45](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=405s)** Messed up a little here. Got to put
+- **[06:47](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=407s)** everything back in place with the
+- **[06:49](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=409s)** tweezers.
+- **[06:50](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=410s)** There's two gray pads there, so those
+- **[06:52](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=412s)** are just oxidized pads. So if I didn't
+- **[06:55](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=415s)** scratch those first with the tweezers,
+- **[06:57](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=417s)** there's a chance that the solder ball
+- **[06:59](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=419s)** might not have actually fused with the
+- **[07:01](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=421s)** chip itself. What I'm doing here is I'm
+- **[07:04](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=424s)** using the hot air gun with a low
+- **[07:06](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=426s)** temperature and low speed.
+- **[07:08](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=428s)** And I am melting the solder balls to the
+- **[07:11](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=431s)** chip. And the flux that's on there helps
+- **[07:14](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=434s)** them center on the pads.
+- **[07:16](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=436s)** And it's such a small amount of flux
+- **[07:18](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=438s)** that most of it actually evaporates,
+- **[07:21](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=441s)** just leaving the chips clean. I reballed
+- **[07:23](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=443s)** 10 chips here just in case there was any
+- **[07:25](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=445s)** issues later on, then I wouldn't have to
+- **[07:27](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=447s)** wait to reball the chip, I could just
+- **[07:29](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=449s)** swap in a new one. I have the board on a
+- **[07:31](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=451s)** preheater here. I'm going to go ahead
+- **[07:33](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=453s)** and apply some flux under all the memory
+- **[07:35](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=455s)** chips. There's a little bit of thermal
+- **[07:36](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=456s)** pad there.
+- **[07:37](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=457s)** I like to tap the chips with my tweezers
+- **[07:40](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=460s)** before I remove them just to make sure
+- **[07:42](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=462s)** the solder is completely molten
+- **[07:43](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=463s)** underneath and I don't rip any pads off
+- **[07:46](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=466s)** of the board.
+- **[07:47](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=467s)** These chips are dead anyway, so I don't
+- **[07:50](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=470s)** really care about them.
+- **[07:51](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=471s)** I'm going to try and get a
+- **[07:53](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=473s)** another camera to film this angle
+- **[07:56](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=476s)** better.
+- **[07:57](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=477s)** So, right now all you can see is just my
+- **[07:58](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=478s)** hand and the air gun, but
+- **[08:02](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=482s)** you can see me moving the chips a little
+- **[08:03](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=483s)** bit.
+- **[08:05](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=485s)** Once these are all off,
+- **[08:07](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=487s)** now I'm going to prep the board for the
+- **[08:09](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=489s)** new chips using some leaded solder on
+- **[08:11](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=491s)** the iron. I'm going to remove all the
+- **[08:12](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=492s)** solder that I can
+- **[08:14](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=494s)** before I come in with the wick here
+- **[08:17](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=497s)** and wick the pads flat
+- **[08:19](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=499s)** to make it easier to solder the chips on
+- **[08:22](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=502s)** so I can actually center them.
+- **[08:24](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=504s)** Going to go through the Q-tip. Got to
+- **[08:26](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=506s)** clean up all this flux residue.
+- **[08:28](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=508s)** I'm putting the new memory chips on the
+- **[08:31](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=511s)** board, so they're already warm, so we
+- **[08:34](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=514s)** don't heat shock them.
+- **[08:35](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=515s)** Placing the chips on the board here.
+- **[08:37](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=517s)** There's a little dot in the corner. You
+- **[08:39](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=519s)** have to make sure it matches that on the
+- **[08:41](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=521s)** board, and of course, I drop one here.
+- **[08:43](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=523s)** So, that's why I reballed extras so I
+- **[08:46](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=526s)** could just grab a new one real quick.
+- **[08:48](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=528s)** Don't have to waste any time to reball
+- **[08:50](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=530s)** that guy.
+- **[08:52](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=532s)** And keep going.
+- **[08:54](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=534s)** Nvidia cards usually alternate the
+- **[08:57](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=537s)** direction of the chip, and AMD likes to
+- **[09:00](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=540s)** stay the same.
+- **[09:01](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=541s)** I don't know why they're doing that,
+- **[09:03](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=543s)** just to be different, I guess, but
+- **[09:07](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=547s)** you got to make sure you're soldering it
+- **[09:08](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=548s)** the right way. The chips are
+- **[09:10](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=550s)** symmetrical, at least the power pads
+- **[09:12](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=552s)** are.
+- **[09:13](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=553s)** So, nothing bad's going to happen.
+- **[09:16](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=556s)** You'll just have to reball the chip and
+- **[09:19](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=559s)** put it on the other way around.
+- **[09:21](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=561s)** So, I'm going through here with the hot
+- **[09:22](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=562s)** air,
+- **[09:23](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=563s)** poking each chip or nudging each chip
+- **[09:26](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=566s)** with the dental pick, making sure it
+- **[09:28](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=568s)** moves so all the solder is molten
+- **[09:29](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=569s)** underneath. Let the board cool off a
+- **[09:31](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=571s)** little.
+- **[09:33](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=573s)** Going to go ahead and take some
+- **[09:34](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=574s)** measurements.
+- **[09:35](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=575s)** Starting with memory, getting 5 ohms.
+- **[09:38](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=578s)** It's a little low, but the core is still
+- **[09:40](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=580s)** a little hot. I'm going to put a heat
+- **[09:42](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=582s)** sink on there and then re-measure. I
+- **[09:44](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=584s)** just want to see that resistance
+- **[09:46](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=586s)** measurement climbing. It should be
+- **[09:47](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=587s)** around 10 to 20.
+- **[09:49](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=589s)** But when it's hot, it's going to be a
+- **[09:51](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=591s)** little lower. So, it looks good.
+- **[09:53](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=593s)** You can go ahead and measure all the
+- **[09:54](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=594s)** rest of the coils. This is like 12 V and
+- **[09:57](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=597s)** 5 V in this area.
+- **[09:59](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=599s)** I don't really know exactly what is
+- **[10:01](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=601s)** what, but
+- **[10:03](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=603s)** should be working. After replacing
+- **[10:05](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=605s)** memory chips,
+- **[10:06](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=606s)** I really only care about 1.8 V and the
+- **[10:09](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=609s)** memory rail.
+- **[10:11](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=611s)** I think this is USB-C with the megaohms.
+- **[10:13](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=613s)** This is my 1.8 megaohm.
+- **[10:16](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=616s)** This PEX
+- **[10:17](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=617s)** PEX being low is fine.
+- **[10:20](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=620s)** And memory with 11. So, we are looking
+- **[10:22](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=622s)** good. Since we changed the memory type
+- **[10:25](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=625s)** from Micron to Samsung, I guess it's the
+- **[10:27](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=627s)** vendor,
+- **[10:28](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=628s)** we need to change the strap
+- **[10:29](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=629s)** configuration. These strap resistors are
+- **[10:32](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=632s)** essentially a binary code. So, one or
+- **[10:35](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=635s)** zero, a pull-up to 1.8 V or a pull-down
+- **[10:38](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=638s)** to ground,
+- **[10:40](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=640s)** telling the GPU what type of memory
+- **[10:45](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=645s)** vendor and
+- **[10:47](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=647s)** memory capacity is on the board.
+- **[10:50](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=650s)** So, if we don't change these, our GPU is
+- **[10:53](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=653s)** going to think that we're rocking Micron
+- **[10:56](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=656s)** 1 GB, but we are not. Not anymore.
+- **[11:00](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=660s)** So, right now, it's from left to right
+- **[11:04](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=664s)** 100.
+- **[11:06](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=666s)** So, strap zero is one, pulled up to 1.8
+- **[11:09](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=669s)** V.
+- **[11:10](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=670s)** And I'm going in here with some flux.
+- **[11:13](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=673s)** Going to get the pads ready.
+- **[11:15](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=675s)** I'm going to move it to zero. So, strap
+- **[11:17](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=677s)** zero to zero,
+- **[11:19](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=679s)** which is Samsung. Samsung is 000 for the
+- **[11:23](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=683s)** first three straps.
+- **[11:25](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=685s)** I believe the last three,
+- **[11:28](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=688s)** I don't know what they do. So,
+- **[11:32](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=692s)** maybe someone can leave me a comment
+- **[11:33](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=693s)** about what the other three straps do cuz
+- **[11:35](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=695s)** I do not know.
+- **[11:36](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=696s)** >> [snorts]
+- **[11:38](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=698s)** >> Just the first three, in my experience,
+- **[11:40](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=700s)** are the memory config.
+- **[11:43](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=703s)** Making sure this resistor is soldered
+- **[11:44](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=704s)** here.
+- **[11:46](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=706s)** Everything's flowing nicely.
+- **[11:49](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=709s)** And then, going to go ahead and clean
+- **[11:51](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=711s)** this up and
+- **[11:54](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=714s)** boot it and see if we have any memory
+- **[11:56](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=716s)** errors, which I hope not.
+- **[11:58](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=718s)** Of course, I grabbed a used Q-tip. It's
+- **[12:01](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=721s)** fine. I have one probe on ground and I'm
+- **[12:03](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=723s)** going to probe the straps trace
+- **[12:06](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=726s)** and verify I have a 100k in the
+- **[12:08](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=728s)** multimeter cuz that's what the resistor
+- **[12:10](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=730s)** is.
+- **[12:11](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=731s)** Going to go ahead, boot up into the
+- **[12:13](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=733s)** memory test.
+- **[12:16](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=736s)** No artifacts. We are looking good. Pass.
+- **[12:19](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=739s)** Perfect.
+- **[12:20](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=740s)** I'm going to go ahead and clean this
+- **[12:22](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=742s)** thing up.
+- **[12:23](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=743s)** Try and blow out some of the flux under
+- **[12:25](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=745s)** those memory chips.
+- **[12:29](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=749s)** And then, get this thing ready.
+- **[12:33](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=753s)** I'll take off the standoffs first. I'm
+- **[12:35](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=755s)** going to reuse these thermal pads. They
+- **[12:37](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=757s)** weren't dry or crumbling or anything.
+- **[12:40](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=760s)** So,
+- **[12:41](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=761s)** you can save a little money there. Go
+- **[12:43](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=763s)** ahead, put all these screws back in.
+- **[12:46](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=766s)** There's just so many screws. I don't
+- **[12:48](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=768s)** know why they did this with the 20
+- **[12:49](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=769s)** series.
+- **[12:51](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=771s)** 2080 Ti, the Founders Edition is a
+- **[12:53](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=773s)** nightmare to take apart.
+- **[12:55](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=775s)** We're in Windows here. Drivers already
+- **[12:58](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=778s)** loaded.
+- **[12:59](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=779s)** Go check out GPU-Z. Make sure it's
+- **[13:01](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=781s)** reading Samsung.
+- **[13:06](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=786s)** And it is. All sensors are good. Drivers
+- **[13:10](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=790s)** picked up. Now, these blower coolers are
+- **[13:13](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=793s)** not great
+- **[13:14](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=794s)** unless you're putting this in some sort
+- **[13:16](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=796s)** of server.
+- **[13:18](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=798s)** But, um
+- **[13:20](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=800s)** yeah, it's running a little hot. So, I'm
+- **[13:21](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=801s)** just testing out, making sure the cooler
+- **[13:23](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=803s)** is all good. Raising the fan speed.
+- **[13:25](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=805s)** Temps are going down. So, that's
+- **[13:26](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=806s)** perfect. Now, I'm going to run
+- **[13:28](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=808s)** Superposition, just a
+- **[13:31](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=811s)** gaming engine benchmark.
+- **[13:33](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=813s)** Going to continue to benchmark this card
+- **[13:35](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=815s)** here, make sure everything's fine. I
+- **[13:37](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=817s)** already stress tested this card, make
+- **[13:39](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=819s)** sure there was no issues.
+- **[13:41](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=821s)** And I sold it on eBay for 170.
+- **[13:44](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=824s)** And after all the fees, I ended up with
+- **[13:46](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=826s)** 143.56.
+- **[13:49](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=829s)** So, that should be enough profit to go
+- **[13:51](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=831s)** and buy maybe a 3060, 3070, maybe a
+- **[13:55](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=835s)** 3080. I should be able to find one in
+- **[13:58](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=838s)** time for the next week's episode. I'm
+- **[14:00](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=840s)** going to try and have a new episode
+- **[14:01](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=841s)** every weekend.
+- **[14:03](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=843s)** Saturday to Sunday.
+- **[14:05](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=845s)** Make sure to subscribe if you want to
+- **[14:06](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=846s)** catch all the future episodes.
+- **[14:08](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=848s)** My game plan in the beginning, it's
+- **[14:11](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=851s)** going to be getting 2080s, 2080 TIs, and
+- **[14:14](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=854s)** then some lower-end 30 series, and then
+- **[14:17](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=857s)** working my way up to maybe a 3090.
+- **[14:20](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=860s)** There's not as many 40 series broken out
+- **[14:23](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=863s)** there because they're still under
+- **[14:24](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=864s)** warranty. Going to try and find deals on
+- **[14:26](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=866s)** broken 3090s as those are going for like
+- **[14:29](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=869s)** a grand right now. So, should be able to
+- **[14:31](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=871s)** make some good profit there. It's also
+- **[14:33](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=873s)** super risky buying broken GPUs because
+- **[14:36](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=876s)** not everything is repairable. Can have
+- **[14:38](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=878s)** dead cores and just there's nothing you
+- **[14:40](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=880s)** can do. And like I said, I'm not selling
+- **[14:42](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=882s)** anything broken. Going to have to see
+- **[14:45](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=885s)** how this goes profit-wise.
+- **[14:47](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=887s)** 4090s are going for around three grand
+- **[14:50](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=890s)** right now.
+- **[14:51](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=891s)** Which is pretty crazy. It's like double
+- **[14:53](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=893s)** the MSRP in 2022.
+- **[14:56](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=896s)** So, we may have to change the goal posts
+- **[14:59](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=899s)** a little bit, especially if I can't find
+- **[15:01](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=901s)** one broken. We may have to settle for a
+- **[15:03](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=903s)** 5080, hopefully a 5080 AORUS
+- **[15:06](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=906s)** or a high-end model. Nothing Gigabyte. I
+- **[15:09](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=909s)** want to know what you guys think. Let me
+- **[15:11](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=911s)** know in the comments. Are there any
+- **[15:13](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=913s)** rules I should adjust? Should I make it
+- **[15:15](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=915s)** harder or easier on myself? That's all
+- **[15:17](https://www.youtube.com/watch?v=_7fLWcAmtg8&t=917s)** for this episode. Thanks for watching.

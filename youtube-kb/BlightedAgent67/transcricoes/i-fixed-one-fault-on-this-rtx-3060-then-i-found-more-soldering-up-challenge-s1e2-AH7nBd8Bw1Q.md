@@ -1,0 +1,309 @@
+# I Fixed One Fault on This RTX 3060. Then I Found More — Soldering Up Challenge S1E2
+
+- **Canal:** BlightedAgent67
+- **URL:** https://www.youtube.com/watch?v=AH7nBd8Bw1Q
+
+---
+
+- **[00:00](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=0s)** Starting off episode 2, the soldering up
+- **[00:02](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=2s)** challenge, I bought this 3060 12 GB
+- **[00:05](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=5s)** locally on Facebook Marketplace. I don't
+- **[00:09](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=9s)** have the screenshot for that. Just going
+- **[00:10](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=10s)** to have to trust me.
+- **[00:12](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=12s)** After selling our 2080 and buying this,
+- **[00:15](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=15s)** we have $63 left over. So, in case
+- **[00:18](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=18s)** anything goes wrong, we can start over.
+- **[00:21](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=21s)** Taking some measurements, making sure
+- **[00:23](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=23s)** the core and memory are alive.
+- **[00:26](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=26s)** 12 V looks good. 5 V is good.
+- **[00:31](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=31s)** 1.8 V is good. I'm checking based off
+- **[00:35](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=35s)** the 12 V from the slot. Make sure
+- **[00:37](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=37s)** nothing's shorted to 12.
+- **[00:40](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=40s)** Checking memory. We have 60 ohms of
+- **[00:43](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=43s)** Hynix memory, so that's expected.
+- **[00:45](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=45s)** PEX with 13 ohms, so that's looking
+- **[00:47](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=47s)** good.
+- **[00:48](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=48s)** Going to clean off the core, make sure
+- **[00:50](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=50s)** it's not cracked or chipped.
+- **[00:53](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=53s)** If it is, then
+- **[00:55](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=55s)** probably a dead core, but everything
+- **[00:57](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=57s)** looked good. I'm going to go ahead and
+- **[00:58](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=58s)** power it.
+- **[01:00](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=60s)** And then look under a thermal camera.
+- **[01:02](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=62s)** We can see the 1.8 V buck converter and
+- **[01:06](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=66s)** uh coil
+- **[01:08](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=68s)** are heating up a little bit. I'm not
+- **[01:10](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=70s)** super concerned about this because the
+- **[01:13](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=73s)** resistance measurement was fine. So, it
+- **[01:16](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=76s)** could be a bad buck converter.
+- **[01:18](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=78s)** Also, the LED chip is heating up as
+- **[01:21](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=81s)** well.
+- **[01:22](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=82s)** At least I think this is the LED chip or
+- **[01:24](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=84s)** the LED controller.
+- **[01:26](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=86s)** Going to go ahead and check for
+- **[01:27](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=87s)** voltages. We have 12 V, 5 V,
+- **[01:31](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=91s)** 12 V from the slot,
+- **[01:34](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=94s)** and we have 1.8. The voltage rails on a
+- **[01:36](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=96s)** GPU are sequenced. So, you have 5 V is
+- **[01:39](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=99s)** first, then 1.8 V, then I think core,
+- **[01:43](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=103s)** then memory, and then PEX, at least on
+- **[01:45](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=105s)** this card.
+- **[01:47](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=107s)** So, I'm not sure where to start. It's
+- **[01:51](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=111s)** either the 1.8 V or this LED chip.
+- **[01:56](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=116s)** I think I'm going to start with this LED
+- **[01:58](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=118s)** chip. Looks like there's a resistor
+- **[02:00](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=120s)** there that's heating up.
+- **[02:02](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=122s)** I was thinking the LED chip was shorted
+- **[02:04](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=124s)** and this resistor was pulling high
+- **[02:05](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=125s)** current to a short.
+- **[02:08](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=128s)** These LED chips tend to short out a lot,
+- **[02:11](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=131s)** or at least I've seen it a few times. I
+- **[02:13](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=133s)** was verifying continuity between the
+- **[02:15](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=135s)** resistor and the chip
+- **[02:17](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=137s)** and then measuring that to ground and it
+- **[02:19](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=139s)** wasn't shorted.
+- **[02:21](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=141s)** So, the chip looks fine. The resistor
+- **[02:23](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=143s)** measured fine, it wasn't blown. Blown
+- **[02:25](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=145s)** resistors will usually measure extremely
+- **[02:28](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=148s)** high resistance or open line.
+- **[02:31](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=151s)** I'm going to remove this resistor and
+- **[02:33](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=153s)** then power it again and see if anything
+- **[02:35](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=155s)** changes.
+- **[02:36](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=156s)** If this is our problem,
+- **[02:38](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=158s)** then we should see something different.
+- **[02:40](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=160s)** If it isn't, then I'm going to have to
+- **[02:42](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=162s)** take a look at the 1.8 V circuit.
+- **[02:45](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=165s)** So, powering it up after the resistor
+- **[02:46](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=166s)** was removed,
+- **[02:48](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=168s)** looking under thermal camera,
+- **[02:51](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=171s)** and nothing's heating up. The 1.8 V
+- **[02:54](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=174s)** isn't heating up
+- **[02:56](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=176s)** and the LED chip isn't heating up. So,
+- **[02:59](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=179s)** we got a flashing light on the 12 V
+- **[03:02](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=182s)** input.
+- **[03:03](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=183s)** So, this doesn't seem to be our problem.
+- **[03:06](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=186s)** I'm going to go ahead now and take a
+- **[03:07](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=187s)** look at the actual 1.8 V rail now
+- **[03:12](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=192s)** cuz I'm assuming that's going to be our
+- **[03:13](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=193s)** problem.
+- **[03:15](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=195s)** Before we do that, I'm going to put the
+- **[03:16](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=196s)** resistor back
+- **[03:18](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=198s)** just because nothing changed for the
+- **[03:20](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=200s)** better.
+- **[03:23](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=203s)** Solder it in real quick.
+- **[03:25](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=205s)** We can clean it up later.
+- **[03:27](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=207s)** Just make sure it's on.
+- **[03:30](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=210s)** Protecting the electrolytic capacitors
+- **[03:32](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=212s)** with soda cans just so they don't
+- **[03:34](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=214s)** explode on me.
+- **[03:35](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=215s)** Checking the part number of our buck
+- **[03:37](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=217s)** converter, and it looks like it's a
+- **[03:38](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=218s)** GS921
+- **[03:41](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=221s)** 6. So, I got one off a donor board.
+- **[03:44](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=224s)** These are really common buck converters
+- **[03:46](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=226s)** on 30 series. They're usually on the 1.8
+- **[03:49](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=229s)** V in the pecs.
+- **[03:51](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=231s)** Take the old one off, put some leaded
+- **[03:53](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=233s)** solder,
+- **[03:55](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=235s)** fit our new one on, make sure it's
+- **[03:57](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=237s)** oriented properly.
+- **[03:59](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=239s)** Of course, I mess up. I think I was
+- **[04:00](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=240s)** using way too high of an air speed here.
+- **[04:04](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=244s)** Struggling a little bit.
+- **[04:06](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=246s)** Clean up all the solder balls with the
+- **[04:08](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=248s)** soldering iron.
+- **[04:10](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=250s)** Now that the chip is in place, I need to
+- **[04:11](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=251s)** make sure nothing is shorted.
+- **[04:14](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=254s)** So, I'm checking 1.8 V with respect to
+- **[04:17](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=257s)** the 12 V rails and then checking all the
+- **[04:19](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=259s)** other voltage rails independently.
+- **[04:22](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=262s)** And nothing's shorted, so it's safe to
+- **[04:24](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=264s)** go ahead and power the card.
+- **[04:26](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=266s)** Turning on the power supply, I check the
+- **[04:28](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=268s)** core to see if it's warm, which it was.
+- **[04:30](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=270s)** So, I pulled out the thermal camera and
+- **[04:32](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=272s)** looks like everything came to life. We
+- **[04:34](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=274s)** have 1.8 V, we have core, we have
+- **[04:37](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=277s)** memory, and we have pecs.
+- **[04:39](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=279s)** Now, I'm going to partially assemble the
+- **[04:41](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=281s)** card and then see if we get a picture
+- **[04:43](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=283s)** out.
+- **[04:44](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=284s)** As you can see, on one of those heat
+- **[04:45](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=285s)** pipes is a little corrosion.
+- **[04:48](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=288s)** That's going to be important later
+- **[04:49](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=289s)** because it did not post
+- **[04:52](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=292s)** and it was not detected when booting
+- **[04:54](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=294s)** through the motherboard.
+- **[04:56](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=296s)** Nothing under display adapters. So, I'm
+- **[04:58](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=298s)** thinking that there's multiple faults on
+- **[05:00](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=300s)** this card. Going to go ahead take it
+- **[05:02](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=302s)** apart again.
+- **[05:03](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=303s)** Make sure we have all the voltages.
+- **[05:06](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=306s)** 1.8 and now we're missing core and
+- **[05:08](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=308s)** memory and pecs.
+- **[05:10](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=310s)** So, I'm thinking the feedback circuit's
+- **[05:14](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=314s)** bad and it blew my chip that I just put
+- **[05:16](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=316s)** on the board.
+- **[05:18](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=318s)** Measuring those resistors and they were
+- **[05:19](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=319s)** fine.
+- **[05:21](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=321s)** So, putting them back
+- **[05:22](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=322s)** and of course I'm struggling today. So,
+- **[05:25](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=325s)** we're going to lose that resistor to the
+- **[05:26](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=326s)** ninth dimension.
+- **[05:28](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=328s)** Looking at a board view for a similar
+- **[05:30](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=330s)** card, similar circuit, I was able to
+- **[05:32](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=332s)** find the missing resistor. Not the
+- **[05:34](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=334s)** original one, one off a donor board,
+- **[05:36](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=336s)** that one's gone.
+- **[05:38](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=338s)** Make sure everything's measuring as it
+- **[05:39](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=339s)** was before.
+- **[05:41](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=341s)** I'm going to try and reflow this chip.
+- **[05:43](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=343s)** Maybe I didn't solder it correctly first
+- **[05:45](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=345s)** time.
+- **[05:47](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=347s)** Hoping it didn't blow up the chip.
+- **[05:50](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=350s)** And then iron out all the edges, make
+- **[05:51](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=351s)** sure all the pads are connected.
+- **[05:54](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=354s)** It's looking much better this time.
+- **[05:56](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=356s)** Measure resistances again. Make sure
+- **[05:59](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=359s)** we're not shorting 12 V to 1.8, that's
+- **[06:01](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=361s)** catastrophic.
+- **[06:03](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=363s)** Trust me, I've done that. And we
+- **[06:05](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=365s)** magically have all of our voltages
+- **[06:07](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=367s)** again.
+- **[06:08](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=368s)** So, it looks like we're fixed.
+- **[06:10](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=370s)** And
+- **[06:12](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=372s)** not detected. Again.
+- **[06:14](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=374s)** So, there is multiple faults. At this
+- **[06:17](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=377s)** point, I'm not sure if we're just losing
+- **[06:19](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=379s)** 1.8 V or losing core and memory voltage
+- **[06:23](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=383s)** once we plug in the PC. I don't know if
+- **[06:25](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=385s)** that buck converter is good.
+- **[06:28](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=388s)** I'm not sure what's happening cuz
+- **[06:29](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=389s)** usually there's only one fault in the
+- **[06:31](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=391s)** card. Something I didn't do which I
+- **[06:33](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=393s)** should have immediately after getting a
+- **[06:35](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=395s)** no detect was measure the first data
+- **[06:39](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=399s)** pair, which I'm doing here in diode
+- **[06:41](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=401s)** mode. It's reading the same.
+- **[06:43](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=403s)** Measure clock reference plus and minus
+- **[06:46](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=406s)** on the back.
+- **[06:48](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=408s)** Which are reading the same. Measure PEX
+- **[06:50](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=410s)** reset.
+- **[06:52](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=412s)** Which is connected.
+- **[06:54](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=414s)** And something I didn't do right here
+- **[06:56](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=416s)** which I really should have
+- **[06:58](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=418s)** is measure the first data pair on the
+- **[06:59](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=419s)** back of the card.
+- **[07:01](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=421s)** I'm connected to the PC here checking
+- **[07:03](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=423s)** the voltages cuz I still think that I'm
+- **[07:05](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=425s)** losing 1.8 V when I'm plugging into the
+- **[07:08](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=428s)** PC.
+- **[07:09](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=429s)** I'm checking the output of the PEX reset
+- **[07:12](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=432s)** and gate.
+- **[07:13](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=433s)** Which is reading 1.8 V. So, PEX reset is
+- **[07:16](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=436s)** working properly. Now, I'm checking the
+- **[07:19](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=439s)** data pair on the back. First one's
+- **[07:21](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=441s)** connected to the capacitor.
+- **[07:23](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=443s)** And the second one is not. I'm reading
+- **[07:24](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=444s)** open line here. So, it's disrupted
+- **[07:26](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=446s)** somewhere along the way.
+- **[07:28](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=448s)** Now, I'm going to check from the other
+- **[07:30](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=450s)** side of the capacitor to the core.
+- **[07:33](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=453s)** We have continuity on both capacitors.
+- **[07:36](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=456s)** So, there's nothing wrong from those
+- **[07:37](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=457s)** capacitors to the core. That's all
+- **[07:40](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=460s)** connected. Cuz I didn't do a proper
+- **[07:42](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=462s)** visual inspection and I missed the
+- **[07:43](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=463s)** corrosion.
+- **[07:45](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=465s)** There's corrosion here on the PCIE slot
+- **[07:48](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=468s)** and it ate away this trace leading to
+- **[07:50](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=470s)** our no detect.
+- **[07:51](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=471s)** So, not only was our no detect caused by
+- **[07:55](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=475s)** missing voltages, it was also caused
+- **[07:58](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=478s)** by missing data lines.
+- **[08:00](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=480s)** That one was not connected. So, I need
+- **[08:03](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=483s)** to redo it.
+- **[08:05](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=485s)** It's kind of hard soldering here. You
+- **[08:07](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=487s)** don't want to get solder on the gold
+- **[08:09](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=489s)** pins cuz then you have to replate them,
+- **[08:11](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=491s)** which I don't have. So, I'm using some
+- **[08:12](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=492s)** captain tape.
+- **[08:15](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=495s)** And that one looked much better.
+- **[08:17](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=497s)** I'm going to scratch away this one as
+- **[08:20](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=500s)** well
+- **[08:21](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=501s)** along with the next data pair.
+- **[08:24](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=504s)** Because as you can see there's green
+- **[08:26](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=506s)** there, there's green goo.
+- **[08:29](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=509s)** And these lines look sketchy, too.
+- **[08:32](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=512s)** So, I'm going to go ahead and repair
+- **[08:33](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=513s)** these, as well.
+- **[08:37](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=517s)** Just holding the wire in place while I'm
+- **[08:40](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=520s)** using the iron to solder it down.
+- **[08:46](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=526s)** I gave up on this one.
+- **[08:48](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=528s)** The solder blob seemed fine.
+- **[08:51](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=531s)** Now, I'm making sure everything's
+- **[08:52](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=532s)** connected. Everything looked good.
+- **[08:55](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=535s)** Going to go ahead and clean this up.
+- **[08:58](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=538s)** And greeted by
+- **[09:01](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=541s)** green green goblin goo in the
+- **[09:06](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=546s)** HDMI ports and display ports. Another
+- **[09:09](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=549s)** thing I missed. Tried cleaning with
+- **[09:11](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=551s)** alcohol.
+- **[09:12](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=552s)** It didn't really work. It's probably
+- **[09:14](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=554s)** some drink, some sort of
+- **[09:17](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=557s)** organic substance that usually is better
+- **[09:20](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=560s)** with soap and water. This was after the
+- **[09:22](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=562s)** first clean with soap and water. It's
+- **[09:24](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=564s)** looking much better.
+- **[09:26](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=566s)** I think I cleaned it one more time after
+- **[09:28](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=568s)** this.
+- **[09:30](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=570s)** Get everything ready. Test all my
+- **[09:31](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=571s)** voltages. Still paranoid I'm missing 1.8
+- **[09:34](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=574s)** V,
+- **[09:35](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=575s)** which I wasn't.
+- **[09:37](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=577s)** Now, we have the picture out of the
+- **[09:39](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=579s)** card. Doing a quick test boot here.
+- **[09:42](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=582s)** Powering from the mining riser, so it's
+- **[09:44](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=584s)** in PCIE by 1.
+- **[09:46](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=586s)** Going to run a quick Heaven benchmark,
+- **[09:49](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=589s)** making sure there's no artifacts.
+- **[09:51](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=591s)** The core is alive and the clocks are
+- **[09:53](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=593s)** rising properly. I was expecting more
+- **[09:56](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=596s)** problems cuz we already had more than
+- **[09:58](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=598s)** one,
+- **[09:59](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=599s)** but everything looks good here. I didn't
+- **[10:01](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=601s)** get the full assembly recorded, but just
+- **[10:04](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=604s)** going to have to trust me. I redid the
+- **[10:06](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=606s)** thermal pads on the VRAM. Put new paste.
+- **[10:09](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=609s)** Running FurMark, temperatures look good.
+- **[10:13](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=613s)** All the sensors are looking good. Going
+- **[10:15](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=615s)** to run Superposition real quick.
+- **[10:18](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=618s)** Looking like a successful fix. And of
+- **[10:20](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=620s)** course, I test these cards way more
+- **[10:23](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=623s)** thoroughly before selling them. 3060 12
+- **[10:26](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=626s)** gigs go for around 300. I ended up
+- **[10:28](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=628s)** listing it for 275.
+- **[10:31](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=631s)** And after eBay fees, I got 263.81.
+- **[10:36](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=636s)** Leaving us with $300 to buy our next
+- **[10:38](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=638s)** GPU.
+- **[10:40](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=640s)** Trying to get some discounts on these
+- **[10:41](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=641s)** repaired graphics cards just because
+- **[10:44](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=644s)** prices are crazy right now. We should be
+- **[10:46](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=646s)** able to get a 3080 for this amount.
+- **[10:49](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=649s)** And have a little left over in case we
+- **[10:51](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=651s)** buy a dead core.
+- **[10:53](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=653s)** I really appreciate all the comments you
+- **[10:54](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=654s)** guys are leaving me. I read all of them.
+- **[10:57](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=657s)** It's really nice to have that kind of
+- **[10:59](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=659s)** support. Make sure to subscribe so you
+- **[11:01](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=661s)** won't miss the next one. Should be out
+- **[11:02](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=662s)** sometime this week. I'm also monetized
+- **[11:05](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=665s)** now. So if you want to support the
+- **[11:07](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=667s)** channel, you can turn off the ad
+- **[11:08](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=668s)** blockers, and that'll allow me to do
+- **[11:10](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=670s)** stuff like giveaways.
+- **[11:12](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=672s)** I want to do giveaways at certain
+- **[11:14](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=674s)** subscriber marks, maybe 25k or 10k.
+- **[11:19](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=679s)** 50k, 75k, 100k if we make it that far.
+- **[11:23](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=683s)** I have tons more videos planned, so stay
+- **[11:25](https://www.youtube.com/watch?v=AH7nBd8Bw1Q&t=685s)** tuned for the next one.

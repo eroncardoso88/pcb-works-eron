@@ -1,0 +1,222 @@
+# I Turned Laptop DDR5 in Desktop DDR5 and then Overclocked It
+
+- **Canal:** BlightedAgent67
+- **URL:** https://www.youtube.com/watch?v=bpT5CdOBNDU
+
+---
+
+- **[00:00](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=0s)** In today's video, I'm going to be
+- **[00:01](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=1s)** converting laptop DDR5 to desktop DDR5.
+- **[00:05](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=5s)** I purchased this 32 GB kit off Facebook
+- **[00:08](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=8s)** Marketplace a few weeks ago for only
+- **[00:10](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=10s)** $120, which is a really good deal
+- **[00:13](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=13s)** nowadays. So, I'm going to be converting
+- **[00:15](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=15s)** this to a desktop kit. I have the first
+- **[00:17](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=17s)** DIMM on a preheater, and I'm going to
+- **[00:19](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=19s)** remove the BIOS chip, the SPD chip,
+- **[00:21](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=21s)** along with all eight memory chips. To
+- **[00:24](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=24s)** melt the factory unleaded solder, I have
+- **[00:26](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=26s)** the preheater up to 230° C
+- **[00:29](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=29s)** cuz it melts that at around 220° C.
+- **[00:32](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=32s)** I also bought the blank DDR5 PCBs off of
+- **[00:35](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=35s)** AliExpress for $16.29 each, and then I
+- **[00:39](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=39s)** bought a pair of two heat sinks for
+- **[00:41](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=41s)** $18.49.
+- **[00:43](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=43s)** That brings the total for this kit to
+- **[00:45](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=45s)** $175.
+- **[00:47](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=47s)** Now that all the chips are removed, I
+- **[00:49](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=49s)** need to clean off the factory unleaded
+- **[00:51](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=51s)** solder from each of them. I do one pass
+- **[00:53](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=53s)** with the soldering iron with leaded
+- **[00:54](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=54s)** solder on it. I'm mixing it with the
+- **[00:57](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=57s)** unleaded solder to lower the melting
+- **[00:58](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=58s)** temperature. And then I do a second pass
+- **[01:01](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=61s)** with a solder wick to make sure all the
+- **[01:03](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=63s)** pads are as flat as possible. This helps
+- **[01:06](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=66s)** for the next step, which would be
+- **[01:07](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=67s)** reballing the memory chips to get them
+- **[01:09](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=69s)** ready to solder onto the new PCBs. The
+- **[01:12](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=72s)** SODIMMs I'm using for this conversion
+- **[01:14](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=74s)** are Hynix 5600,
+- **[01:16](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=76s)** which I believe is Hynix A-die. These
+- **[01:19](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=79s)** are the same chips that are used on the
+- **[01:21](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=81s)** high-speed kits, like the Trident Royals
+- **[01:23](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=83s)** or any kit 7200 mega transfers or above.
+- **[01:27](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=87s)** Once I'm done cleaning all the flux off,
+- **[01:29](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=89s)** it's time to reball the chips. Now,
+- **[01:31](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=91s)** using my reball jig,
+- **[01:33](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=93s)** I use a stencil and center it to the
+- **[01:35](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=95s)** chip,
+- **[01:36](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=96s)** and I apply a thin layer of flux with a
+- **[01:39](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=99s)** brush before I pour the balls on each
+- **[01:41](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=101s)** chip. You want a thin layer of flux, not
+- **[01:45](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=105s)** too much or not too little.
+- **[01:47](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=107s)** If you do too little, the balls might
+- **[01:49](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=109s)** not reflow properly, and if you do too
+- **[01:51](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=111s)** much, they might bridge and cause
+- **[01:54](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=114s)** problems, and you'll have to redo the
+- **[01:56](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=116s)** chip.
+- **[01:57](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=117s)** Reballing is kind of a tedious process,
+- **[02:00](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=120s)** but these are small chips and it goes
+- **[02:02](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=122s)** pretty fast.
+- **[02:04](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=124s)** These chips are going to be a random bin
+- **[02:06](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=126s)** because they're not like on a bin to try
+- **[02:07](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=127s)** and royal or whatever.
+- **[02:10](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=130s)** So, last time I did this, I got 7800 at
+- **[02:13](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=133s)** CL38, I believe. So, that's what I'm
+- **[02:16](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=136s)** going to shoot for again today.
+- **[02:17](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=137s)** Now that everything's reballed, I need
+- **[02:19](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=139s)** to go ahead and melt the solder balls to
+- **[02:21](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=141s)** the actual chip. So, I'm using a low
+- **[02:23](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=143s)** temperature here, picking up each chip
+- **[02:25](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=145s)** one by one. This is just the way I do
+- **[02:27](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=147s)** it.
+- **[02:28](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=148s)** You can get into trouble this way, too,
+- **[02:30](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=150s)** but I find this works best for me.
+- **[02:33](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=153s)** Satisfying watching all the solder balls
+- **[02:35](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=155s)** flow into place.
+- **[02:37](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=157s)** I managed to do all 16 with no errors,
+- **[02:39](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=159s)** no redos.
+- **[02:41](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=161s)** Got to inspect [snorts] them, make sure
+- **[02:42](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=162s)** everything looks good. I'm going to
+- **[02:44](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=164s)** clean them up here, and then they should
+- **[02:46](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=166s)** be ready for the new PCB.
+- **[02:48](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=168s)** I have the AliExpress DDR5 blank PCBs. I
+- **[02:52](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=172s)** went ahead and put flux, and now I'm
+- **[02:54](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=174s)** mixing the unleaded factory solder with
+- **[02:56](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=176s)** some leaded solder from the soldering
+- **[02:58](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=178s)** iron.
+- **[02:59](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=179s)** As you saw there,
+- **[03:01](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=181s)** I messed up and I got some solder on the
+- **[03:03](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=183s)** actual gold pins.
+- **[03:05](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=185s)** So, now I'm going through wicking and
+- **[03:07](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=187s)** carefully removing that.
+- **[03:10](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=190s)** It should be fine. I'm just using this
+- **[03:11](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=191s)** myself. I'm not selling this.
+- **[03:13](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=193s)** It's important to wick these pads flat.
+- **[03:16](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=196s)** That'll have the best chances of
+- **[03:18](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=198s)** soldering the chips first try.
+- **[03:21](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=201s)** I don't have any way to test these to
+- **[03:23](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=203s)** debug and tell me which chip is causing
+- **[03:25](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=205s)** the errors.
+- **[03:26](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=206s)** So, it's really important I get this
+- **[03:28](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=208s)** first try. Going through with alcohol
+- **[03:30](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=210s)** and a cotton swab to clean these all up.
+- **[03:33](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=213s)** Now, I'm going to be replacing the SPD
+- **[03:34](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=214s)** chip, the BIOS chip, on both of these
+- **[03:36](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=216s)** with the chips that I got off of the
+- **[03:38](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=218s)** original SODIMM sticks.
+- **[03:40](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=220s)** This way I don't have to reprogram it.
+- **[03:43](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=223s)** You can reprogram DDR5 sticks on an ASUS
+- **[03:46](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=226s)** Maximus board
+- **[03:47](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=227s)** by posting with that channel disabled
+- **[03:50](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=230s)** and then programming it in software. Now
+- **[03:52](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=232s)** I have the prepared boards on the
+- **[03:55](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=235s)** preheater. I'm applying flux and
+- **[03:56](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=236s)** spreading it with a brush so it's thin.
+- **[03:59](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=239s)** And then placing all the chips, getting
+- **[04:01](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=241s)** them lined up as best as I can.
+- **[04:04](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=244s)** There's no outlines here, so just got to
+- **[04:06](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=246s)** eyeball it.
+- **[04:07](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=247s)** Once the preheater's up to around 200, I
+- **[04:10](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=250s)** come in with the hot air.
+- **[04:12](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=252s)** You can see the chips fall into place
+- **[04:14](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=254s)** here.
+- **[04:18](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=258s)** Going for the second board. Same
+- **[04:20](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=260s)** process.
+- **[04:22](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=262s)** Place the chips.
+- **[04:24](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=264s)** I'm nudging the chips a little bit with
+- **[04:26](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=266s)** that dental pick and they should kind of
+- **[04:28](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=268s)** push back
+- **[04:29](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=269s)** if their solder is molten underneath,
+- **[04:32](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=272s)** as you can see me doing here. See how
+- **[04:34](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=274s)** they're moving back.
+- **[04:38](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=278s)** Everything's looking good. Take it off.
+- **[04:40](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=280s)** Now that they've cooled down a little
+- **[04:42](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=282s)** bit, need to make sure nothing's
+- **[04:43](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=283s)** shorted. I'm measuring both sides of the
+- **[04:45](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=285s)** capacitors. I believe there's three
+- **[04:47](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=287s)** power rails here.
+- **[04:49](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=289s)** And nothing looking short.
+- **[04:52](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=292s)** So I'm going to clean them up. I'm just
+- **[04:53](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=293s)** using isopropyl alcohol and a
+- **[04:55](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=295s)** toothbrush.
+- **[04:57](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=297s)** Clean everything up. You need to use a
+- **[04:59](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=299s)** Spider-Man toothbrush or else this won't
+- **[05:00](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=300s)** work.
+- **[05:02](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=302s)** Assembled a quick test bench here with
+- **[05:03](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=303s)** an Apex board and I think this is an i5
+- **[05:06](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=306s)** 12 600k
+- **[05:09](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=309s)** and then a 1050 Ti cuz there's no
+- **[05:11](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=311s)** display out from the motherboard.
+- **[05:14](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=314s)** And believe it or not, it actually
+- **[05:16](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=316s)** posted first try.
+- **[05:18](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=318s)** I'm just as surprised as you are.
+- **[05:21](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=321s)** Getting to the BIOS real quick, making
+- **[05:23](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=323s)** sure that both sticks are reporting
+- **[05:24](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=324s)** correctly. They're both 16 GB 5600.
+- **[05:28](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=328s)** They're both saying SK Hynix. This is
+- **[05:30](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=330s)** just the BIOS that was on those original
+- **[05:32](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=332s)** SODIMMs.
+- **[05:34](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=334s)** So this is telling me that I soldered
+- **[05:36](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=336s)** everything correctly. The BIOS is
+- **[05:37](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=337s)** picking up correctly.
+- **[05:39](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=339s)** So now I think we're good to go. I'm
+- **[05:41](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=341s)** going to start now putting the heat
+- **[05:43](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=343s)** sinks on.
+- **[05:44](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=344s)** These are the AliExpress heat sinks.
+- **[05:46](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=346s)** Paid like 1850 for these, I believe.
+- **[05:50](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=350s)** I don't really trust these
+- **[05:52](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=352s)** uh
+- **[05:53](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=353s)** Chinese thermal pads, so I use some
+- **[05:55](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=355s)** thermal paste on both sides of the
+- **[05:57](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=357s)** chips. Since I'm going to be
+- **[05:59](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=359s)** overclocking these and setting a higher
+- **[06:01](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=361s)** voltage than normal,
+- **[06:03](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=363s)** I'm definitely going to want the cooling
+- **[06:04](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=364s)** to be as good as possible.
+- **[06:07](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=367s)** Here's applying the thermal paste on the
+- **[06:09](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=369s)** chips.
+- **[06:10](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=370s)** And then on the other side,
+- **[06:13](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=373s)** putting them in. I'm not using the
+- **[06:15](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=375s)** double-sided tape that it came with,
+- **[06:18](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=378s)** just because in case I want to change
+- **[06:19](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=379s)** these heat sinks or whatever, that
+- **[06:21](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=381s)** stuff's too hard to get off. For 32 GB
+- **[06:24](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=384s)** of DDR5, $120 even for laptop, it's kind
+- **[06:28](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=388s)** of a crazy deal right now.
+- **[06:31](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=391s)** But,
+- **[06:32](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=392s)** I think just the fact that you're
+- **[06:34](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=394s)** turning the SODIMMs into the UDIMMs is a
+- **[06:37](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=397s)** pretty big thing,
+- **[06:38](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=398s)** especially with this RAM apocalypse,
+- **[06:40](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=400s)** RAMageddon, whatever,
+- **[06:43](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=403s)** from our AI data center friends.
+- **[06:46](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=406s)** If you learn BGA soldering, it opens the
+- **[06:48](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=408s)** door for lots of cool hardware mods,
+- **[06:50](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=410s)** which I intend to show on this channel.
+- **[06:53](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=413s)** I'm going to do every Nvidia VRAM
+- **[06:55](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=415s)** upgrade on this channel, as well. I
+- **[06:57](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=417s)** already did the 2080 Ti. I'm going to do
+- **[07:00](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=420s)** 3070, 3080, and 4090,
+- **[07:03](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=423s)** and possibly the 4080.
+- **[07:06](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=426s)** So, stay tuned for those videos, as
+- **[07:08](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=428s)** well. Swapping out the old RAM I made in
+- **[07:10](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=430s)** my first video
+- **[07:11](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=431s)** for the ones I made today.
+- **[07:13](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=433s)** Had to mess around in the BIOS a while,
+- **[07:15](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=435s)** get the timings right.
+- **[07:17](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=437s)** This kit actually responded better to a
+- **[07:19](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=439s)** lower voltage. I used 1.4 V instead of
+- **[07:23](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=443s)** 1.45 that I used on the previous kit.
+- **[07:26](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=446s)** I ended up getting 7800 at CL38, tested
+- **[07:31](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=451s)** stable for an hour and a half.
+- **[07:33](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=453s)** For just gaming, I found that an hour
+- **[07:35](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=455s)** and a half is fine. Don't get any blue
+- **[07:37](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=457s)** screens or anything with normal use. I'm
+- **[07:39](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=459s)** not running any like CPU benchmarks. I'm
+- **[07:42](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=462s)** not really into that. Let me know you
+- **[07:44](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=464s)** guys think in the comments. Was this
+- **[07:46](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=466s)** worth it? Was it too much work?
+- **[07:48](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=468s)** And what should I do in the next video?
+- **[07:50](https://www.youtube.com/watch?v=bpT5CdOBNDU&t=470s)** Subscribe for more.

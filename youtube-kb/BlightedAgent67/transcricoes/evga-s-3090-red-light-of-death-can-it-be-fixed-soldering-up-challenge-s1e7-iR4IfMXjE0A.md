@@ -1,0 +1,257 @@
+# EVGA's 3090 "Red Light of Death": Can it be fixed? — Soldering Up Challenge S1E7
+
+- **Canal:** BlightedAgent67
+- **URL:** https://www.youtube.com/watch?v=iR4IfMXjE0A
+
+---
+
+- **[00:00](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=0s)** Para o episódio 17, pegamos uma EVGA
+- **[00:04](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=4s)** 3090. Este é o modelo bacana, a FTW 3.
+- **[00:08](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=8s)** Vendi a 4070 Ti Super por apenas 750
+- **[00:10](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=10s)** dólares, mas foi para esse cara porque
+- **[00:13](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=13s)** ele me fez um bom negócio nela.
+- **[00:16](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=16s)** Então, fiz um bom negócio para ele na
+- **[00:18](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=18s)** 4070.
+- **[00:19](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=19s)** Então, vamos começar.
+- **[00:21](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=21s)** Fazer algumas medições de resistência
+- **[00:23](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=23s)** imediatamente. Estamos em curto nos 12
+- **[00:25](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=25s)** volts.
+- **[00:26](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=26s)** Acho que o anúncio dizia que ela tinha
+- **[00:28](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=28s)** aqueles LEDs vermelhos perto dos
+- **[00:29](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=29s)** conectores de energia.
+- **[00:31](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=31s)** Então aquele fusível está queimado.
+- **[00:32](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=32s)** Vamos verificar todo o resto. Os outros
+- **[00:34](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=34s)** 12 estão bons. 5, 5 e 5 estão bons.
+- **[00:39](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=39s)** 1.8 está bom. Memória com 40 ohms está
+- **[00:42](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=42s)** boa. 4.3 está ótimo para pex.
+- **[00:45](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=45s)** 12 volts e 3.3 do slot estão bons.
+- **[00:50](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=50s)** Vou fazer uma ponte neste fusível com um
+- **[00:53](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=53s)** pingo de solda e usar meu conector de
+- **[00:55](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=55s)** oito pinos de bancada, ligado à fonte de
+- **[00:58](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=58s)** alimentação, para injetar voltagem aqui
+- **[01:01](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=61s)** .
+- **[01:02](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=62s)** E então usarei uma câmera térmica para
+- **[01:04](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=64s)** ver o que acende.
+- **[01:05](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=65s)** Estou usando 1 volt e acho que 2,5
+- **[01:08](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=68s)** amperes aqui.
+- **[01:09](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=69s)** Estou olhando a câmera térmica e um
+- **[01:11](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=71s)** MOSFET e o núcleo estão esquentando.
+- **[01:14](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=74s)** Então estou verificando o vazamento de
+- **[01:15](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=75s)** voltagem para o núcleo. Como podem ver,
+- **[01:17](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=77s)** são 0,6 volts ou 600 milivolts.
+- **[01:21](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=81s)** O que estou fazendo aqui é colocar o NV
+- **[01:23](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=83s)** VDD em curto com o terra usando a pinça
+- **[01:25](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=85s)** .
+- **[01:26](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=86s)** Como podem ver, aquele MOSFET vai
+- **[01:28](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=88s)** brilhar um pouco mais ali.
+- **[01:31](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=91s)** Então, você também pode soldar um fio do
+- **[01:33](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=93s)** trilho do núcleo ao terra. Dessa forma,
+- **[01:35](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=95s)** você não tem vazamento de voltagem para
+- **[01:37](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=97s)** o núcleo.
+- **[01:39](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=99s)** Então, se você estiver preocupado em
+- **[01:41](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=101s)** usar muita voltagem e nada esquentar na
+- **[01:43](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=103s)** câmera térmica, essa é uma boa forma de
+- **[01:45](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=105s)** fazer.
+- **[01:47](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=107s)** Mais cedo, havia aquele adesivo de QC OK
+- **[01:50](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=110s)** . Isso significa que é uma
+- **[01:51](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=111s)** recondicionada da EVGA.
+- **[01:53](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=113s)** Então acho que eles substituíram este
+- **[01:55](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=115s)** MOSFET, porque a solda não parece de
+- **[01:57](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=117s)** fábrica. E olhando o código da data,
+- **[01:59](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=119s)** este começa com um e os outros começam
+- **[02:01](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=121s)** com zero.
+- **[02:03](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=123s)** Então, vou em frente e substituir esse
+- **[02:06](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=126s)** também, porque quem sabe, talvez tenha
+- **[02:09](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=129s)** sido soldado incorretamente e causado
+- **[02:11](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=131s)** esse problema. Vou apenas marcá-lo para
+- **[02:14](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=134s)** conseguir ver mais tarde.
+- **[02:16](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=136s)** Vou colocar isso no pré-aquecedor e
+- **[02:18](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=138s)** substituir ambos os MOSFETs.
+- **[02:22](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=142s)** Retirá-los e adicionar um pouco de fluxo
+- **[02:23](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=143s)** . Eu já tinha dois preparados.
+- **[02:27](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=147s)** Soldá-los de volta. Consegui derrubar
+- **[02:30](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=150s)** alguns componentes enquanto removia o
+- **[02:32](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=152s)** primeiro.
+- **[02:34](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=154s)** Então teremos que lidar com eles mais
+- **[02:35](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=155s)** tarde.
+- **[02:36](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=156s)** Gosto de ir ao microscópio novamente e
+- **[02:38](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=158s)** pressioná-los para baixo para que toda a
+- **[02:41](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=161s)** solda saia debaixo do chip e depois
+- **[02:42](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=162s)** terei que ajustar as bordas mais tarde.
+- **[02:46](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=166s)** Vou substituir nosso fusível aqui e me
+- **[02:47](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=167s)** livrar desse excesso de solda.
+- **[02:49](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=169s)** Eu gosto dessas placas da EVGA porque
+- **[02:51](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=171s)** elas realmente têm fusíveis e ainda não
+- **[02:53](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=173s)** vi um buraco queimado em nenhuma delas.
+- **[02:56](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=176s)** Mas sempre há uma primeira vez.
+- **[02:59](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=179s)** Então, vou retirar este fusível de uma
+- **[03:02](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=182s)** placa doadora, junto com um resistor e
+- **[03:05](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=185s)** um capacitor que acabei derrubando da
+- **[03:07](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=187s)** original.
+- **[03:08](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=188s)** Eles foram soprados com o ar quente,
+- **[03:11](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=191s)** então sumiram.
+- **[03:13](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=193s)** Vou colocar esses de volta em nossa
+- **[03:16](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=196s)** placa.
+- **[03:17](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=197s)** Vou passar um pouco de solda com chumbo
+- **[03:19](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=199s)** nestes contatos.
+- **[03:20](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=200s)** Este aqui acabou saindo do lugar. Vou
+- **[03:22](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=202s)** ter que endireitá-lo.
+- **[03:25](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=205s)** Vou fixá-lo de um lado e depois venho
+- **[03:27](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=207s)** com o ar quente.
+- **[03:29](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=209s)** Fazendo o de cima primeiro, porque será
+- **[03:32](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=212s)** muito difícil entrar com o ferro de
+- **[03:34](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=214s)** solda se eu já tiver este capacitor aqui
+- **[03:36](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=216s)** embaixo no lugar.
+- **[03:40](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=220s)** Certo.
+- **[03:41](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=221s)** Vou passar o ferro nas bordas para
+- **[03:42](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=222s)** finalizar.
+- **[03:44](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=224s)** Veja que a solda criou uma ponte até o
+- **[03:46](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=226s)** chip.
+- **[03:48](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=228s)** Parece bom.
+- **[03:49](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=229s)** A placa não estava muito quente, então,
+- **[03:52](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=232s)** ao soldar nos planos de 12 volts ou
+- **[03:54](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=234s)** terra, a solda não fluiu muito bem.
+- **[03:58](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=238s)** Vou entrar com o ar quente e a pinça.
+- **[04:00](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=240s)** Quero ver os resistores ou capacitores
+- **[04:02](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=242s)** quase como se estivessem flutuando.
+- **[04:05](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=245s)** Tipo, sem um lado preso, e com uma gota
+- **[04:08](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=248s)** de solda de cada lado.
+- **[04:11](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=251s)** Não sei se estou explicando bem, mas
+- **[04:13](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=253s)** veja que este capacitor está meio preso
+- **[04:14](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=254s)** , então tive que usar o ferro para
+- **[04:16](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=256s)** garantir.
+- **[04:17](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=257s)** Agora a placa estava quente, então eles
+- **[04:19](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=259s)** fluíram muito bem.
+- **[04:22](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=262s)** Vou verificar se estão todos conectados
+- **[04:24](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=264s)** .
+- **[04:25](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=265s)** Alguns podem ser conectados entre si, se
+- **[04:28](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=268s)** estiverem no plano terra ou no de 12
+- **[04:30](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=270s)** volts, mas fica melhor se não houver
+- **[04:32](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=272s)** pontes.
+- **[04:33](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=273s)** Enfim, colocando o fusível, ar quente e
+- **[04:36](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=276s)** pinça. Nestas placas da EVGA, quando
+- **[04:39](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=279s)** elas queimam um MOSFET e um fusível, o
+- **[04:41](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=281s)** CI de gerenciamento de energia tende a
+- **[04:43](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=283s)** explodir.
+- **[04:45](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=285s)** Parece que já substituiram este na parte
+- **[04:47](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=287s)** da frente.
+- **[04:48](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=288s)** Então vou cuidar disso agora mesmo.
+- **[04:53](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=293s)** Acho que usaram solda com chumbo, porque
+- **[04:55](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=295s)** está saindo bem fácil.
+- **[04:58](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=298s)** Vamos pegar um da placa doadora.
+- **[05:00](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=300s)** Acho que eu tinha um pronto.
+- **[05:02](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=302s)** Até onde eu sei, a EVGA, estas placas
+- **[05:04](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=304s)** 3080 e 3090 FTW, são as únicas que fazem
+- **[05:07](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=307s)** isso, que queimam o PMIC quando o MOSFET
+- **[05:09](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=309s)** entra em curto ou ocorre um curto de 12
+- **[05:12](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=312s)** volts.
+- **[05:15](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=315s)** Você percebe isso pelo software, o
+- **[05:17](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=317s)** monitoramento de energia fica estranho,
+- **[05:19](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=319s)** como se estivesse marcando 1.000 volts
+- **[05:22](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=322s)** ou em repouso com uns 300 watts.
+- **[05:26](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=326s)** De qualquer forma, estamos bem na câmera
+- **[05:28](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=328s)** térmica. Essas fases que estão mais
+- **[05:30](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=330s)** brilhantes que as outras são da memória
+- **[05:32](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=332s)** , porque têm uma voltagem um pouco maior
+- **[05:34](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=334s)** e esquentam mais.
+- **[05:35](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=335s)** Vou usar um osciloscópio para verificar
+- **[05:37](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=337s)** todas as fases.
+- **[05:39](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=339s)** E então vou testar no computador, e ele
+- **[05:41](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=341s)** deu vídeo de primeira, o que é ótimo.
+- **[05:45](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=345s)** Carregar o Windows, esperar pelos
+- **[05:46](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=346s)** drivers. Depois precisamos ir ao GPU-Z,
+- **[05:49](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=349s)** olhar nossos sensores. Como podem ver, a
+- **[05:52](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=352s)** potência do slot PCIe está alta demais.
+- **[05:57](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=357s)** Nosso núcleo estaria superaquecendo
+- **[05:58](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=358s)** agora com meu pequeno dissipador de
+- **[06:00](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=360s)** teste.
+- **[06:01](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=361s)** Então algo está definitivamente errado.
+- **[06:03](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=363s)** Talvez eu tenha soldado um chip com
+- **[06:05](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=365s)** defeito. Quase consegui de primeira, mas
+- **[06:08](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=368s)** teremos que dar outra olhada nisso.
+- **[06:11](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=371s)** Vamos olhar o que substituímos primeiro
+- **[06:13](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=373s)** , e o que é isso?
+- **[06:17](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=377s)** Eu acabei derrubando esse resistor de
+- **[06:18](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=378s)** alguma forma. Ainda bem que ele ainda
+- **[06:20](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=380s)** está meio preso na placa.
+- **[06:22](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=382s)** É só soldar de volta com uma ponta de
+- **[06:25](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=385s)** ferro de solda comicamente grande, e
+- **[06:28](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=388s)** deve ficar tudo bem. Vou apenas fixar um
+- **[06:31](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=391s)** lado e depois usar o ar quente.
+- **[06:35](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=395s)** Fluindo perfeitamente para o lugar.
+- **[06:37](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=397s)** Parece que um pino aqui não foi
+- **[06:39](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=399s)** totalmente soldado, então vamos corrigir
+- **[06:41](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=401s)** isso. Voltando ao Windows, e agora
+- **[06:44](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=404s)** parece estar tudo certo. Não estamos
+- **[06:46](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=406s)** mais em 150 W de uso em repouso pelo
+- **[06:49](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=409s)** slot PCIe.
+- **[06:50](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=410s)** Então nosso chip estava bom. Eu só
+- **[06:52](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=412s)** esbarrei em um resistor. Quantos de
+- **[06:54](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=414s)** vocês viram isso e não me avisaram?
+- **[06:57](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=417s)** De qualquer forma, vou rodar o Heaven e
+- **[07:00](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=420s)** sem artefatos. Estamos superaquecendo,
+- **[07:03](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=423s)** então vamos desligar e refazer a parte
+- **[07:06](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=426s)** térmica usando pads térmicos de 2 mm
+- **[07:09](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=429s)** para a memória, 1 mm para os indutores
+- **[07:12](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=432s)** nos VRMs, ou bobinas, e 3 mm para os
+- **[07:14](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=434s)** próprios MOSFETs.
+- **[07:16](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=436s)** Estou usando PTM aqui para o núcleo, e 2
+- **[07:20](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=440s)** mm também para os chips na parte
+- **[07:22](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=442s)** traseira.
+- **[07:25](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=445s)** Pulei um ponto ali.
+- **[07:27](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=447s)** Estamos no Windows, slot X16.
+- **[07:32](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=452s)** Precisamos fazer um pequeno "burn-in"
+- **[07:33](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=453s)** para nossa folha de PTM.
+- **[07:35](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=455s)** Então todos os nossos sensores ainda
+- **[07:37](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=457s)** estão reportando corretamente.
+- **[07:39](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=459s)** Como podem ver, nosso delta não está
+- **[07:42](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=462s)** muito bom, mas este é nosso primeiro
+- **[07:44](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=464s)** ciclo de calor.
+- **[07:48](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=468s)** Acho que você precisa fazer de oito a
+- **[07:50](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=470s)** dez ciclos de calor para o PTM realmente
+- **[07:52](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=472s)** curar, ou seja lá como se chama.
+- **[07:55](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=475s)** Então o que eu gosto de fazer é colocar
+- **[07:58](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=478s)** a ventoinha no máximo, limite de energia
+- **[08:01](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=481s)** no máximo e ligar/desligar o FurMark.
+- **[08:04](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=484s)** Espero as temperaturas ficarem abaixo de
+- **[08:06](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=486s)** 40 e começo de novo.
+- **[08:08](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=488s)** Estamos com um delta de 12 a 24 ° C
+- **[08:11](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=491s)** agora.
+- **[08:12](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=492s)** Então vou rodar isso mais um pouco e
+- **[08:13](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=493s)** depois fazer mais testes de estresse.
+- **[08:15](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=495s)** Ainda parece que temos um delta de 13,
+- **[08:18](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=498s)** 12, 13 ° C, o que está bom. Isso deve
+- **[08:21](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=501s)** ficar mais estável com o passar do tempo
+- **[08:23](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=503s)** . Isso é muito melhor do que uma 7900
+- **[08:25](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=505s)** XTX. Tipo, um bom delta nela é de uns 20
+- **[08:29](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=509s)** graus.
+- **[08:30](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=510s)** Eu recomendo muito verificar o seu
+- **[08:33](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=513s)** hotspot se você estiver usando uma 7900
+- **[08:35](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=515s)** XTX, porque elas chegam a uns 110 graus
+- **[08:38](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=518s)** e sofrem thermal throttling no hotspot,
+- **[08:40](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=520s)** mesmo com o núcleo a uma média de 70.
+- **[08:44](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=524s)** Eu costumo usar uma folha PTM quando a
+- **[08:46](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=526s)** GPU tem três conectores de oito pinos ou
+- **[08:48](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=528s)** mais de 400 watts de TDP, porque a pasta
+- **[08:51](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=531s)** térmica acaba saindo com o tempo.
+- **[08:54](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=534s)** Dá menos manutenção e você não perde
+- **[08:56](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=536s)** nada em desempenho.
+- **[08:58](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=538s)** De qualquer forma, foi um reparo bem
+- **[08:59](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=539s)** direto. Apenas uma substituição de
+- **[09:01](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=541s)** MOSFET e depois a troca do PMIC.
+- **[09:05](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=545s)** Complicou um pouco por ter mexido em
+- **[09:06](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=546s)** alguns resistores, mas conseguimos no
+- **[09:08](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=548s)** final.
+- **[09:10](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=550s)** Nossas temperaturas estão boas.
+- **[09:12](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=552s)** Na 3090, a memória vai ficar um pouco
+- **[09:14](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=554s)** quente, mas isso é normal.
+- **[09:16](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=556s)** Muitos de vocês têm perguntado onde eu
+- **[09:19](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=559s)** vendo essas placas, e agora vou vender
+- **[09:21](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=561s)** na Silicon Exchange.
+- **[09:23](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=563s)** Então, quando eu postar este vídeo,
+- **[09:26](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=566s)** estarei anunciando esta 3090. Vou deixar
+- **[09:28](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=568s)** o link na descrição logo abaixo. Por
+- **[09:31](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=571s)** hoje é só. Não se esqueçam de curtir e
+- **[09:33](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=573s)** se inscrever se quiserem ver mais
+- **[09:35](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=575s)** conteúdos como este, e vejo vocês no
+- **[09:36](https://www.youtube.com/watch?v=iR4IfMXjE0A&t=576s)** próximo vídeo.

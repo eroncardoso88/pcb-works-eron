@@ -1,0 +1,206 @@
+# I Doubled The RTX 3070’s VRAM (8GB → 16GB)
+
+- **Canal:** BlightedAgent67
+- **URL:** https://www.youtube.com/watch?v=k_V5aoUO9EI
+
+---
+
+- **[00:00](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=0s)** Today, I'm going to be upgrading a 3070
+- **[00:02](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=2s)** from 8 GB to 16 GB. Have a really nice
+- **[00:06](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=6s)** EVGA 3070 here. I'm going to run
+- **[00:08](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=8s)** Superposition with the 4K optimized
+- **[00:10](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=10s)** preset, just so we can get an initial
+- **[00:12](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=12s)** score with the synthetic benchmark.
+- **[00:16](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=16s)** I have a slight overclock with 1,200 on
+- **[00:18](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=18s)** the memory and 150 on the core.
+- **[00:22](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=22s)** And here's our score. We got 12,654.
+- **[00:26](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=26s)** Now, I'm going to run the Blackmyth:
+- **[00:28](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=28s)** Wukong benchmark. This one has RT on
+- **[00:30](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=30s)** low.
+- **[00:31](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=31s)** So, there is some ray tracing, and as
+- **[00:33](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=33s)** you can see in the performance cap
+- **[00:35](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=35s)** reason, it says VREL or voltage. So,
+- **[00:38](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=38s)** we're hitting max voltage. We're not
+- **[00:40](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=40s)** power limited here like we were in the
+- **[00:41](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=41s)** Superposition run. The FPS is anywhere
+- **[00:44](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=44s)** from like 51 to the high 60s. Got it off
+- **[00:47](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=47s)** of the test bench. Now, I'm going to
+- **[00:49](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=49s)** disassemble it to get to the PCB.
+- **[00:52](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=52s)** Going to have to get rid of the thermal
+- **[00:54](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=54s)** pads, and they use a
+- **[00:56](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=56s)** PTM sheet or whatever, some sort of
+- **[00:58](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=58s)** phase change on the core. It's much
+- **[01:00](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=60s)** easier to clean off the core when it's
+- **[01:01](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=61s)** warmed up, so I'm going to go ahead and
+- **[01:03](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=63s)** clean it off once the board is
+- **[01:05](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=65s)** preheated. As the board warms up, I'm
+- **[01:08](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=68s)** going to put some flux under all the
+- **[01:09](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=69s)** chips. So, all eight of these chips,
+- **[01:12](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=72s)** they're 1 GB Samsung.
+- **[01:15](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=75s)** So, gives us our 8 GB, and we're going
+- **[01:17](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=77s)** to replace all of them with 2 GB Samsung
+- **[01:20](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=80s)** chips.
+- **[01:21](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=81s)** So, bringing it from 8 to 16.
+- **[01:24](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=84s)** There's no way to go from 8 to 12 or 8
+- **[01:27](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=87s)** to 10. In this case, it has to be 8 to
+- **[01:29](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=89s)** 16. For GDDR6, there's only 1 GB and 2
+- **[01:33](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=93s)** GB capacity per chip. Same with GDDR6X.
+- **[01:39](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=99s)** GDDR7,
+- **[01:40](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=100s)** I believe has a 2 GB and a 3 GB. They're
+- **[01:43](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=103s)** probably going to come out with four and
+- **[01:46](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=106s)** six or eight, whatever, in the future
+- **[01:48](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=108s)** for that. Although the pinouts of the
+- **[01:50](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=110s)** chips can be compatible, like a lot of
+- **[01:53](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=113s)** people want to upgrade a 3090 to 48 GB
+- **[01:56](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=116s)** using 24 2 GB chips. But, if the BIOS
+- **[02:01](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=121s)** doesn't load, like it's just not going
+- **[02:03](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=123s)** to work. So, same thing goes for all
+- **[02:06](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=126s)** cards. Like, "Oh, can you upgrade this
+- **[02:08](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=128s)** to this?" Well, if the BIOS recognizes
+- **[02:11](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=131s)** it, yes. If it doesn't,
+- **[02:13](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=133s)** I mean, you're just wasting your time.
+- **[02:15](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=135s)** Why this upgrade works is because the
+- **[02:17](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=137s)** timings for the 2 GB Samsung chips are
+- **[02:19](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=139s)** already written in the BIOS, same with
+- **[02:22](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=142s)** the 20 series.
+- **[02:24](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=144s)** But, this BIOS is unstable if you don't
+- **[02:27](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=147s)** have a setting set in the Nvidia control
+- **[02:30](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=150s)** panel, which I'll show you later.
+- **[02:32](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=152s)** It'll essentially just black screen once
+- **[02:34](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=154s)** the card clocks up and then down clocks.
+- **[02:38](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=158s)** So, you need to have that set. So, this
+- **[02:40](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=160s)** isn't a perfect perfectly stable one
+- **[02:42](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=162s)** like the 3080 and the 2080 Ti. I cleaned
+- **[02:45](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=165s)** up all the solder left by removing the
+- **[02:47](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=167s)** original chips, and then I added more
+- **[02:50](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=170s)** flux, and then put our new chips on. I'm
+- **[02:52](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=172s)** going through with the hot air and the
+- **[02:54](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=174s)** dental pick, tapping each chip to make
+- **[02:56](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=176s)** sure the solder is molten underneath.
+- **[02:59](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=179s)** Got it off the preheater, cooled off a
+- **[03:01](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=181s)** little. Just measuring the voltage
+- **[03:03](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=183s)** rails, making sure nothing's shorted.
+- **[03:05](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=185s)** 1.8
+- **[03:07](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=187s)** is good.
+- **[03:09](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=189s)** And then,
+- **[03:10](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=190s)** memory here.
+- **[03:11](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=191s)** Those are the voltage rails that connect
+- **[03:13](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=193s)** to the memory chips. So, if any of those
+- **[03:15](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=195s)** are shorted,
+- **[03:17](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=197s)** a chip is bridged underneath or was dead
+- **[03:20](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=200s)** to begin with.
+- **[03:22](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=202s)** Running a memory test.
+- **[03:23](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=203s)** Everything looks good.
+- **[03:25](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=205s)** Get a fail.
+- **[03:27](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=207s)** So, I must have not given enough heat.
+- **[03:29](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=209s)** Yeah, and we're looking at D1.
+- **[03:32](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=212s)** Going to have to reflow that chip. As
+- **[03:34](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=214s)** you can see here, it's showing the strap
+- **[03:36](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=216s)** configuration cuz we haven't changed it.
+- **[03:38](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=218s)** It's still on the Samsung 1 GB, and we
+- **[03:41](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=221s)** need to change it to six or the Samsung
+- **[03:44](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=224s)** 2 GB. Since there's no board view for
+- **[03:47](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=227s)** this card specifically, uh I had to
+- **[03:49](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=229s)** search around a lot to figure out which
+- **[03:51](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=231s)** ones are the actual strap resistors. We
+- **[03:54](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=234s)** need to change straps two and straps one
+- **[03:57](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=237s)** from low to high.
+- **[04:00](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=240s)** So, for Samsung 1 GB, the strap is 000.
+- **[04:06](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=246s)** So, all three straps, straps 0, 1, and 2
+- **[04:10](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=250s)** are pulled down to the ground or zero.
+- **[04:14](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=254s)** For our 2 GB configuration or strap six,
+- **[04:17](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=257s)** it's a binary code.
+- **[04:19](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=259s)** So, we need strap two and strap one to
+- **[04:22](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=262s)** be high or pulled up to 1.8 V.
+- **[04:26](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=266s)** At the top, you can see I have the
+- **[04:27](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=267s)** decimal value of the binary digit. So,
+- **[04:30](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=270s)** if we have a three-digit binary number,
+- **[04:33](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=273s)** the biggest number we can have is seven.
+- **[04:35](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=275s)** So, that would be 111. So, we want six.
+- **[04:38](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=278s)** So, that's just 110
+- **[04:40](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=280s)** or 4 + 2 + 0. Verifying my connections
+- **[04:44](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=284s)** here with the multimeter, making sure
+- **[04:46](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=286s)** everything's soldered properly. Then,
+- **[04:47](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=287s)** I'm going to go ahead and run a memory
+- **[04:49](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=289s)** test again.
+- **[04:50](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=290s)** I already reflowed D1 off camera.
+- **[04:53](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=293s)** It's running faster this time. We got a
+- **[04:55](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=295s)** pass. I'm getting the display out of the
+- **[04:57](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=297s)** motherboard through the integrated
+- **[04:59](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=299s)** graphics.
+- **[05:00](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=300s)** Checking, making sure the driver's
+- **[05:02](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=302s)** installed properly. And then, I'm going
+- **[05:03](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=303s)** to go to the Nvidia control panel,
+- **[05:05](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=305s)** manage 3D settings.
+- **[05:08](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=308s)** Going to go ahead and do power
+- **[05:10](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=310s)** management. And we're going to set that
+- **[05:12](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=312s)** to prefer maximum performance. If this
+- **[05:14](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=314s)** is not set,
+- **[05:16](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=316s)** you'll get that black screen issue when
+- **[05:18](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=318s)** it down clocks.
+- **[05:20](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=320s)** So, make sure to have this set or else
+- **[05:22](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=322s)** you'll just crash on boot essentially.
+- **[05:24](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=324s)** Then, we're going to go ahead and check
+- **[05:25](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=325s)** the BIOS. Make sure our straps are set
+- **[05:28](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=328s)** correctly,
+- **[05:29](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=329s)** which they are. You can see now it's set
+- **[05:31](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=331s)** to six.
+- **[05:33](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=333s)** So, that was all done correctly. I
+- **[05:35](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=335s)** restarted my test bench, getting the
+- **[05:37](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=337s)** picture out of the 3070 now. And the 16
+- **[05:40](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=340s)** GB is showing up correctly. Samsung.
+- **[05:43](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=343s)** Everything looks good.
+- **[05:44](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=344s)** Got all of our sensors. The FTW3 cards
+- **[05:48](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=348s)** have a bunch of extra sensors showing
+- **[05:49](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=349s)** your memory and even VRM temperatures,
+- **[05:52](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=352s)** which is really nice.
+- **[05:54](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=354s)** Going to go ahead and clean this up.
+- **[05:57](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=357s)** Going to get some new thermal pads.
+- **[05:58](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=358s)** These are 2 mm.
+- **[06:01](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=361s)** Get this all back together so we can run
+- **[06:04](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=364s)** some after benchmarks
+- **[06:06](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=366s)** compared it against the before.
+- **[06:09](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=369s)** Now we're all done, plugged in through
+- **[06:10](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=370s)** the X16 slot.
+- **[06:12](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=372s)** Going to set the same overclock from the
+- **[06:14](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=374s)** last time, 150 and 1200 on memory. Then
+- **[06:17](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=377s)** going to go run Superposition. I'm not
+- **[06:20](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=380s)** expecting a higher score than we had
+- **[06:21](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=381s)** before because we weren't VRAM limited
+- **[06:24](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=384s)** at 8 GB. So, moving it up to 16 isn't
+- **[06:27](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=387s)** really going to help anything.
+- **[06:29](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=389s)** The benefits will really just be in
+- **[06:31](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=391s)** gaming when you're running out of
+- **[06:33](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=393s)** memory. We actually got 200 points
+- **[06:35](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=395s)** lower.
+- **[06:37](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=397s)** My theory is that the extra memory, the
+- **[06:40](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=400s)** 8 GB extra, is using a little bit more
+- **[06:43](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=403s)** power.
+- **[06:44](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=404s)** And you can see we're hitting that green
+- **[06:46](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=406s)** power limit. So,
+- **[06:48](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=408s)** let me know what you guys think why we
+- **[06:50](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=410s)** get a lower score. I tested it a few
+- **[06:52](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=412s)** times and it was consistently around
+- **[06:54](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=414s)** that every time.
+- **[06:56](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=416s)** Running the Blacksmith Wukong benchmark,
+- **[06:58](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=418s)** we're getting essentially the exact same
+- **[07:01](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=421s)** FPS. I think the lowest was around 51
+- **[07:04](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=424s)** and the highest maybe 68. I'm planning
+- **[07:08](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=428s)** on doing more testing on this 3070 and
+- **[07:10](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=430s)** the 3080 I made with the 20 GB mod.
+- **[07:14](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=434s)** And also, I'm going to be doing the 4090
+- **[07:17](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=437s)** 48 GB upgrade coming soon.
+- **[07:20](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=440s)** So, let me know what I should run on
+- **[07:22](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=442s)** those cards to fully test them.
+- **[07:25](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=445s)** Like what games I should run or LLM
+- **[07:27](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=447s)** stuff that I should run.
+- **[07:29](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=449s)** And of course, I'm continuing on that
+- **[07:31](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=451s)** soldering up challenge trying to get
+- **[07:33](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=453s)** that 4090.
+- **[07:34](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=454s)** So, subscribe so you won't miss that
+- **[07:36](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=456s)** next one.
+- **[07:37](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=457s)** I'll leave affiliate links that will
+- **[07:38](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=458s)** directly support this channel to the
+- **[07:41](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=461s)** chips that I bought along with all the
+- **[07:43](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=463s)** tools I use in this video in the
+- **[07:45](https://www.youtube.com/watch?v=k_V5aoUO9EI&t=465s)** description.

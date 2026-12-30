@@ -1,0 +1,259 @@
+# I Put a 3060 Ti Core on a 4070 Ti Board. Does It Work? (Free GPU Giveaway)
+
+- **Canal:** BlightedAgent67
+- **URL:** https://www.youtube.com/watch?v=XGViJCLys3A
+
+---
+
+- **[00:00](https://www.youtube.com/watch?v=XGViJCLys3A&t=0s)** Hoje, vou trocar uma placa da série 30
+- **[00:02](https://www.youtube.com/watch?v=XGViJCLys3A&t=2s)** para uma da série 40. Vou sortear esta
+- **[00:05](https://www.youtube.com/watch?v=XGViJCLys3A&t=5s)** placa quando atingir 25.000 inscritos,
+- **[00:08](https://www.youtube.com/watch?v=XGViJCLys3A&t=8s)** então não deixe de assistir até o fim
+- **[00:10](https://www.youtube.com/watch?v=XGViJCLys3A&t=10s)** para saber como participar.
+- **[00:13](https://www.youtube.com/watch?v=XGViJCLys3A&t=13s)** Nunca fiz essa troca de placa antes, mas
+- **[00:16](https://www.youtube.com/watch?v=XGViJCLys3A&t=16s)** uma 3070 Ti deve ser compatível com a
+- **[00:18](https://www.youtube.com/watch?v=XGViJCLys3A&t=18s)** placa da 4070 Ti.
+- **[00:20](https://www.youtube.com/watch?v=XGViJCLys3A&t=20s)** Aqui está nossa placa da 4070 e elas são
+- **[00:22](https://www.youtube.com/watch?v=XGViJCLys3A&t=22s)** muito, muito parecidas.
+- **[00:24](https://www.youtube.com/watch?v=XGViJCLys3A&t=24s)** Nossa 3070 não dá vídeo e temos erros no
+- **[00:28](https://www.youtube.com/watch?v=XGViJCLys3A&t=28s)** chip A0.
+- **[00:29](https://www.youtube.com/watch?v=XGViJCLys3A&t=29s)** Então, vou marcar esse chip e remover o
+- **[00:32](https://www.youtube.com/watch?v=XGViJCLys3A&t=32s)** núcleo e a memória. Aqui está apenas o
+- **[00:35](https://www.youtube.com/watch?v=XGViJCLys3A&t=35s)** reballing do núcleo, e também preparei
+- **[00:37](https://www.youtube.com/watch?v=XGViJCLys3A&t=37s)** os oito chips de memória.
+- **[00:40](https://www.youtube.com/watch?v=XGViJCLys3A&t=40s)** Mas antes de soldá-los na placa, há
+- **[00:42](https://www.youtube.com/watch?v=XGViJCLys3A&t=42s)** algumas coisas que precisamos fazer na
+- **[00:44](https://www.youtube.com/watch?v=XGViJCLys3A&t=44s)** placa da 4070 Ti para prepará-la.
+- **[00:47](https://www.youtube.com/watch?v=XGViJCLys3A&t=47s)** A série 40 tem 1,2 V, como você pode ver
+- **[00:49](https://www.youtube.com/watch?v=XGViJCLys3A&t=49s)** aqui, e isso vai apenas para o núcleo.
+- **[00:52](https://www.youtube.com/watch?v=XGViJCLys3A&t=52s)** Ela tem 1,8 V separados para a memória.
+- **[00:55](https://www.youtube.com/watch?v=XGViJCLys3A&t=55s)** Este chip aqui, o UP9628P, produz nossos
+- **[00:59](https://www.youtube.com/watch?v=XGViJCLys3A&t=59s)** 1,2 V, e é o mesmo chip usado nas placas
+- **[01:02](https://www.youtube.com/watch?v=XGViJCLys3A&t=62s)** da série 30 para produzir 1,8 V. Então,
+- **[01:06](https://www.youtube.com/watch?v=XGViJCLys3A&t=66s)** descobri que a única diferença está no
+- **[01:09](https://www.youtube.com/watch?v=XGViJCLys3A&t=69s)** circuito de feedback.
+- **[01:12](https://www.youtube.com/watch?v=XGViJCLys3A&t=72s)** As placas da série 40 usam um resistor
+- **[01:15](https://www.youtube.com/watch?v=XGViJCLys3A&t=75s)** de 10K ohms bem aqui, e as da série 30
+- **[01:19](https://www.youtube.com/watch?v=XGViJCLys3A&t=79s)** usam um resistor de 4,99 K.
+- **[01:22](https://www.youtube.com/watch?v=XGViJCLys3A&t=82s)** Então, ao trocá-los—peguei um de uma
+- **[01:25](https://www.youtube.com/watch?v=XGViJCLys3A&t=85s)** placa doadora—isso deve produzir nossos
+- **[01:28](https://www.youtube.com/watch?v=XGViJCLys3A&t=88s)** 1,8 V desejados.
+- **[01:31](https://www.youtube.com/watch?v=XGViJCLys3A&t=91s)** Apenas fixe-o em uma extremidade e
+- **[01:32](https://www.youtube.com/watch?v=XGViJCLys3A&t=92s)** finalize com ar quente.
+- **[01:34](https://www.youtube.com/watch?v=XGViJCLys3A&t=94s)** Agora, ligando a placa, você pode ver
+- **[01:37](https://www.youtube.com/watch?v=XGViJCLys3A&t=97s)** que temos 1,8 V ali.
+- **[01:38](https://www.youtube.com/watch?v=XGViJCLys3A&t=98s)** Medindo no chip da BIOS, temos outros
+- **[01:41](https://www.youtube.com/watch?v=XGViJCLys3A&t=101s)** 1,8 V e, medindo a continuidade, eles
+- **[01:44](https://www.youtube.com/watch?v=XGViJCLys3A&t=104s)** estão em planos diferentes.
+- **[01:47](https://www.youtube.com/watch?v=XGViJCLys3A&t=107s)** Então, está lendo alta resistência e, no
+- **[01:50](https://www.youtube.com/watch?v=XGViJCLys3A&t=110s)** modo de voltagem, podemos ver que a
+- **[01:53](https://www.youtube.com/watch?v=XGViJCLys3A&t=113s)** diferença entre eles é de 42 mV.
+- **[01:57](https://www.youtube.com/watch?v=XGViJCLys3A&t=117s)** Este aqui está 1,831 e o outro 1,789. O
+- **[02:01](https://www.youtube.com/watch?v=XGViJCLys3A&t=121s)** que estou fazendo agora é verificar a
+- **[02:03](https://www.youtube.com/watch?v=XGViJCLys3A&t=123s)** configuração de strap na placa da 4070.
+- **[02:06](https://www.youtube.com/watch?v=XGViJCLys3A&t=126s)** Todos os straps são apenas um conjunto
+- **[02:09](https://www.youtube.com/watch?v=XGViJCLys3A&t=129s)** de resistores conectados à GPU e o outro
+- **[02:12](https://www.youtube.com/watch?v=XGViJCLys3A&t=132s)** lado ao terra ou a 1,8 V, o que gera um
+- **[02:15](https://www.youtube.com/watch?v=XGViJCLys3A&t=135s)** código binário, zero ou um; zero no
+- **[02:18](https://www.youtube.com/watch?v=XGViJCLys3A&t=138s)** terra, um em 1,8.
+- **[02:20](https://www.youtube.com/watch?v=XGViJCLys3A&t=140s)** Os straps informam à GPU que tipo de
+- **[02:22](https://www.youtube.com/watch?v=XGViJCLys3A&t=142s)** memória está na placa.
+- **[02:25](https://www.youtube.com/watch?v=XGViJCLys3A&t=145s)** Ou seja, o fabricante e a capacidade.
+- **[02:28](https://www.youtube.com/watch?v=XGViJCLys3A&t=148s)** Então, Micron, SK Hynix ou Samsung, e
+- **[02:30](https://www.youtube.com/watch?v=XGViJCLys3A&t=150s)** depois um ou dois gigabytes. No nosso
+- **[02:33](https://www.youtube.com/watch?v=XGViJCLys3A&t=153s)** caso, é um gigabyte GDDR6X e Micron.
+- **[02:37](https://www.youtube.com/watch?v=XGViJCLys3A&t=157s)** Então, vou copiar os da nossa placa 3070
+- **[02:40](https://www.youtube.com/watch?v=XGViJCLys3A&t=160s)** Ti e alterar esses resistores nesta
+- **[02:43](https://www.youtube.com/watch?v=XGViJCLys3A&t=163s)** placa para refletir isso.
+- **[02:46](https://www.youtube.com/watch?v=XGViJCLys3A&t=166s)** Olhando para o esquema da placa, o strap
+- **[02:48](https://www.youtube.com/watch?v=XGViJCLys3A&t=168s)** um está no terra e precisamos movê-lo
+- **[02:50](https://www.youtube.com/watch?v=XGViJCLys3A&t=170s)** para 1.8, e o strap zero está em 1.8 e
+- **[02:52](https://www.youtube.com/watch?v=XGViJCLys3A&t=172s)** precisamos movê-lo para o terra.
+- **[02:55](https://www.youtube.com/watch?v=XGViJCLys3A&t=175s)** Esses são os dois únicos resistores que
+- **[02:57](https://www.youtube.com/watch?v=XGViJCLys3A&t=177s)** estavam diferentes na nossa configuração
+- **[02:58](https://www.youtube.com/watch?v=XGViJCLys3A&t=178s)** de strap.
+- **[03:00](https://www.youtube.com/watch?v=XGViJCLys3A&t=180s)** Então, agora vou voltar para a placa e
+- **[03:01](https://www.youtube.com/watch?v=XGViJCLys3A&t=181s)** trocá-los.
+- **[03:03](https://www.youtube.com/watch?v=XGViJCLys3A&t=183s)** Está exatamente como no nosso esquema, o
+- **[03:05](https://www.youtube.com/watch?v=XGViJCLys3A&t=185s)** que é perfeito.
+- **[03:06](https://www.youtube.com/watch?v=XGViJCLys3A&t=186s)** Então, vamos removê-los e trocá-los de
+- **[03:10](https://www.youtube.com/watch?v=XGViJCLys3A&t=190s)** lugar, e isso deve nos dar nossa
+- **[03:13](https://www.youtube.com/watch?v=XGViJCLys3A&t=193s)** configuração de strap da 3070 Ti ou
+- **[03:17](https://www.youtube.com/watch?v=XGViJCLys3A&t=197s)** nosso um gigabyte de Micron GDDR6X.
+- **[03:21](https://www.youtube.com/watch?v=XGViJCLys3A&t=201s)** Coloque-os no lugar e faça uma pequena
+- **[03:23](https://www.youtube.com/watch?v=XGViJCLys3A&t=203s)** limpeza. Agora estamos prontos para
+- **[03:25](https://www.youtube.com/watch?v=XGViJCLys3A&t=205s)** soldar nossos chips na placa.
+- **[03:27](https://www.youtube.com/watch?v=XGViJCLys3A&t=207s)** Aplique um pouco de fluxo e espalhe com
+- **[03:29](https://www.youtube.com/watch?v=XGViJCLys3A&t=209s)** um pincel.
+- **[03:31](https://www.youtube.com/watch?v=XGViJCLys3A&t=211s)** E então preciso alinhar o núcleo e os
+- **[03:33](https://www.youtube.com/watch?v=XGViJCLys3A&t=213s)** chips de memória.
+- **[03:35](https://www.youtube.com/watch?v=XGViJCLys3A&t=215s)** Tive sorte com esta placa de 4070 Ti,
+- **[03:37](https://www.youtube.com/watch?v=XGViJCLys3A&t=217s)** porque às vezes aqueles dois chips
+- **[03:39](https://www.youtube.com/watch?v=XGViJCLys3A&t=219s)** superiores não têm os resistores e
+- **[03:42](https://www.youtube.com/watch?v=XGViJCLys3A&t=222s)** capacitores soldados, mas este tinha,
+- **[03:44](https://www.youtube.com/watch?v=XGViJCLys3A&t=224s)** então não preciso adicionar nada extra.
+- **[03:47](https://www.youtube.com/watch?v=XGViJCLys3A&t=227s)** Faça as medições, certifique-se de que
+- **[03:48](https://www.youtube.com/watch?v=XGViJCLys3A&t=228s)** não há nada em curto.
+- **[03:51](https://www.youtube.com/watch?v=XGViJCLys3A&t=231s)** E até agora está tudo bem.
+- **[03:53](https://www.youtube.com/watch?v=XGViJCLys3A&t=233s)** Então, vou seguir em frente e alimentar
+- **[03:55](https://www.youtube.com/watch?v=XGViJCLys3A&t=235s)** a placa usando minha fonte de bancada.
+- **[03:57](https://www.youtube.com/watch?v=XGViJCLys3A&t=237s)** Temos ambos os 1.8, temos o núcleo,
+- **[03:59](https://www.youtube.com/watch?v=XGViJCLys3A&t=239s)** temos a memória e temos o PCIe, então
+- **[04:01](https://www.youtube.com/watch?v=XGViJCLys3A&t=241s)** essas são todas as nossas voltagens.
+- **[04:04](https://www.youtube.com/watch?v=XGViJCLys3A&t=244s)** Há uma BIOS de 4070 Ti aqui, então
+- **[04:06](https://www.youtube.com/watch?v=XGViJCLys3A&t=246s)** precisamos gravar a 3070 Ti correta.
+- **[04:09](https://www.youtube.com/watch?v=XGViJCLys3A&t=249s)** Eu escolhi a da Ventus.
+- **[04:11](https://www.youtube.com/watch?v=XGViJCLys3A&t=251s)** E está gravada. Vou reiniciar e ela não
+- **[04:15](https://www.youtube.com/watch?v=XGViJCLys3A&t=255s)** deu vídeo.
+- **[04:17](https://www.youtube.com/watch?v=XGViJCLys3A&t=257s)** E temos um erro em cada um dos chips.
+- **[04:20](https://www.youtube.com/watch?v=XGViJCLys3A&t=260s)** Isso significa que ou nosso núcleo está
+- **[04:23](https://www.youtube.com/watch?v=XGViJCLys3A&t=263s)** morto, nossos straps estão errados—o que
+- **[04:25](https://www.youtube.com/watch?v=XGViJCLys3A&t=265s)** , ao verificar o arquivo bios.log,
+- **[04:27](https://www.youtube.com/watch?v=XGViJCLys3A&t=267s)** podemos ver que nossos straps estão de
+- **[04:30](https://www.youtube.com/watch?v=XGViJCLys3A&t=270s)** fato corretos e sendo lidos
+- **[04:31](https://www.youtube.com/watch?v=XGViJCLys3A&t=271s)** adequadamente—ou isso significa que
+- **[04:33](https://www.youtube.com/watch?v=XGViJCLys3A&t=273s)** nossa placa não é compatível e há chips
+- **[04:36](https://www.youtube.com/watch?v=XGViJCLys3A&t=276s)** de memória conectados de forma diferente
+- **[04:38](https://www.youtube.com/watch?v=XGViJCLys3A&t=278s)** ao núcleo do que em uma 3070 Ti padrão.
+- **[04:42](https://www.youtube.com/watch?v=XGViJCLys3A&t=282s)** Os straps estão bons e, olhando uma 3070
+- **[04:46](https://www.youtube.com/watch?v=XGViJCLys3A&t=286s)** Ti e uma 4070 Ti lado a lado, posso ver
+- **[04:49](https://www.youtube.com/watch?v=XGViJCLys3A&t=289s)** que a placa é, de fato, diferente.
+- **[04:52](https://www.youtube.com/watch?v=XGViJCLys3A&t=292s)** Eu deveria ter verificado isso antes de
+- **[04:55](https://www.youtube.com/watch?v=XGViJCLys3A&t=295s)** prosseguir.
+- **[04:56](https://www.youtube.com/watch?v=XGViJCLys3A&t=296s)** Mas, felizmente, vi um vídeo de outro
+- **[04:59](https://www.youtube.com/watch?v=XGViJCLys3A&t=299s)** cara que tentou exatamente a mesma coisa
+- **[05:02](https://www.youtube.com/watch?v=XGViJCLys3A&t=302s)** e ele conseguiu fazer funcionar com uma
+- **[05:04](https://www.youtube.com/watch?v=XGViJCLys3A&t=304s)** 3060 Ti. Vou deixar o link do vídeo na
+- **[05:07](https://www.youtube.com/watch?v=XGViJCLys3A&t=307s)** descrição. Então, agora preciso remover
+- **[05:09](https://www.youtube.com/watch?v=XGViJCLys3A&t=309s)** este núcleo, porque não vai funcionar.
+- **[05:12](https://www.youtube.com/watch?v=XGViJCLys3A&t=312s)** Vou limpar a placa e colocar este núcleo
+- **[05:14](https://www.youtube.com/watch?v=XGViJCLys3A&t=314s)** de volta na placa original.
+- **[05:18](https://www.youtube.com/watch?v=XGViJCLys3A&t=318s)** Então, agora tenho uma 3070 Ti
+- **[05:19](https://www.youtube.com/watch?v=XGViJCLys3A&t=319s)** funcionando.
+- **[05:21](https://www.youtube.com/watch?v=XGViJCLys3A&t=321s)** Não vai ser em uma placa da série 40,
+- **[05:23](https://www.youtube.com/watch?v=XGViJCLys3A&t=323s)** mas fazer o quê?
+- **[05:25](https://www.youtube.com/watch?v=XGViJCLys3A&t=325s)** Alguns dias depois, comprei esta 3060 Ti
+- **[05:28](https://www.youtube.com/watch?v=XGViJCLys3A&t=328s)** .
+- **[05:29](https://www.youtube.com/watch?v=XGViJCLys3A&t=329s)** Bem queimado ali por causa das fases de
+- **[05:30](https://www.youtube.com/watch?v=XGViJCLys3A&t=330s)** memória esquentando muito.
+- **[05:32](https://www.youtube.com/watch?v=XGViJCLys3A&t=332s)** Vou trocar o núcleo.
+- **[05:35](https://www.youtube.com/watch?v=XGViJCLys3A&t=335s)** Então, primeiro precisamos dessoldar o
+- **[05:36](https://www.youtube.com/watch?v=XGViJCLys3A&t=336s)** núcleo.
+- **[05:38](https://www.youtube.com/watch?v=XGViJCLys3A&t=338s)** Esta aqui tem nossa memória SK Hynix
+- **[05:40](https://www.youtube.com/watch?v=XGViJCLys3A&t=340s)** X005, que está toda ruim.
+- **[05:43](https://www.youtube.com/watch?v=XGViJCLys3A&t=343s)** Então, toda essa memória precisa ser
+- **[05:44](https://www.youtube.com/watch?v=XGViJCLys3A&t=344s)** substituída de qualquer forma.
+- **[05:46](https://www.youtube.com/watch?v=XGViJCLys3A&t=346s)** Refazendo as esferas do núcleo e
+- **[05:49](https://www.youtube.com/watch?v=XGViJCLys3A&t=349s)** soldando de volta na nossa placa 4070.
+- **[05:53](https://www.youtube.com/watch?v=XGViJCLys3A&t=353s)** Bem fácil.
+- **[05:54](https://www.youtube.com/watch?v=XGViJCLys3A&t=354s)** Então, certamente funciona desta vez.
+- **[05:56](https://www.youtube.com/watch?v=XGViJCLys3A&t=356s)** Estamos no segundo núcleo.
+- **[05:59](https://www.youtube.com/watch?v=XGViJCLys3A&t=359s)** A 3070 estava funcionando bem, então o
+- **[06:01](https://www.youtube.com/watch?v=XGViJCLys3A&t=361s)** núcleo não estava morto.
+- **[06:03](https://www.youtube.com/watch?v=XGViJCLys3A&t=363s)** É apenas incompatível e a BIOS não
+- **[06:05](https://www.youtube.com/watch?v=XGViJCLys3A&t=365s)** funcionou na primeira vez.
+- **[06:09](https://www.youtube.com/watch?v=XGViJCLys3A&t=369s)** Tente novamente.
+- **[06:11](https://www.youtube.com/watch?v=XGViJCLys3A&t=371s)** E funcionou. Vamos reiniciar.
+- **[06:13](https://www.youtube.com/watch?v=XGViJCLys3A&t=373s)** E temos um erro de memória. Isso é no B
+- **[06:16](https://www.youtube.com/watch?v=XGViJCLys3A&t=376s)** 1.
+- **[06:17](https://www.youtube.com/watch?v=XGViJCLys3A&t=377s)** Havia alguns pads rompidos sob o núcleo
+- **[06:19](https://www.youtube.com/watch?v=XGViJCLys3A&t=379s)** .
+- **[06:20](https://www.youtube.com/watch?v=XGViJCLys3A&t=380s)** Então suspeito que seja esse o problema
+- **[06:22](https://www.youtube.com/watch?v=XGViJCLys3A&t=382s)** .
+- **[06:23](https://www.youtube.com/watch?v=XGViJCLys3A&t=383s)** E medindo nossas linhas de dados,
+- **[06:25](https://www.youtube.com/watch?v=XGViJCLys3A&t=385s)** encontrei uma linha de comando que não
+- **[06:27](https://www.youtube.com/watch?v=XGViJCLys3A&t=387s)** estava conectada ao núcleo. Então, após
+- **[06:30](https://www.youtube.com/watch?v=XGViJCLys3A&t=390s)** um rápido reballing do núcleo, agora
+- **[06:32](https://www.youtube.com/watch?v=XGViJCLys3A&t=392s)** temos um erro em cada chip. Exatamente o
+- **[06:35](https://www.youtube.com/watch?v=XGViJCLys3A&t=395s)** que eu queria.
+- **[06:36](https://www.youtube.com/watch?v=XGViJCLys3A&t=396s)** Então, depois de mexer bastante,
+- **[06:38](https://www.youtube.com/watch?v=XGViJCLys3A&t=398s)** encontrei uma BIOS que realmente
+- **[06:39](https://www.youtube.com/watch?v=XGViJCLys3A&t=399s)** funcionaria.
+- **[06:41](https://www.youtube.com/watch?v=XGViJCLys3A&t=401s)** E eu a carreguei.
+- **[06:43](https://www.youtube.com/watch?v=XGViJCLys3A&t=403s)** E deu post.
+- **[06:45](https://www.youtube.com/watch?v=XGViJCLys3A&t=405s)** Então, depois de horas infinitas mexendo
+- **[06:47](https://www.youtube.com/watch?v=XGViJCLys3A&t=407s)** neste projeto, finalmente consegui uma
+- **[06:49](https://www.youtube.com/watch?v=XGViJCLys3A&t=409s)** imagem da placa.
+- **[06:51](https://www.youtube.com/watch?v=XGViJCLys3A&t=411s)** Então, o que vou fazer agora é refazer
+- **[06:54](https://www.youtube.com/watch?v=XGViJCLys3A&t=414s)** as térmicas, limpar todo o fluxo de todo
+- **[06:56](https://www.youtube.com/watch?v=XGViJCLys3A&t=416s)** o retrabalho que venho fazendo.
+- **[06:58](https://www.youtube.com/watch?v=XGViJCLys3A&t=418s)** E deixar isso pronto para um teste de
+- **[07:00](https://www.youtube.com/watch?v=XGViJCLys3A&t=420s)** estresse.
+- **[07:02](https://www.youtube.com/watch?v=XGViJCLys3A&t=422s)** Meu canal explodiu recentemente nestes
+- **[07:04](https://www.youtube.com/watch?v=XGViJCLys3A&t=424s)** últimos meses. Então, queria retribuir a
+- **[07:07](https://www.youtube.com/watch?v=XGViJCLys3A&t=427s)** vocês.
+- **[07:08](https://www.youtube.com/watch?v=XGViJCLys3A&t=428s)** Assim que atingir 25.000 inscritos, vou
+- **[07:10](https://www.youtube.com/watch?v=XGViJCLys3A&t=430s)** sortear esta placa.
+- **[07:12](https://www.youtube.com/watch?v=XGViJCLys3A&t=432s)** Tudo o que você precisa fazer é deixar
+- **[07:14](https://www.youtube.com/watch?v=XGViJCLys3A&t=434s)** um comentário. Não é necessário comprar
+- **[07:16](https://www.youtube.com/watch?v=XGViJCLys3A&t=436s)** nada.
+- **[07:18](https://www.youtube.com/watch?v=XGViJCLys3A&t=438s)** E depois que eu atingir a marca de
+- **[07:20](https://www.youtube.com/watch?v=XGViJCLys3A&t=440s)** 25.000 inscritos, vou escolher um
+- **[07:22](https://www.youtube.com/watch?v=XGViJCLys3A&t=442s)** comentário.
+- **[07:23](https://www.youtube.com/watch?v=XGViJCLys3A&t=443s)** Vou fixá-lo e responder a você. Se o seu
+- **[07:25](https://www.youtube.com/watch?v=XGViJCLys3A&t=445s)** comentário não estiver fixado, você não
+- **[07:27](https://www.youtube.com/watch?v=XGViJCLys3A&t=447s)** ganhou. Portanto, cuidado com quaisquer
+- **[07:29](https://www.youtube.com/watch?v=XGViJCLys3A&t=449s)** golpes tentando se passar pela minha
+- **[07:30](https://www.youtube.com/watch?v=XGViJCLys3A&t=450s)** conta. Só envio para os EUA e você deve
+- **[07:33](https://www.youtube.com/watch?v=XGViJCLys3A&t=453s)** ter 18 anos de idade para participar.
+- **[07:36](https://www.youtube.com/watch?v=XGViJCLys3A&t=456s)** As regras completas estarão na descrição
+- **[07:38](https://www.youtube.com/watch?v=XGViJCLys3A&t=458s)** abaixo, junto com a BIOS que funciona
+- **[07:41](https://www.youtube.com/watch?v=XGViJCLys3A&t=461s)** com isto e o vídeo que me ajudou. Como
+- **[07:43](https://www.youtube.com/watch?v=XGViJCLys3A&t=463s)** estamos um pouco limitados de energia,
+- **[07:45](https://www.youtube.com/watch?v=XGViJCLys3A&t=465s)** pensei: por que não fazer um shunt mod
+- **[07:47](https://www.youtube.com/watch?v=XGViJCLys3A&t=467s)** rapidinho? Esta placa aguenta um pouco
+- **[07:49](https://www.youtube.com/watch?v=XGViJCLys3A&t=469s)** mais de energia.
+- **[07:51](https://www.youtube.com/watch?v=XGViJCLys3A&t=471s)** Temos um conector de 12 volts de alta
+- **[07:53](https://www.youtube.com/watch?v=XGViJCLys3A&t=473s)** falha que supostamente aguenta 1.000
+- **[07:55](https://www.youtube.com/watch?v=XGViJCLys3A&t=475s)** watts.
+- **[07:56](https://www.youtube.com/watch?v=XGViJCLys3A&t=476s)** Então, coloque outro shunt de 2 miliohms
+- **[08:00](https://www.youtube.com/watch?v=XGViJCLys3A&t=480s)** aqui. E então vou empilhar outro neste
+- **[08:03](https://www.youtube.com/watch?v=XGViJCLys3A&t=483s)** aqui.
+- **[08:04](https://www.youtube.com/watch?v=XGViJCLys3A&t=484s)** Então isso deve apenas dobrar qualquer
+- **[08:06](https://www.youtube.com/watch?v=XGViJCLys3A&t=486s)** que seja nossa leitura de energia no
+- **[08:08](https://www.youtube.com/watch?v=XGViJCLys3A&t=488s)** GPU-Z. Se você ganhar e quiser que isso
+- **[08:10](https://www.youtube.com/watch?v=XGViJCLys3A&t=490s)** seja removido, posso remover para você.
+- **[08:12](https://www.youtube.com/watch?v=XGViJCLys3A&t=492s)** Sem problemas.
+- **[08:14](https://www.youtube.com/watch?v=XGViJCLys3A&t=494s)** Mas eu só queria fazer um pequeno teste
+- **[08:16](https://www.youtube.com/watch?v=XGViJCLys3A&t=496s)** de velocidade com isso, ver que tipo de
+- **[08:18](https://www.youtube.com/watch?v=XGViJCLys3A&t=498s)** pontuação conseguimos, porque por que
+- **[08:20](https://www.youtube.com/watch?v=XGViJCLys3A&t=500s)** não?
+- **[08:22](https://www.youtube.com/watch?v=XGViJCLys3A&t=502s)** Uma das principais coisas que aprendi
+- **[08:24](https://www.youtube.com/watch?v=XGViJCLys3A&t=504s)** com isso é que a BIOS pode ditar o
+- **[08:26](https://www.youtube.com/watch?v=XGViJCLys3A&t=506s)** mapeamento de memória da GPU para os
+- **[08:28](https://www.youtube.com/watch?v=XGViJCLys3A&t=508s)** chips de memória.
+- **[08:30](https://www.youtube.com/watch?v=XGViJCLys3A&t=510s)** Então, potencialmente, no futuro,
+- **[08:32](https://www.youtube.com/watch?v=XGViJCLys3A&t=512s)** poderíamos fazer a 3070 Ti funcionar.
+- **[08:35](https://www.youtube.com/watch?v=XGViJCLys3A&t=515s)** Também estou trabalhando para fazer a
+- **[08:37](https://www.youtube.com/watch?v=XGViJCLys3A&t=517s)** 3080 funcionar em uma placa de 4090, o
+- **[08:40](https://www.youtube.com/watch?v=XGViJCLys3A&t=520s)** que seria um grande upgrade, já que as
+- **[08:42](https://www.youtube.com/watch?v=XGViJCLys3A&t=522s)** placas 4090 high-end chegam a 600 watts
+- **[08:45](https://www.youtube.com/watch?v=XGViJCLys3A&t=525s)** ou algo maluco assim.
+- **[08:46](https://www.youtube.com/watch?v=XGViJCLys3A&t=526s)** E os coolers também são muito bons. Elas
+- **[08:49](https://www.youtube.com/watch?v=XGViJCLys3A&t=529s)** também estão facilmente disponíveis por
+- **[08:51](https://www.youtube.com/watch?v=XGViJCLys3A&t=531s)** uns 100 dólares ou menos, para essas
+- **[08:53](https://www.youtube.com/watch?v=XGViJCLys3A&t=533s)** placas sem chip e sem VRAM e com
+- **[08:55](https://www.youtube.com/watch?v=XGViJCLys3A&t=535s)** dissipadores de calor. Então, essa pode
+- **[08:57](https://www.youtube.com/watch?v=XGViJCLys3A&t=537s)** ser uma opção viável para uma placa
+- **[08:58](https://www.youtube.com/watch?v=XGViJCLys3A&t=538s)** doadora de 3080, se eu conseguir fazê-
+- **[09:00](https://www.youtube.com/watch?v=XGViJCLys3A&t=540s)** la funcionar.
+- **[09:01](https://www.youtube.com/watch?v=XGViJCLys3A&t=541s)** Então fiquem ligados nisso, caso venha a
+- **[09:03](https://www.youtube.com/watch?v=XGViJCLys3A&t=543s)** acontecer.
+- **[09:05](https://www.youtube.com/watch?v=XGViJCLys3A&t=545s)** Vamos ver nossa pontuação aqui. Eu rodei
+- **[09:07](https://www.youtube.com/watch?v=XGViJCLys3A&t=547s)** algumas vezes. Esta não foi tão boa.
+- **[09:10](https://www.youtube.com/watch?v=XGViJCLys3A&t=550s)** Acho que fiquei em quarto lugar no geral
+- **[09:13](https://www.youtube.com/watch?v=XGViJCLys3A&t=553s)** , mas, pensando bem, quem faz benchmark
+- **[09:16](https://www.youtube.com/watch?v=XGViJCLys3A&t=556s)** da sua 3060 Ti?
+- **[09:18](https://www.youtube.com/watch?v=XGViJCLys3A&t=558s)** Mas enfim, curta e se inscreva se você
+- **[09:20](https://www.youtube.com/watch?v=XGViJCLys3A&t=560s)** gosta desse tipo de conteúdo.
+- **[09:23](https://www.youtube.com/watch?v=XGViJCLys3A&t=563s)** E só para esclarecer sobre os
+- **[09:24](https://www.youtube.com/watch?v=XGViJCLys3A&t=564s)** comentários, se você deixar 100
+- **[09:25](https://www.youtube.com/watch?v=XGViJCLys3A&t=565s)** comentários, ainda conta como apenas uma
+- **[09:27](https://www.youtube.com/watch?v=XGViJCLys3A&t=567s)** entrada.
+- **[09:29](https://www.youtube.com/watch?v=XGViJCLys3A&t=569s)** Então, tudo o que você precisa é de
+- **[09:30](https://www.youtube.com/watch?v=XGViJCLys3A&t=570s)** apenas um comentário para estar
+- **[09:31](https://www.youtube.com/watch?v=XGViJCLys3A&t=571s)** concorrendo.
+- **[09:33](https://www.youtube.com/watch?v=XGViJCLys3A&t=573s)** Você deve estar nos EUA e ter 18 anos de
+- **[09:35](https://www.youtube.com/watch?v=XGViJCLys3A&t=575s)** idade. Espero que vocês tenham tido um
+- **[09:37](https://www.youtube.com/watch?v=XGViJCLys3A&t=577s)** bom Dia de Ação de Graças e vejo vocês
+- **[09:39](https://www.youtube.com/watch?v=XGViJCLys3A&t=579s)** na próxima.

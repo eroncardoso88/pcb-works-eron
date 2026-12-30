@@ -1,0 +1,297 @@
+# I Built the RTX 3080 20GB Nvidia Never Released
+
+- **Canal:** BlightedAgent67
+- **URL:** https://www.youtube.com/watch?v=TW9QUF7UrPw
+
+---
+
+- **[00:00](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=0s)** Today, I'm going to be making a 3080 20
+- **[00:03](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=3s)** GB. So, I'm starting out here taking off
+- **[00:06](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=6s)** the core and the memory. This is a MSI
+- **[00:09](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=9s)** Ventus 3080. This is a non-LHR.
+- **[00:13](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=13s)** The core is marked GA102-200.
+- **[00:18](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=18s)** Going over to the EVGA board with the
+- **[00:20](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=20s)** dead core.
+- **[00:21](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=21s)** Get that thing out of there. It's
+- **[00:22](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=22s)** completely fried.
+- **[00:25](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=25s)** Cleaning up all the solder, preparing it
+- **[00:27](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=27s)** to drop in the new core. I already have
+- **[00:29](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=29s)** it reballed here.
+- **[00:31](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=31s)** Clean off the flux.
+- **[00:33](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=33s)** Everything's got to be perfectly clean.
+- **[00:36](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=36s)** All of the solder pads need to connect
+- **[00:38](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=38s)** to the solder balls on the GPU chip.
+- **[00:42](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=42s)** The board was a little warped. It was
+- **[00:44](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=44s)** kind of rocking there.
+- **[00:46](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=46s)** Coming in at the top heat
+- **[00:48](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=48s)** melting the core to the board. So, you
+- **[00:50](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=50s)** can see here, the solder is molten
+- **[00:52](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=52s)** underneath.
+- **[00:54](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=54s)** Taking some measurements, making sure
+- **[00:55](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=55s)** nothing's shorted.
+- **[00:58](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=58s)** And everything is looking good.
+- **[01:02](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=62s)** Going to go ahead and power it here.
+- **[01:04](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=64s)** Looking under thermal camera, I see the
+- **[01:06](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=66s)** MSVDD
+- **[01:08](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=68s)** MOSFETs are heating up and they're
+- **[01:10](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=70s)** actually buzzing
+- **[01:12](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=72s)** like a mosquito, just buzzing, audibly
+- **[01:15](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=75s)** buzzing, which is not good.
+- **[01:18](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=78s)** So, I wasted a whole day trying to fix
+- **[01:21](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=81s)** that board
+- **[01:22](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=82s)** and it was completely toast. I mean
+- **[01:25](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=85s)** connections under the core not making
+- **[01:28](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=88s)** their way to the other parts.
+- **[01:30](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=90s)** All the sense pins for the MSVDD and
+- **[01:34](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=94s)** NVVDD,
+- **[01:35](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=95s)** they weren't making connection.
+- **[01:37](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=97s)** Thankfully, it didn't shoot like 5 volts
+- **[01:39](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=99s)** under the core and memory and kill
+- **[01:41](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=101s)** everything.
+- **[01:42](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=102s)** So, I'm going to be starting out with a
+- **[01:44](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=104s)** different board since that one was
+- **[01:46](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=106s)** unfortunately unrepairable. This is just
+- **[01:49](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=109s)** a Gigabyte 3090.
+- **[01:51](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=111s)** I'm cleaning up all the solder bumps
+- **[01:53](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=113s)** that were left by the person that
+- **[01:55](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=115s)** stripped this for the core and memory,
+- **[01:57](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=117s)** probably
+- **[01:58](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=118s)** to be put into a two-slot blower card in
+- **[02:00](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=120s)** China somewhere.
+- **[02:02](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=122s)** But anyway, got this donor PCB, so I'm
+- **[02:04](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=124s)** going to try to make it work.
+- **[02:06](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=126s)** Got to clean the pads on the back as
+- **[02:08](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=128s)** well
+- **[02:09](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=129s)** cuz we're fitting 21 GB chips, 10 on
+- **[02:13](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=133s)** each side.
+- **[02:14](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=134s)** Just using IPA and a Q-tip to clean up
+- **[02:16](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=136s)** all the flux I used.
+- **[02:19](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=139s)** I mean, I really tried on that 3090,
+- **[02:21](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=141s)** that EVGA board.
+- **[02:23](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=143s)** I think I reballed the core three times.
+- **[02:26](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=146s)** I was running wires everywhere.
+- **[02:29](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=149s)** Just buzzing. It was just I mean, I'm
+- **[02:32](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=152s)** I'm glad the core isn't dead, so
+- **[02:34](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=154s)** anyway, taking measurements here.
+- **[02:37](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=157s)** Checking the fuses, everything looks
+- **[02:40](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=160s)** fine.
+- **[02:42](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=162s)** And memory's shorted, but that shouldn't
+- **[02:45](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=165s)** be that bad since there's no chips on
+- **[02:47](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=167s)** the board.
+- **[02:49](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=169s)** Going to go ahead and inject some
+- **[02:50](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=170s)** voltage on memory, use a thermal camera
+- **[02:52](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=172s)** to see what's lighting up.
+- **[02:55](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=175s)** Looks like something by that first
+- **[02:57](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=177s)** memory chip.
+- **[02:59](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=179s)** It was just like a solder blob, I guess.
+- **[03:01](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=181s)** I just knocked it off and no more short,
+- **[03:03](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=183s)** so we are good. Going to power the board
+- **[03:05](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=185s)** here, make sure we have all of our
+- **[03:06](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=186s)** voltages, starting with pecs, yep.
+- **[03:10](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=190s)** Memory
+- **[03:11](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=191s)** NVVDD and MSVDD.
+- **[03:14](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=194s)** Everything's good. Going to look at a
+- **[03:15](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=195s)** thermal camera, make sure all the phases
+- **[03:18](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=198s)** are lighting up, which they are.
+- **[03:20](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=200s)** So we are looking good. We're in good
+- **[03:22](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=202s)** shape. This board is working.
+- **[03:25](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=205s)** Going to go ahead and get it ready for
+- **[03:27](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=207s)** all the memory and the core.
+- **[03:30](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=210s)** Put some flux on the board.
+- **[03:33](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=213s)** We're going to have 10 chips on the
+- **[03:34](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=214s)** back. These are 1 GB GDDR6X.
+- **[03:38](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=218s)** And of course, I wicked the wrong pad,
+- **[03:41](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=221s)** the top three there.
+- **[03:43](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=223s)** The core is marked uh KD, which means
+- **[03:47](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=227s)** the D channel is disabled.
+- **[03:49](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=229s)** So that's why there's not two chips
+- **[03:51](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=231s)** there. If you put two chips there and
+- **[03:53](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=233s)** two on the front,
+- **[03:55](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=235s)** it's not going to do anything. It's not
+- **[03:57](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=237s)** going to hurt, but you're still going to
+- **[03:59](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=239s)** have 20 GB or if it was a normal 3080,
+- **[04:02](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=242s)** 10 GB.
+- **[04:04](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=244s)** Checking my alignment before I'm
+- **[04:05](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=245s)** soldering it down with the hot air.
+- **[04:08](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=248s)** Also using a dental pick to nudge each
+- **[04:10](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=250s)** chip. If the solder is molten
+- **[04:12](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=252s)** underneath, it will kind of push back as
+- **[04:15](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=255s)** you can see the core right here.
+- **[04:17](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=257s)** So, everything is looking good.
+- **[04:19](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=259s)** Everything's soldered down.
+- **[04:21](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=261s)** Now, we got to check the coils again,
+- **[04:23](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=263s)** check the voltage rails.
+- **[04:25](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=265s)** It looks like 1.8 V is shorted to
+- **[04:29](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=269s)** memory. So,
+- **[04:31](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=271s)** I'm assuming one of the memory chips I
+- **[04:33](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=273s)** bumped too much and it either bridged
+- **[04:35](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=275s)** solder underneath or the chip is
+- **[04:37](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=277s)** actually shorted.
+- **[04:39](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=279s)** So, I'm inspecting the board here seeing
+- **[04:42](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=282s)** if anything's
+- **[04:43](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=283s)** misaligned, which it wasn't.
+- **[04:46](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=286s)** So, now I'm trying to inject voltage,
+- **[04:47](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=287s)** but the problem is
+- **[04:50](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=290s)** any I inject into 1.8 is just going to
+- **[04:53](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=293s)** go into memory and memory isn't shorted.
+- **[04:56](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=296s)** So, there's not going to be any heat
+- **[04:58](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=298s)** dissipation.
+- **[05:01](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=301s)** So, my plan here is to short memory to
+- **[05:04](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=304s)** ground. This way,
+- **[05:07](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=307s)** we can see the bridge between 1.8 V and
+- **[05:10](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=310s)** memory, which we can see now. It's that
+- **[05:13](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=313s)** chip up there.
+- **[05:14](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=314s)** I believe that is C1.
+- **[05:17](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=317s)** I'm checking on the back to see if it's
+- **[05:18](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=318s)** the back chip.
+- **[05:22](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=322s)** And I'm pretty sure it's that front
+- **[05:24](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=324s)** chip. Yep.
+- **[05:26](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=326s)** See it glowing in the corner?
+- **[05:28](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=328s)** And I remove the short that I put down.
+- **[05:32](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=332s)** And remove that chip. I don't think the
+- **[05:34](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=334s)** chip is bad, but I'm going to replace it
+- **[05:36](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=336s)** with a new one cuz I have one reballed
+- **[05:38](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=338s)** already.
+- **[05:39](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=339s)** Going to be more careful this time and
+- **[05:41](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=341s)** not bump it too much.
+- **[05:44](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=344s)** Solder it down and take measurements
+- **[05:47](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=347s)** again.
+- **[05:48](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=348s)** We are not shorted to 1.8.
+- **[05:51](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=351s)** So, there's still a 3090 BIOS flash to
+- **[05:54](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=354s)** the BIOS chip. I have the GPU as a
+- **[05:56](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=356s)** secondary getting the display from the
+- **[05:58](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=358s)** motherboard.
+- **[05:59](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=359s)** And I'm attempting to flash the 20 GB
+- **[06:01](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=361s)** BIOS to the chip.
+- **[06:03](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=363s)** The first chip didn't work, so I flipped
+- **[06:06](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=366s)** the BIOS switch, and the second chip
+- **[06:08](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=368s)** seemed to work.
+- **[06:10](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=370s)** There's only one BIOS, so it doesn't
+- **[06:12](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=372s)** really matter.
+- **[06:13](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=373s)** Now, we're going to run a memory test,
+- **[06:16](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=376s)** still using the GPU as the secondary.
+- **[06:21](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=381s)** And we have an error. We have an error
+- **[06:23](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=383s)** on C0.
+- **[06:25](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=385s)** And I had to reball the core for this,
+- **[06:28](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=388s)** cuz that one pad there that I marked
+- **[06:30](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=390s)** with the arrow and circled was not
+- **[06:32](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=392s)** connected. It's a signal going to the
+- **[06:35](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=395s)** chip on the back of the board. This is a
+- **[06:37](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=397s)** dual rank board or clamshell. So, the
+- **[06:40](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=400s)** two 1 GB chips are counted as one 2 GB
+- **[06:44](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=404s)** chip. And the nice thing about the
+- **[06:46](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=406s)** memory testing software is that you
+- **[06:49](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=409s)** don't know which one it is on the front
+- **[06:51](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=411s)** or the back. So, I had to lift both,
+- **[06:53](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=413s)** measure all the pads just to find out
+- **[06:55](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=415s)** one was not connected. The only way to
+- **[06:58](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=418s)** fix that is to reball the core. So, I
+- **[07:00](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=420s)** had to desolder the core,
+- **[07:02](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=422s)** put new solder balls on it, and then
+- **[07:04](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=424s)** solder it back down.
+- **[07:06](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=426s)** And that fixed the problem.
+- **[07:08](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=428s)** Okay, finally got the picture out of the
+- **[07:09](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=429s)** 3080. Now, we're booting into Windows.
+- **[07:12](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=432s)** I'm going to wait for the drivers to
+- **[07:13](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=433s)** load.
+- **[07:15](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=435s)** And artifacts.
+- **[07:17](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=437s)** So, normally GDDR6X won't post if
+- **[07:21](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=441s)** there's a problem with the memory,
+- **[07:24](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=444s)** like if there's a dead chip or nothing's
+- **[07:26](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=446s)** connected.
+- **[07:27](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=447s)** And in this case, we have horizontal
+- **[07:29](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=449s)** artifacts, which you normally see on
+- **[07:30](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=450s)** GDDR6.
+- **[07:32](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=452s)** So, one of these chips just died during
+- **[07:34](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=454s)** the reball process or was bad to begin
+- **[07:36](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=456s)** with, cuz I'm using all used chips.
+- **[07:39](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=459s)** Now, I'm looking at the results of that
+- **[07:41](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=461s)** memory test, and we have errors on B1.
+- **[07:45](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=465s)** This is not a soldering issue. This is a
+- **[07:47](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=467s)** problem with the chip itself.
+- **[07:49](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=469s)** So, we're going to have to replace that
+- **[07:50](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=470s)** chip. We're counting A1, A0, and this is
+- **[07:53](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=473s)** B1.
+- **[07:55](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=475s)** Or B1 on the back, and I'm betting it's
+- **[07:58](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=478s)** the one on the back
+- **[08:00](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=480s)** just because those ones were all mixed,
+- **[08:02](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=482s)** and I don't know how old those are.
+- **[08:05](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=485s)** So, I'm going to mark it here with the
+- **[08:06](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=486s)** Sharpie
+- **[08:07](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=487s)** so I don't forget.
+- **[08:09](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=489s)** Going to replace it with a different
+- **[08:10](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=490s)** chip. Preheated the board first.
+- **[08:14](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=494s)** Put the chip on, solder it, and still
+- **[08:17](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=497s)** had artifacts. So, it's the one on the
+- **[08:19](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=499s)** front. This one's bad for sure.
+- **[08:21](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=501s)** I reballed the chip from the back, put
+- **[08:23](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=503s)** it on the front, running the memory test
+- **[08:25](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=505s)** again,
+- **[08:27](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=507s)** and we're looking good. No artifacts.
+- **[08:29](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=509s)** Gives us a nice little pass.
+- **[08:31](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=511s)** So, I'm going to go ahead, put this
+- **[08:33](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=513s)** thing together,
+- **[08:34](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=514s)** get some new thermal pads,
+- **[08:37](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=517s)** and get it ready for some tests.
+- **[08:40](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=520s)** This thing was kind of a nightmare
+- **[08:41](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=521s)** between the EVGA board being toast,
+- **[08:45](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=525s)** this board having some issues, having
+- **[08:47](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=527s)** issue with the memory chip.
+- **[08:49](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=529s)** I think I reballed the core five times
+- **[08:51](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=531s)** total.
+- **[08:53](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=533s)** This was not easy. It's also the first
+- **[08:56](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=536s)** time I've seen a 3080 have artifacts
+- **[08:58](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=538s)** like that. Normally, you see that on
+- **[09:00](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=540s)** like a 3070 or 2080. Of course, this
+- **[09:03](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=543s)** happens trying to make a video.
+- **[09:05](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=545s)** It's a nice-looking cooler, Gigabyte
+- **[09:07](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=547s)** Vision.
+- **[09:09](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=549s)** Still had the peel, the plastic peel
+- **[09:11](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=551s)** left on it. So, this is actually brand
+- **[09:12](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=552s)** new. This is a brand new graphics card.
+- **[09:15](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=555s)** Running it through the X16 slot.
+- **[09:18](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=558s)** Motherboard does not like this graphics
+- **[09:20](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=560s)** card. Get some angry beeps out of it.
+- **[09:24](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=564s)** Get a nice little screen here, 3080 20
+- **[09:26](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=566s)** GB with the BIOS version.
+- **[09:29](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=569s)** Going to go ahead and run some
+- **[09:31](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=571s)** benchmarks.
+- **[09:33](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=573s)** Opening up GPU-Z. Going to see all the
+- **[09:35](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=575s)** info.
+- **[09:37](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=577s)** Running in X16, 20 GB. Check the sensors
+- **[09:41](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=581s)** quick. Looks good. I think this BIOS is
+- **[09:43](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=583s)** meant for the blower style cards.
+- **[09:46](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=586s)** So, those probably run at like 100° C,
+- **[09:49](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=589s)** so the fans are at 50 until then.
+- **[09:53](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=593s)** It's only 320 W TDP. This cooler is
+- **[09:56](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=596s)** handling that just fine.
+- **[09:58](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=598s)** Then run Superposition
+- **[10:00](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=600s)** to see our score.
+- **[10:02](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=602s)** This is like a i7 7th gen test bench, so
+- **[10:06](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=606s)** it's going to be a little lower.
+- **[10:08](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=608s)** That's about what normal 3080s get on
+- **[10:10](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=610s)** this setup.
+- **[10:11](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=611s)** I'm just stability testing right now,
+- **[10:13](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=613s)** making sure the core is alive and no
+- **[10:15](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=615s)** more memory chips are failing.
+- **[10:17](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=617s)** Running the Blackmyth Wukong benchmark
+- **[10:20](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=620s)** tool.
+- **[10:21](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=621s)** I have the hardware info open. It now
+- **[10:23](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=623s)** shows you the individual temperatures of
+- **[10:26](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=626s)** all of your memory chips, which is
+- **[10:27](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=627s)** pretty cool.
+- **[10:29](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=629s)** I want to know what you guys think about
+- **[10:30](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=630s)** the upgrade.
+- **[10:31](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=631s)** Uh was it worth it?
+- **[10:34](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=634s)** Was it worth all that trouble to get
+- **[10:36](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=636s)** this working?
+- **[10:38](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=638s)** Normally, it's not that bad. It's
+- **[10:39](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=639s)** probably just cuz I was making the
+- **[10:41](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=641s)** video. And what do you think a good use
+- **[10:43](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=643s)** case for this extra VRAM? Like gaming or
+- **[10:46](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=646s)** local AI or both? I'm going to be doing
+- **[10:48](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=648s)** 3070, 4080, and 4090 VRAM upgrades in
+- **[10:53](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=653s)** future videos. I have a lot planned. If
+- **[10:55](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=655s)** you like repairs, hardware upgrades, and
+- **[10:57](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=657s)** hardware mods, subscribe so you won't
+- **[10:59](https://www.youtube.com/watch?v=TW9QUF7UrPw&t=659s)** miss the next one.

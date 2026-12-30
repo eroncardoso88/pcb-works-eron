@@ -1,0 +1,278 @@
+# VRAM Upgrades! What Works Now and What’s Possible
+
+- **Canal:** BlightedAgent67
+- **URL:** https://www.youtube.com/watch?v=YvDojC5H1bM
+
+---
+
+- **[00:00](https://www.youtube.com/watch?v=YvDojC5H1bM&t=0s)** I want to make a video on all the VRAM
+- **[00:02](https://www.youtube.com/watch?v=YvDojC5H1bM&t=2s)** upgrades that are possible along with
+- **[00:04](https://www.youtube.com/watch?v=YvDojC5H1bM&t=4s)** what is possible if the firmware can be
+- **[00:07](https://www.youtube.com/watch?v=YvDojC5H1bM&t=7s)** unlocked. So, these are the capacity of
+- **[00:09](https://www.youtube.com/watch?v=YvDojC5H1bM&t=9s)** the current VRAM chips starting with
+- **[00:12](https://www.youtube.com/watch?v=YvDojC5H1bM&t=12s)** GDDR5.
+- **[00:14](https://www.youtube.com/watch?v=YvDojC5H1bM&t=14s)** That's 512 megabytes or 1 gigabyte.
+- **[00:17](https://www.youtube.com/watch?v=YvDojC5H1bM&t=17s)** GDDR5X,
+- **[00:19](https://www.youtube.com/watch?v=YvDojC5H1bM&t=19s)** which is 1 gigabyte only. GDDR6 is 1
+- **[00:22](https://www.youtube.com/watch?v=YvDojC5H1bM&t=22s)** gigabyte or 2 gigabyte. GDDR6X
+- **[00:26](https://www.youtube.com/watch?v=YvDojC5H1bM&t=26s)** is 1 or 2 as well. These are only
+- **[00:29](https://www.youtube.com/watch?v=YvDojC5H1bM&t=29s)** Micron. Same with GDDR5X.
+- **[00:32](https://www.youtube.com/watch?v=YvDojC5H1bM&t=32s)** GDDR7
+- **[00:33](https://www.youtube.com/watch?v=YvDojC5H1bM&t=33s)** is 2 gigabyte and 3 gigabyte capacity so
+- **[00:36](https://www.youtube.com/watch?v=YvDojC5H1bM&t=36s)** far. But, I'm assuming that they're
+- **[00:39](https://www.youtube.com/watch?v=YvDojC5H1bM&t=39s)** going to come out with higher capacity
+- **[00:40](https://www.youtube.com/watch?v=YvDojC5H1bM&t=40s)** chips for GDDR7 in the future.
+- **[00:43](https://www.youtube.com/watch?v=YvDojC5H1bM&t=43s)** When upgrading memory, you have to
+- **[00:45](https://www.youtube.com/watch?v=YvDojC5H1bM&t=45s)** replace all of the chips with the same
+- **[00:47](https://www.youtube.com/watch?v=YvDojC5H1bM&t=47s)** capacity and same vendor. You can't have
+- **[00:50](https://www.youtube.com/watch?v=YvDojC5H1bM&t=50s)** a mix of 1 and 2 gigabyte chips or
+- **[00:52](https://www.youtube.com/watch?v=YvDojC5H1bM&t=52s)** Samsung and Micron on the same board at
+- **[00:55](https://www.youtube.com/watch?v=YvDojC5H1bM&t=55s)** the same time.
+- **[00:56](https://www.youtube.com/watch?v=YvDojC5H1bM&t=56s)** Different memory types have their own
+- **[00:58](https://www.youtube.com/watch?v=YvDojC5H1bM&t=58s)** individual pinout. So, you can't mix
+- **[01:00](https://www.youtube.com/watch?v=YvDojC5H1bM&t=60s)** generations like putting a GDDR6 chip on
+- **[01:04](https://www.youtube.com/watch?v=YvDojC5H1bM&t=64s)** a GDDR6X board. It's just going to short
+- **[01:06](https://www.youtube.com/watch?v=YvDojC5H1bM&t=66s)** everything. Another YouTuber, Furdur
+- **[01:09](https://www.youtube.com/watch?v=YvDojC5H1bM&t=69s)** Fix, made this GDDR pinout viewer. This
+- **[01:11](https://www.youtube.com/watch?v=YvDojC5H1bM&t=71s)** is really helpful to know when you're
+- **[01:13](https://www.youtube.com/watch?v=YvDojC5H1bM&t=73s)** debugging memory issues if your chip is
+- **[01:16](https://www.youtube.com/watch?v=YvDojC5H1bM&t=76s)** still alive or if you have to reball the
+- **[01:19](https://www.youtube.com/watch?v=YvDojC5H1bM&t=79s)** core or fix a trace or something. Make
+- **[01:21](https://www.youtube.com/watch?v=YvDojC5H1bM&t=81s)** sure to check out Furdur Fix's YouTube
+- **[01:23](https://www.youtube.com/watch?v=YvDojC5H1bM&t=83s)** channel. He live streams GPU repair.
+- **[01:26](https://www.youtube.com/watch?v=YvDojC5H1bM&t=86s)** Pretty sure he's the only one doing that
+- **[01:27](https://www.youtube.com/watch?v=YvDojC5H1bM&t=87s)** right now. What you can mix is different
+- **[01:30](https://www.youtube.com/watch?v=YvDojC5H1bM&t=90s)** speeds. So, if you have an HC14
+- **[01:33](https://www.youtube.com/watch?v=YvDojC5H1bM&t=93s)** chip and an HC16
+- **[01:35](https://www.youtube.com/watch?v=YvDojC5H1bM&t=95s)** chip, you can put both of those on the
+- **[01:37](https://www.youtube.com/watch?v=YvDojC5H1bM&t=97s)** board and it will work, but it will just
+- **[01:39](https://www.youtube.com/watch?v=YvDojC5H1bM&t=99s)** run at the lower speed. I've also tried
+- **[01:42](https://www.youtube.com/watch?v=YvDojC5H1bM&t=102s)** SC chips and these do not work. These
+- **[01:45](https://www.youtube.com/watch?v=YvDojC5H1bM&t=105s)** are newer and I believe it's because the
+- **[01:47](https://www.youtube.com/watch?v=YvDojC5H1bM&t=107s)** timings aren't written in the stock
+- **[01:49](https://www.youtube.com/watch?v=YvDojC5H1bM&t=109s)** BIOS. On the subject of stock BIOS, this
+- **[01:52](https://www.youtube.com/watch?v=YvDojC5H1bM&t=112s)** is how you can see what your stock BIOS
+- **[01:54](https://www.youtube.com/watch?v=YvDojC5H1bM&t=114s)** has support for.
+- **[01:56](https://www.youtube.com/watch?v=YvDojC5H1bM&t=116s)** Load up GPU-Z and go to advanced, and
+- **[01:59](https://www.youtube.com/watch?v=YvDojC5H1bM&t=119s)** then Nvidia BIOS, and here you can see
+- **[02:01](https://www.youtube.com/watch?v=YvDojC5H1bM&t=121s)** the memory support. So, this is a 3090,
+- **[02:05](https://www.youtube.com/watch?v=YvDojC5H1bM&t=125s)** and you can see that we have support for
+- **[02:08](https://www.youtube.com/watch?v=YvDojC5H1bM&t=128s)** 8-gigabit chips and 16-gigabit chips,
+- **[02:12](https://www.youtube.com/watch?v=YvDojC5H1bM&t=132s)** but these are in the dual-rank
+- **[02:13](https://www.youtube.com/watch?v=YvDojC5H1bM&t=133s)** configuration. So, you have memory on
+- **[02:15](https://www.youtube.com/watch?v=YvDojC5H1bM&t=135s)** the front and the back of the board. So,
+- **[02:17](https://www.youtube.com/watch?v=YvDojC5H1bM&t=137s)** you have 24 1-GB chips, and each pair is
+- **[02:23](https://www.youtube.com/watch?v=YvDojC5H1bM&t=143s)** counted as one 2-GB chip. It says
+- **[02:26](https://www.youtube.com/watch?v=YvDojC5H1bM&t=146s)** 8-gigabit and 16-gigabit here. There's 8
+- **[02:29](https://www.youtube.com/watch?v=YvDojC5H1bM&t=149s)** bits in a byte, so 8-gigabit 1-GB,
+- **[02:32](https://www.youtube.com/watch?v=YvDojC5H1bM&t=152s)** 16-gigabit is 2-GB.
+- **[02:35](https://www.youtube.com/watch?v=YvDojC5H1bM&t=155s)** All right. So, now let's get into what
+- **[02:36](https://www.youtube.com/watch?v=YvDojC5H1bM&t=156s)** is possible. The GTX 900 series, if it's
+- **[02:40](https://www.youtube.com/watch?v=YvDojC5H1bM&t=160s)** using a 512-MB
+- **[02:42](https://www.youtube.com/watch?v=YvDojC5H1bM&t=162s)** GDDR5 chips, you could swap them with
+- **[02:46](https://www.youtube.com/watch?v=YvDojC5H1bM&t=166s)** 1-GB chips, and I believe there is a
+- **[02:49](https://www.youtube.com/watch?v=YvDojC5H1bM&t=169s)** Maxwell BIOS editor
+- **[02:51](https://www.youtube.com/watch?v=YvDojC5H1bM&t=171s)** that you can mod the BIOS to accept
+- **[02:55](https://www.youtube.com/watch?v=YvDojC5H1bM&t=175s)** those new chips. I've never done this,
+- **[02:57](https://www.youtube.com/watch?v=YvDojC5H1bM&t=177s)** but that should be possible. As far as
+- **[02:59](https://www.youtube.com/watch?v=YvDojC5H1bM&t=179s)** the GTX 10 series, they're already using
+- **[03:02](https://www.youtube.com/watch?v=YvDojC5H1bM&t=182s)** 1-GB GDDR5 chips, so there's no
+- **[03:05](https://www.youtube.com/watch?v=YvDojC5H1bM&t=185s)** possibility to upgrade, unless someone
+- **[03:08](https://www.youtube.com/watch?v=YvDojC5H1bM&t=188s)** makes a custom PCB and you do a dual
+- **[03:10](https://www.youtube.com/watch?v=YvDojC5H1bM&t=190s)** rank and a BIOS mod. Other than that,
+- **[03:12](https://www.youtube.com/watch?v=YvDojC5H1bM&t=192s)** it's just physically not possible.
+- **[03:15](https://www.youtube.com/watch?v=YvDojC5H1bM&t=195s)** Moving on to the 20 series, you can
+- **[03:17](https://www.youtube.com/watch?v=YvDojC5H1bM&t=197s)** double all of the 20 series VRAM by
+- **[03:20](https://www.youtube.com/watch?v=YvDojC5H1bM&t=200s)** replacing the existing chips with 2-GB
+- **[03:22](https://www.youtube.com/watch?v=YvDojC5H1bM&t=202s)** chips. The timings should be in the
+- **[03:24](https://www.youtube.com/watch?v=YvDojC5H1bM&t=204s)** stock BIOS, so you don't even need to
+- **[03:26](https://www.youtube.com/watch?v=YvDojC5H1bM&t=206s)** flash the BIOS, just changing the strap
+- **[03:28](https://www.youtube.com/watch?v=YvDojC5H1bM&t=208s)** configuration.
+- **[03:29](https://www.youtube.com/watch?v=YvDojC5H1bM&t=209s)** The only ones that were worth it to me
+- **[03:32](https://www.youtube.com/watch?v=YvDojC5H1bM&t=212s)** would be the 2080 Super and the 2080 Ti,
+- **[03:35](https://www.youtube.com/watch?v=YvDojC5H1bM&t=215s)** just because those have the most compute
+- **[03:37](https://www.youtube.com/watch?v=YvDojC5H1bM&t=217s)** and will be the fastest. 30 series. 30
+- **[03:40](https://www.youtube.com/watch?v=YvDojC5H1bM&t=220s)** series has a lot going on. So, for
+- **[03:43](https://www.youtube.com/watch?v=YvDojC5H1bM&t=223s)** starters, you can't upgrade the 3050 and
+- **[03:46](https://www.youtube.com/watch?v=YvDojC5H1bM&t=226s)** the 3060
+- **[03:47](https://www.youtube.com/watch?v=YvDojC5H1bM&t=227s)** because those are already using 2-GB
+- **[03:49](https://www.youtube.com/watch?v=YvDojC5H1bM&t=229s)** chips, unless you find a dual-rank board
+- **[03:52](https://www.youtube.com/watch?v=YvDojC5H1bM&t=232s)** for that, it's just not possible.
+- **[03:55](https://www.youtube.com/watch?v=YvDojC5H1bM&t=235s)** The 3060 Ti and the 3070 are both using
+- **[03:58](https://www.youtube.com/watch?v=YvDojC5H1bM&t=238s)** GDDR6 memory, so those can be natively
+- **[04:02](https://www.youtube.com/watch?v=YvDojC5H1bM&t=242s)** doubled like the 20 series to 16 GB.
+- **[04:06](https://www.youtube.com/watch?v=YvDojC5H1bM&t=246s)** But, you have to do something uh in the
+- **[04:09](https://www.youtube.com/watch?v=YvDojC5H1bM&t=249s)** Nvidia control panel. You can go watch
+- **[04:10](https://www.youtube.com/watch?v=YvDojC5H1bM&t=250s)** my 3070 video on that. Also, I've only
+- **[04:14](https://www.youtube.com/watch?v=YvDojC5H1bM&t=254s)** done this on non-LHR cores, and I've
+- **[04:17](https://www.youtube.com/watch?v=YvDojC5H1bM&t=257s)** never done it on the 3060 Ti.
+- **[04:19](https://www.youtube.com/watch?v=YvDojC5H1bM&t=259s)** So, just keep that in mind that the not
+- **[04:21](https://www.youtube.com/watch?v=YvDojC5H1bM&t=261s)** that the LHR cores might not work. The
+- **[04:25](https://www.youtube.com/watch?v=YvDojC5H1bM&t=265s)** 3080 10 GB non-LHR can be upgraded to 20
+- **[04:29](https://www.youtube.com/watch?v=YvDojC5H1bM&t=269s)** GB using a 3090 PCB.
+- **[04:32](https://www.youtube.com/watch?v=YvDojC5H1bM&t=272s)** You have to desolder the core from the
+- **[04:35](https://www.youtube.com/watch?v=YvDojC5H1bM&t=275s)** 3080,
+- **[04:36](https://www.youtube.com/watch?v=YvDojC5H1bM&t=276s)** solder it onto a 3090 PCB along with 21
+- **[04:41](https://www.youtube.com/watch?v=YvDojC5H1bM&t=281s)** GB chips.
+- **[04:43](https://www.youtube.com/watch?v=YvDojC5H1bM&t=283s)** And I have a full video on that. You can
+- **[04:45](https://www.youtube.com/watch?v=YvDojC5H1bM&t=285s)** go check out my channel to see that
+- **[04:47](https://www.youtube.com/watch?v=YvDojC5H1bM&t=287s)** video.
+- **[04:48](https://www.youtube.com/watch?v=YvDojC5H1bM&t=288s)** But, what is not possible for VRAM
+- **[04:51](https://www.youtube.com/watch?v=YvDojC5H1bM&t=291s)** upgrades is the 3070 Ti,
+- **[04:54](https://www.youtube.com/watch?v=YvDojC5H1bM&t=294s)** the 3080 LHR, 3080 12 GB, 3080 Ti, 3090,
+- **[05:01](https://www.youtube.com/watch?v=YvDojC5H1bM&t=301s)** and 3090 Ti
+- **[05:03](https://www.youtube.com/watch?v=YvDojC5H1bM&t=303s)** as of now.
+- **[05:04](https://www.youtube.com/watch?v=YvDojC5H1bM&t=304s)** Moving on to the 40 series,
+- **[05:07](https://www.youtube.com/watch?v=YvDojC5H1bM&t=307s)** everything is already maxed out on the
+- **[05:10](https://www.youtube.com/watch?v=YvDojC5H1bM&t=310s)** current boards. So, everything's using 2
+- **[05:12](https://www.youtube.com/watch?v=YvDojC5H1bM&t=312s)** GB chips, and even the 4060 Ti 16 gig is
+- **[05:16](https://www.youtube.com/watch?v=YvDojC5H1bM&t=316s)** using a dual rank board. You'll have to
+- **[05:18](https://www.youtube.com/watch?v=YvDojC5H1bM&t=318s)** do the VRAM upgrades with the 4080, 4080
+- **[05:21](https://www.youtube.com/watch?v=YvDojC5H1bM&t=321s)** Super, and 4090 like the 3080 20 GB. You
+- **[05:25](https://www.youtube.com/watch?v=YvDojC5H1bM&t=325s)** have to completely desolder the core and
+- **[05:28](https://www.youtube.com/watch?v=YvDojC5H1bM&t=328s)** the memory, get a custom PCB from China,
+- **[05:31](https://www.youtube.com/watch?v=YvDojC5H1bM&t=331s)** solder the core and memory on there
+- **[05:33](https://www.youtube.com/watch?v=YvDojC5H1bM&t=333s)** along with eight or 12 more 2 GB chips
+- **[05:37](https://www.youtube.com/watch?v=YvDojC5H1bM&t=337s)** to double the VRAM. These 2 GB GDDR6X
+- **[05:41](https://www.youtube.com/watch?v=YvDojC5H1bM&t=341s)** chips are also very expensive and kind
+- **[05:43](https://www.youtube.com/watch?v=YvDojC5H1bM&t=343s)** of hard to find. They're anywhere from
+- **[05:46](https://www.youtube.com/watch?v=YvDojC5H1bM&t=346s)** $50 to $80 per chip.
+- **[05:49](https://www.youtube.com/watch?v=YvDojC5H1bM&t=349s)** Now, the one that everyone keeps asking
+- **[05:51](https://www.youtube.com/watch?v=YvDojC5H1bM&t=351s)** about, everyone wants their 5080
+- **[05:53](https://www.youtube.com/watch?v=YvDojC5H1bM&t=353s)** upgraded. The 50 series is really just
+- **[05:56](https://www.youtube.com/watch?v=YvDojC5H1bM&t=356s)** locked down by the firmware because
+- **[05:58](https://www.youtube.com/watch?v=YvDojC5H1bM&t=358s)** there are larger 3 GB chips that you can
+- **[06:01](https://www.youtube.com/watch?v=YvDojC5H1bM&t=361s)** use.
+- **[06:02](https://www.youtube.com/watch?v=YvDojC5H1bM&t=362s)** So, if assuming you had the firmware for
+- **[06:05](https://www.youtube.com/watch?v=YvDojC5H1bM&t=365s)** it, you could do 5070 to 18, 5070 Ti and
+- **[06:09](https://www.youtube.com/watch?v=YvDojC5H1bM&t=369s)** 5080 to 24, or the 5090 to 48 GB.
+- **[06:15](https://www.youtube.com/watch?v=YvDojC5H1bM&t=375s)** China should have a 5080 dual rank board
+- **[06:18](https://www.youtube.com/watch?v=YvDojC5H1bM&t=378s)** and a 5090 dual rank board allowing you
+- **[06:21](https://www.youtube.com/watch?v=YvDojC5H1bM&t=381s)** to double the number of memory chips
+- **[06:23](https://www.youtube.com/watch?v=YvDojC5H1bM&t=383s)** that you can use. I believe there was a
+- **[06:24](https://www.youtube.com/watch?v=YvDojC5H1bM&t=384s)** 5090 with 96 GB out there. That would be
+- **[06:29](https://www.youtube.com/watch?v=YvDojC5H1bM&t=389s)** using 32 3 GB chips on that dual rank
+- **[06:32](https://www.youtube.com/watch?v=YvDojC5H1bM&t=392s)** board. Those aren't available right now.
+- **[06:35](https://www.youtube.com/watch?v=YvDojC5H1bM&t=395s)** Maybe if you're in Shenzhen, which I am
+- **[06:37](https://www.youtube.com/watch?v=YvDojC5H1bM&t=397s)** not.
+- **[06:38](https://www.youtube.com/watch?v=YvDojC5H1bM&t=398s)** But, I'll let you know if I can get my
+- **[06:40](https://www.youtube.com/watch?v=YvDojC5H1bM&t=400s)** hands on one of those boards.
+- **[06:42](https://www.youtube.com/watch?v=YvDojC5H1bM&t=402s)** Here's the Nvidia BIOS for a 5090. As
+- **[06:46](https://www.youtube.com/watch?v=YvDojC5H1bM&t=406s)** you can see, it's all 16 GB chips or 2
+- **[06:49](https://www.youtube.com/watch?v=YvDojC5H1bM&t=409s)** GB chips. So, there's nothing in the
+- **[06:52](https://www.youtube.com/watch?v=YvDojC5H1bM&t=412s)** stock BIOS that's allowing you to just
+- **[06:55](https://www.youtube.com/watch?v=YvDojC5H1bM&t=415s)** natively replace with 3 GB. You're going
+- **[06:57](https://www.youtube.com/watch?v=YvDojC5H1bM&t=417s)** to need a BIOS mod for that. On the
+- **[06:59](https://www.youtube.com/watch?v=YvDojC5H1bM&t=419s)** topic of BIOS mods, I'm sure you've
+- **[07:01](https://www.youtube.com/watch?v=YvDojC5H1bM&t=421s)** heard of the CMP 170 HX unlocker. This
+- **[07:05](https://www.youtube.com/watch?v=YvDojC5H1bM&t=425s)** is unlocking the HBM memory that's on
+- **[07:08](https://www.youtube.com/watch?v=YvDojC5H1bM&t=428s)** that's actual silicon, but it's been
+- **[07:11](https://www.youtube.com/watch?v=YvDojC5H1bM&t=431s)** locked down with firmware. This is
+- **[07:13](https://www.youtube.com/watch?v=YvDojC5H1bM&t=433s)** operating on the driver side, not the
+- **[07:16](https://www.youtube.com/watch?v=YvDojC5H1bM&t=436s)** actual BIOS. People have been using AI
+- **[07:19](https://www.youtube.com/watch?v=YvDojC5H1bM&t=439s)** to reverse engineer the Nvidia BIOS and
+- **[07:21](https://www.youtube.com/watch?v=YvDojC5H1bM&t=441s)** driver. This posted 10 days ago as of
+- **[07:24](https://www.youtube.com/watch?v=YvDojC5H1bM&t=444s)** recording this video. So, we're really
+- **[07:26](https://www.youtube.com/watch?v=YvDojC5H1bM&t=446s)** early in this VBIOS modding journey or
+- **[07:30](https://www.youtube.com/watch?v=YvDojC5H1bM&t=450s)** whatever you call it. Nvidia's
+- **[07:31](https://www.youtube.com/watch?v=YvDojC5H1bM&t=451s)** definitely going to try and crack down
+- **[07:33](https://www.youtube.com/watch?v=YvDojC5H1bM&t=453s)** on this, but there's older driver
+- **[07:35](https://www.youtube.com/watch?v=YvDojC5H1bM&t=455s)** versions that it's going to work on
+- **[07:37](https://www.youtube.com/watch?v=YvDojC5H1bM&t=457s)** unless somehow they can patch that.
+- **[07:39](https://www.youtube.com/watch?v=YvDojC5H1bM&t=459s)** Because you can't mod the BIOS directly
+- **[07:42](https://www.youtube.com/watch?v=YvDojC5H1bM&t=462s)** because then the drivers won't load cuz
+- **[07:44](https://www.youtube.com/watch?v=YvDojC5H1bM&t=464s)** you don't have the Nvidia signature or
+- **[07:46](https://www.youtube.com/watch?v=YvDojC5H1bM&t=466s)** the encryption on the BIOS. So, this is
+- **[07:48](https://www.youtube.com/watch?v=YvDojC5H1bM&t=468s)** the only way.
+- **[07:50](https://www.youtube.com/watch?v=YvDojC5H1bM&t=470s)** Assume we cracked the code and we can
+- **[07:53](https://www.youtube.com/watch?v=YvDojC5H1bM&t=473s)** mod all the BIOSes we want and there's
+- **[07:55](https://www.youtube.com/watch?v=YvDojC5H1bM&t=475s)** nothing holding us back from that. So,
+- **[07:58](https://www.youtube.com/watch?v=YvDojC5H1bM&t=478s)** what is physically possible here?
+- **[08:00](https://www.youtube.com/watch?v=YvDojC5H1bM&t=480s)** We could potentially take 3070 Ti and
+- **[08:04](https://www.youtube.com/watch?v=YvDojC5H1bM&t=484s)** bump it up to 16 GB or 32 GB assuming we
+- **[08:09](https://www.youtube.com/watch?v=YvDojC5H1bM&t=489s)** have 2 GB chips on a 4080 32 GB board
+- **[08:14](https://www.youtube.com/watch?v=YvDojC5H1bM&t=494s)** changing the 1.2 to 1.8.
+- **[08:16](https://www.youtube.com/watch?v=YvDojC5H1bM&t=496s)** 3080 LHR is now possible. You can go to
+- **[08:19](https://www.youtube.com/watch?v=YvDojC5H1bM&t=499s)** 20 or 40 if you have the different
+- **[08:22](https://www.youtube.com/watch?v=YvDojC5H1bM&t=502s)** chips.
+- **[08:23](https://www.youtube.com/watch?v=YvDojC5H1bM&t=503s)** 3080 is non-LHR is already possible, so
+- **[08:26](https://www.youtube.com/watch?v=YvDojC5H1bM&t=506s)** you can go to 40 GB with the 2 GB chips.
+- **[08:30](https://www.youtube.com/watch?v=YvDojC5H1bM&t=510s)** 3080 12 GB 24 48
+- **[08:34](https://www.youtube.com/watch?v=YvDojC5H1bM&t=514s)** same with the 3080 Ti.
+- **[08:37](https://www.youtube.com/watch?v=YvDojC5H1bM&t=517s)** 3090 is already 24. You can go to 48
+- **[08:40](https://www.youtube.com/watch?v=YvDojC5H1bM&t=520s)** same with 3090 Ti, but the 3090 Ti has
+- **[08:43](https://www.youtube.com/watch?v=YvDojC5H1bM&t=523s)** to go on a 4090 48 GB board with the 1.2
+- **[08:47](https://www.youtube.com/watch?v=YvDojC5H1bM&t=527s)** changed to 1.8 volts.
+- **[08:49](https://www.youtube.com/watch?v=YvDojC5H1bM&t=529s)** Uh there's two memory chips that are
+- **[08:51](https://www.youtube.com/watch?v=YvDojC5H1bM&t=531s)** wired differently. I'll have a video on
+- **[08:53](https://www.youtube.com/watch?v=YvDojC5H1bM&t=533s)** that in the future. For the 40 series,
+- **[08:55](https://www.youtube.com/watch?v=YvDojC5H1bM&t=535s)** we're already using the 2 GB chips, so
+- **[08:57](https://www.youtube.com/watch?v=YvDojC5H1bM&t=537s)** we can only double it and that would be
+- **[08:59](https://www.youtube.com/watch?v=YvDojC5H1bM&t=539s)** using a 4080 32 GB board, the dual rank
+- **[09:02](https://www.youtube.com/watch?v=YvDojC5H1bM&t=542s)** board. So, 4070 and 4070 Ti and 4070
+- **[09:07](https://www.youtube.com/watch?v=YvDojC5H1bM&t=547s)** Super can all go to 24 GB.
+- **[09:11](https://www.youtube.com/watch?v=YvDojC5H1bM&t=551s)** 4070 Ti Super can go to 32 and you can
+- **[09:14](https://www.youtube.com/watch?v=YvDojC5H1bM&t=554s)** already upgrade the 4080 to 32 and the
+- **[09:17](https://www.youtube.com/watch?v=YvDojC5H1bM&t=557s)** 4090 to 48. 50 series is interesting
+- **[09:20](https://www.youtube.com/watch?v=YvDojC5H1bM&t=560s)** because there's three different
+- **[09:21](https://www.youtube.com/watch?v=YvDojC5H1bM&t=561s)** configurations you could possibly do.
+- **[09:24](https://www.youtube.com/watch?v=YvDojC5H1bM&t=564s)** You could do the native upgrade by
+- **[09:26](https://www.youtube.com/watch?v=YvDojC5H1bM&t=566s)** replacing all the 2 GB chips with three
+- **[09:29](https://www.youtube.com/watch?v=YvDojC5H1bM&t=569s)** and or using a dual rank board, we could
+- **[09:31](https://www.youtube.com/watch?v=YvDojC5H1bM&t=571s)** use 2 GB or all 3 GB chips to upgrade it
+- **[09:36](https://www.youtube.com/watch?v=YvDojC5H1bM&t=576s)** further. So, natively swapping the two
+- **[09:39](https://www.youtube.com/watch?v=YvDojC5H1bM&t=579s)** for the three, we can get the 5070 to
+- **[09:42](https://www.youtube.com/watch?v=YvDojC5H1bM&t=582s)** 18, 5070 Ti 5080 to 24, and 5090 to 48.
+- **[09:47](https://www.youtube.com/watch?v=YvDojC5H1bM&t=587s)** Using all 2 GB chips on a dual rank
+- **[09:50](https://www.youtube.com/watch?v=YvDojC5H1bM&t=590s)** board, you could go 24 on the 5070,
+- **[09:54](https://www.youtube.com/watch?v=YvDojC5H1bM&t=594s)** 32 on the 5080 5070 Ti, or 64 on the
+- **[09:58](https://www.youtube.com/watch?v=YvDojC5H1bM&t=598s)** 5090. Then using dual rank with the 3 GB
+- **[10:02](https://www.youtube.com/watch?v=YvDojC5H1bM&t=602s)** chips, you could go 36 on the 5070, 48
+- **[10:06](https://www.youtube.com/watch?v=YvDojC5H1bM&t=606s)** on the 5070 Ti 5080, and then your 96 on
+- **[10:09](https://www.youtube.com/watch?v=YvDojC5H1bM&t=609s)** the 5090. Pretty sure the 5090 is
+- **[10:12](https://www.youtube.com/watch?v=YvDojC5H1bM&t=612s)** already possible, but we don't have
+- **[10:13](https://www.youtube.com/watch?v=YvDojC5H1bM&t=613s)** access to those boards yet. And also
+- **[10:16](https://www.youtube.com/watch?v=YvDojC5H1bM&t=616s)** keep in mind these GDDR7 chips are very
+- **[10:18](https://www.youtube.com/watch?v=YvDojC5H1bM&t=618s)** expensive, so this is not really
+- **[10:20](https://www.youtube.com/watch?v=YvDojC5H1bM&t=620s)** cost-effective. Unless you're doing the
+- **[10:22](https://www.youtube.com/watch?v=YvDojC5H1bM&t=622s)** 5090 to 96, that's the only one that's
+- **[10:24](https://www.youtube.com/watch?v=YvDojC5H1bM&t=624s)** probably worth it. For people wondering
+- **[10:27](https://www.youtube.com/watch?v=YvDojC5H1bM&t=627s)** why you can't just flash a Pro Series
+- **[10:29](https://www.youtube.com/watch?v=YvDojC5H1bM&t=629s)** BIOS onto like a 3090,
+- **[10:32](https://www.youtube.com/watch?v=YvDojC5H1bM&t=632s)** and get the extra VRAM, it's because of
+- **[10:34](https://www.youtube.com/watch?v=YvDojC5H1bM&t=634s)** the device ID. If the device ID doesn't
+- **[10:36](https://www.youtube.com/watch?v=YvDojC5H1bM&t=636s)** match, the BIOS won't load properly.
+- **[10:39](https://www.youtube.com/watch?v=YvDojC5H1bM&t=639s)** You'll get code 43 when the drivers fail
+- **[10:41](https://www.youtube.com/watch?v=YvDojC5H1bM&t=641s)** to install.
+- **[10:42](https://www.youtube.com/watch?v=YvDojC5H1bM&t=642s)** These are the VRAM upgrades that I would
+- **[10:44](https://www.youtube.com/watch?v=YvDojC5H1bM&t=644s)** do if firmware wasn't a problem.
+- **[10:46](https://www.youtube.com/watch?v=YvDojC5H1bM&t=646s)** Essentially, all the 3080s.
+- **[10:49](https://www.youtube.com/watch?v=YvDojC5H1bM&t=649s)** So, the 3080 Ti would be your best bet
+- **[10:52](https://www.youtube.com/watch?v=YvDojC5H1bM&t=652s)** because it's essentially the same as a
+- **[10:54](https://www.youtube.com/watch?v=YvDojC5H1bM&t=654s)** 3090 in core count, but just was limited
+- **[10:57](https://www.youtube.com/watch?v=YvDojC5H1bM&t=657s)** to 12 GB. So, doubling that would be
+- **[11:00](https://www.youtube.com/watch?v=YvDojC5H1bM&t=660s)** perfect. And it wouldn't cost that much
+- **[11:02](https://www.youtube.com/watch?v=YvDojC5H1bM&t=662s)** in parts. It would cost a while in time,
+- **[11:05](https://www.youtube.com/watch?v=YvDojC5H1bM&t=665s)** and assuming you have the skills to do
+- **[11:07](https://www.youtube.com/watch?v=YvDojC5H1bM&t=667s)** all the BGA rework. Given the high cost
+- **[11:10](https://www.youtube.com/watch?v=YvDojC5H1bM&t=670s)** of the 2 GB chips, I don't think it's
+- **[11:12](https://www.youtube.com/watch?v=YvDojC5H1bM&t=672s)** worth it assuming you have the firmware
+- **[11:15](https://www.youtube.com/watch?v=YvDojC5H1bM&t=675s)** for it to do the 3090 48 GB. It's just
+- **[11:19](https://www.youtube.com/watch?v=YvDojC5H1bM&t=679s)** going to cost way too much. You could
+- **[11:20](https://www.youtube.com/watch?v=YvDojC5H1bM&t=680s)** buy another 3090 or an almost a 4090 for
+- **[11:23](https://www.youtube.com/watch?v=YvDojC5H1bM&t=683s)** that much. So, those 2 GB chips, in my
+- **[11:27](https://www.youtube.com/watch?v=YvDojC5H1bM&t=687s)** opinion, should be reserved for the 4080
+- **[11:29](https://www.youtube.com/watch?v=YvDojC5H1bM&t=689s)** and the 4090. If you're buying 3 GB
+- **[11:32](https://www.youtube.com/watch?v=YvDojC5H1bM&t=692s)** GDDR7 chips, I think that should be
+- **[11:34](https://www.youtube.com/watch?v=YvDojC5H1bM&t=694s)** reserved for the 5080 and 5090 solely
+- **[11:37](https://www.youtube.com/watch?v=YvDojC5H1bM&t=697s)** because of the cost. There's a lot of
+- **[11:39](https://www.youtube.com/watch?v=YvDojC5H1bM&t=699s)** info in this video. Please let me know
+- **[11:41](https://www.youtube.com/watch?v=YvDojC5H1bM&t=701s)** if I was incorrect about anything. Too
+- **[11:44](https://www.youtube.com/watch?v=YvDojC5H1bM&t=704s)** much doom and gloom around this whole PC
+- **[11:47](https://www.youtube.com/watch?v=YvDojC5H1bM&t=707s)** memory, GPU, whatever space as is.
+- **[11:51](https://www.youtube.com/watch?v=YvDojC5H1bM&t=711s)** So, we need to start finding solutions
+- **[11:53](https://www.youtube.com/watch?v=YvDojC5H1bM&t=713s)** and stop complaining and stop watching
+- **[11:56](https://www.youtube.com/watch?v=YvDojC5H1bM&t=716s)** YouTubers that just rage bait you into
+- **[11:58](https://www.youtube.com/watch?v=YvDojC5H1bM&t=718s)** getting mad at Nvidia.
+- **[12:01](https://www.youtube.com/watch?v=YvDojC5H1bM&t=721s)** So, anyway,
+- **[12:02](https://www.youtube.com/watch?v=YvDojC5H1bM&t=722s)** that's it.

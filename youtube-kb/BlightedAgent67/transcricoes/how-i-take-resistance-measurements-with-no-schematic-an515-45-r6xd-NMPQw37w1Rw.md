@@ -1,0 +1,246 @@
+# How I Take Resistance Measurements With No Schematic (AN515-45-R6XD)
+
+- **Canal:** BlightedAgent67
+- **URL:** https://www.youtube.com/watch?v=NMPQw37w1Rw
+
+---
+
+- **[00:00](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=0s)** Hoje estou com este notebook Acer Nitro
+- **[00:02](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=2s)** . É de um amigo. Disse que derramou
+- **[00:05](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=5s)** líquido nele e ele não ligou mais depois
+- **[00:07](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=7s)** disso.
+- **[00:08](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=8s)** Muitos de vocês têm perguntado como eu
+- **[00:11](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=11s)** sei onde medir e quais devem ser as
+- **[00:13](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=13s)** leituras.
+- **[00:14](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=14s)** Pensei que seria uma boa hora para
+- **[00:16](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=16s)** mostrar meu processo de pensamento,
+- **[00:18](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=18s)** especialmente porque nunca vi este
+- **[00:20](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=20s)** notebook antes.
+- **[00:21](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=21s)** Não conheço o esquema. Não sei quais
+- **[00:24](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=24s)** leituras são normais, quais são anormais
+- **[00:26](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=26s)** e o que fica onde. Quais tensões. Então
+- **[00:29](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=29s)** , estou removendo o dissipador de calor
+- **[00:31](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=31s)** . Coloquei o multímetro no modo de
+- **[00:33](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=33s)** resistência.
+- **[00:35](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=35s)** Vou encontrar um bom terra e então vou
+- **[00:37](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=37s)** começar a sondar os indutores com a
+- **[00:39](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=39s)** ponta de prova positiva. Obtendo 8 ohms
+- **[00:41](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=41s)** na CPU. Este aqui suponho ser o VRM da
+- **[00:44](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=44s)** CPU. A GPU está quase em zero. Esta é a
+- **[00:48](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=48s)** VRAM.
+- **[00:49](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=49s)** Estou presumindo.
+- **[00:51](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=51s)** Isso poderia ser o pack 16.
+- **[00:54](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=54s)** Então, é basicamente isso, tudo com o
+- **[00:56](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=56s)** que estou familiarizado. CPU em torno de
+- **[00:58](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=58s)** 8 a 10 ohms. 5 a 10 ohms está ótimo.
+- **[01:01](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=61s)** Agora, o resto dessas coisas eu não faço
+- **[01:03](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=63s)** ideia. Então, estou praticamente
+- **[01:05](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=65s)** tentando apenas não ver um zero.
+- **[01:07](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=67s)** Qualquer coisa com resistência zero.
+- **[01:10](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=70s)** Este aqui está dando cem. Provavelmente
+- **[01:13](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=73s)** é da CPU.
+- **[01:15](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=75s)** Este aqui parece ter 20. Pode ser o
+- **[01:18](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=78s)** chipset. Acredito que os chipsets da AMD
+- **[01:20](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=80s)** são internos à CPU.
+- **[01:23](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=83s)** Não sei o que é isto. Poderia ser algo
+- **[01:25](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=85s)** como 5V.
+- **[01:26](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=86s)** Além disso, quero verificar os
+- **[01:28](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=88s)** capacitores. Verifique ambos os lados
+- **[01:30](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=90s)** dos capacitores. É possível que existam
+- **[01:32](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=92s)** alguns capacitores em um circuito de
+- **[01:34](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=94s)** áudio que possam ser aterrados em ambos
+- **[01:37](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=97s)** os lados, como um terra analógico e um
+- **[01:39](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=99s)** digital.
+- **[01:40](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=100s)** Mas esses são um pouco raros. Você deve
+- **[01:43](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=103s)** focar apenas nos capacitores grandes e
+- **[01:45](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=105s)** nos capacitores cerâmicos multicamadas
+- **[01:47](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=107s)** grandes ao redor dos chips.
+- **[01:50](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=110s)** Esses geralmente ficam em uma linha de
+- **[01:51](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=111s)** alimentação. Obtendo 270 ohms neste aqui
+- **[01:54](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=114s)** . Isso pode ser estranho. Mas, novamente
+- **[01:56](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=116s)** , eu não sei. Então, vou apenas assumir
+- **[01:59](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=119s)** que está tudo bem. O resistor de
+- **[02:01](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=121s)** detecção de corrente estava bom.
+- **[02:03](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=123s)** Agora, novamente, estou apenas
+- **[02:04](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=124s)** procurando por um valor diferente de
+- **[02:05](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=125s)** zero.
+- **[02:06](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=126s)** Qualquer coisa na casa dos quiloohms
+- **[02:08](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=128s)** está muito bom.
+- **[02:10](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=130s)** E estas duas bobinas, provavelmente uma
+- **[02:13](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=133s)** de 3V e outra de 5V ou 3.3 V.
+- **[02:16](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=136s)** Medindo esta aqui novamente porque estou
+- **[02:18](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=138s)** um pouco desconfiado dela.
+- **[02:20](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=140s)** Novamente, eu não sei. Não sei o que são
+- **[02:23](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=143s)** , então vou ter que assumir que está
+- **[02:25](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=145s)** tudo certo. Medindo o outro lado do chip
+- **[02:28](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=148s)** da BIOS, provavelmente é 1.8 V.
+- **[02:30](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=150s)** Nada estava em curto, então vou
+- **[02:31](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=151s)** prosseguir e conectar a energia.
+- **[02:34](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=154s)** E errar na primeira tentativa.
+- **[02:36](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=156s)** E então vamos fazer algumas medições de
+- **[02:38](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=158s)** voltagem. Devemos ter 3,3 e 5 V em algum
+- **[02:42](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=162s)** lugar.
+- **[02:43](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=163s)** Essas são as voltagens sempre ligadas.
+- **[02:46](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=166s)** Então, garantindo que temos nossos 19 V
+- **[02:48](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=168s)** vindos da fonte.
+- **[02:51](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=171s)** Depois verificar o resistor de detecção
+- **[02:52](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=172s)** de corrente. E temos 19 V. Então, a
+- **[02:55](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=175s)** placa está alimentada.
+- **[02:58](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=178s)** Agora, preciso encontrar 3,3 e 5 V.
+- **[03:02](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=182s)** Medindo a bobina de 270 ohms, nada. Quer
+- **[03:06](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=186s)** saber? Isso pode ser memória. Pode ser o
+- **[03:08](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=188s)** que é isso. Certo, aqui estão nossos
+- **[03:10](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=190s)** cinco.
+- **[03:11](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=191s)** Pode ser a bobina de memória com 270, a
+- **[03:14](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=194s)** DRAM.
+- **[03:15](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=195s)** Medindo todo o resto, não estou medindo
+- **[03:17](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=197s)** as bobinas da CPU porque a CPU não está
+- **[03:19](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=199s)** ligada.
+- **[03:21](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=201s)** Não estamos obtendo nada. Esta é a
+- **[03:23](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=203s)** bobina de carga da bateria. Não obtendo
+- **[03:26](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=206s)** nada ali.
+- **[03:28](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=208s)** Não consigo encontrar os 3,3 V.
+- **[03:34](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=214s)** Provavelmente deveria ter medido os
+- **[03:36](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=216s)** capacitores ao redor do chip EC, mas não
+- **[03:38](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=218s)** pensei em fazer isso no momento.
+- **[03:40](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=220s)** Como estou usando o carregador do laptop
+- **[03:42](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=222s)** e não uma fonte de bancada, não consigo
+- **[03:44](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=224s)** ver exatamente quanta corrente ele está
+- **[03:47](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=227s)** consumindo, mas tenho um daqueles
+- **[03:48](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=228s)** medidores de tomada e estava consumindo
+- **[03:50](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=230s)** uns 5 W, então essencialmente nada. Como
+- **[03:53](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=233s)** a bateria não está conectada, isso deve
+- **[03:55](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=235s)** ser normal.
+- **[03:57](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=237s)** Isso significa que não temos um
+- **[03:58](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=238s)** curto-circuito direto em nada.
+- **[04:00](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=240s)** Pelo menos que eu possa notar.
+- **[04:02](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=242s)** Vou em frente e tocar nestes chips, ver
+- **[04:04](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=244s)** se estão quentes, o que não estavam.
+- **[04:06](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=246s)** Vou tentar conectar a bateria para ver
+- **[04:08](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=248s)** se obtemos uma corrente ou voltagem de
+- **[04:11](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=251s)** carga.
+- **[04:13](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=253s)** E não parece ser o caso. Então, a
+- **[04:16](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=256s)** bateria pode estar bloqueada ou algo
+- **[04:18](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=258s)** assim. Não tenho certeza.
+- **[04:21](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=261s)** Pegar a câmera térmica.
+- **[04:23](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=263s)** E podemos ver que há algo aquecendo aqui
+- **[04:26](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=266s)** onde estavam nossos 5 V. Não é tão ruim
+- **[04:29](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=269s)** .
+- **[04:30](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=270s)** Está tipo 30 graus, então não é nada
+- **[04:32](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=272s)** para se preocupar.
+- **[04:33](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=273s)** Muitos reflexos. Parece que nosso chip
+- **[04:36](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=276s)** EC estava ficando morno, o que me
+- **[04:39](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=279s)** assustou um pouco, mas acho que devemos
+- **[04:42](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=282s)** ficar bem. Não está quente nem nada.
+- **[04:45](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=285s)** Não deve estar em curto.
+- **[04:47](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=287s)** Então, sim, nada quente na placa-mãe, o
+- **[04:49](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=289s)** que é um bom sinal. Ainda pode haver
+- **[04:51](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=291s)** coisas do outro lado que estão aquecendo
+- **[04:53](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=293s)** por causa do dano por líquido.
+- **[04:56](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=296s)** Mas, sim, este chip EC me assustou aqui
+- **[04:58](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=298s)** . Mas acho que estamos bem.
+- **[05:01](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=301s)** Eu realmente não conserto laptops, então
+- **[05:03](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=303s)** não sei muito do que está acontecendo
+- **[05:05](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=305s)** aqui.
+- **[05:07](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=307s)** Então, este é como um guia geral de
+- **[05:09](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=309s)** depuração, diagnóstico, como quais são
+- **[05:11](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=311s)** meus passos para isso.
+- **[05:14](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=314s)** Tipo, fazer medições de resistência
+- **[05:16](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=316s)** primeiro. Nada está obviamente em curto
+- **[05:18](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=318s)** . Vá em frente e ligue. Olhe através de
+- **[05:20](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=320s)** uma câmera térmica.
+- **[05:21](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=321s)** E então, o próximo passo seria tentar
+- **[05:24](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=324s)** ligar e ver o que acontece. Até agora,
+- **[05:27](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=327s)** tudo parece bem. Quer dizer, eu não
+- **[05:29](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=329s)** consegui encontrar os 3.3, mas presumi
+- **[05:31](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=331s)** que estivessem na parte de trás da placa
+- **[05:33](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=333s)** ou algo assim.
+- **[05:34](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=334s)** Tudo bem. Vou ligar isso aqui e ver se
+- **[05:36](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=336s)** temos alguma reação, o que acontece
+- **[05:38](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=338s)** imediatamente. Luz de fundo do teclado.
+- **[05:41](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=341s)** Vou desligar logo porque não estamos com
+- **[05:43](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=343s)** o dissipador de calor. Não vou
+- **[05:44](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=344s)** substituir a pasta térmica nem os
+- **[05:47](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=347s)** thermal pads agora, porque não vou fazer
+- **[05:49](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=349s)** testes de estresse e nem sei se vai
+- **[05:51](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=351s)** ligar.
+- **[05:53](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=353s)** Então, apenas colocar a pasta térmica
+- **[05:54](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=354s)** antiga de volta deve servir. E temos
+- **[05:56](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=356s)** imagem. Não acredito. Vou tentar entrar
+- **[05:59](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=359s)** no Windows. Coloquei os SSDs de volta.
+- **[06:02](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=362s)** E não estamos detectando eles. ou não
+- **[06:04](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=364s)** estamos detectando o dispositivo de boot
+- **[06:05](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=365s)** .
+- **[06:07](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=367s)** Então, pode haver algo errado com isso,
+- **[06:09](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=369s)** afinal. Não tenho certeza.
+- **[06:12](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=372s)** Vou ter que tirar a placa e ver como
+- **[06:14](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=374s)** está o dano por líquido.
+- **[06:18](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=378s)** Claro, lá vamos nós. Ok.
+- **[06:22](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=382s)** Então, parece algum refrigerante marrom
+- **[06:24](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=384s)** , como Coca ou Pepsi, Mr. Pibb, tanto
+- **[06:27](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=387s)** faz.
+- **[06:29](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=389s)** Hum, é, então parece que temos um pouco
+- **[06:31](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=391s)** de corrosão ao redor deste chip. Não
+- **[06:34](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=394s)** gravei tudo.
+- **[06:36](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=396s)** Houve bastante derramamento, mas não foi
+- **[06:39](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=399s)** um derramamento grande. Foi tipo em
+- **[06:41](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=401s)** várias áreas, como se tivesse passado
+- **[06:43](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=403s)** pelo teclado.
+- **[06:45](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=405s)** Mas eu verifiquei tudo. Nada estava em
+- **[06:48](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=408s)** curto ou queimado. Então, para
+- **[06:51](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=411s)** derramamentos orgânicos como bebidas,
+- **[06:53](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=413s)** você deve usar água e sabão. O álcool
+- **[06:56](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=416s)** não faz nada.
+- **[06:58](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=418s)** Isso aqui é apenas mostrando depois da
+- **[07:00](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=420s)** limpeza. Capacitores entram em curto, e
+- **[07:02](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=422s)** resistores queimam ou apresentam leitura
+- **[07:05](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=425s)** alta. O mesmo com indutores. Indutores
+- **[07:07](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=427s)** queimam. Para resistores, se o valor
+- **[07:11](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=431s)** fizer sentido, como 100, 1K, 10K, 2K,
+- **[07:14](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=434s)** algo assim, então provavelmente está bom
+- **[07:18](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=438s)** .
+- **[07:19](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=439s)** Se estiver lendo como linha
+- **[07:21](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=441s)** completamente aberta ou em megaohms.
+- **[07:24](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=444s)** Se for megaohms, ainda pode estar bom.
+- **[07:27](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=447s)** Mas é aí que você precisa conhecer o
+- **[07:29](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=449s)** circuito e ter um boardview,
+- **[07:31](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=451s)** potencialmente.
+- **[07:32](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=452s)** Porém, nem sempre você terá um boardview
+- **[07:34](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=454s)** exato.
+- **[07:35](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=455s)** Então, espero que você consiga encontrar
+- **[07:38](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=458s)** algo parecido e então achar o circuito
+- **[07:40](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=460s)** naquele boardview.
+- **[07:42](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=462s)** Como quando você está consertando placas
+- **[07:45](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=465s)** de vídeo, você pode ter uma ASUS 3090 ou
+- **[07:48](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=468s)** algo assim.
+- **[07:49](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=469s)** E não há boardview, mas você tem uma
+- **[07:52](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=472s)** Gigabyte 3090. Então, se você conseguir
+- **[07:55](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=475s)** encontrar esse mesmo circuito na
+- **[07:57](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=477s)** Gigabyte 3090, você deve conseguir
+- **[07:59](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=479s)** encontrar todos os valores necessários
+- **[08:01](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=481s)** para os resistores, capacitores, chips
+- **[08:03](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=483s)** ou indutores, o que for.
+- **[08:05](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=485s)** Então, remontei isso aqui e redefinimos
+- **[08:08](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=488s)** a BIOS porque desconectamos a bateria da
+- **[08:10](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=490s)** BIOS.
+- **[08:11](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=491s)** Ele vai reiniciar algumas vezes e já
+- **[08:15](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=495s)** temos imagem e o Windows carregando.
+- **[08:18](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=498s)** Então, não sei se foi apenas reconectar
+- **[08:21](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=501s)** os SSDs que resolveu, ou a limpeza do
+- **[08:23](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=503s)** dano por líquido, ou o quê. Só estou
+- **[08:25](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=505s)** feliz que ele ligou e está funcionando.
+- **[08:27](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=507s)** Vou desconectar o carregador para ver se
+- **[08:30](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=510s)** está segurando a carga, e está. Portanto
+- **[08:32](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=512s)** , a bateria e o circuito de carga estão
+- **[08:33](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=513s)** funcionando corretamente. É isso para
+- **[08:35](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=515s)** este aqui. Me digam se vocês aprenderam
+- **[08:37](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=517s)** alguma coisa. Não sou muito fã de
+- **[08:38](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=518s)** reparos em laptops porque as coisas
+- **[08:40](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=520s)** tendem a entrar em curto e simplesmente
+- **[08:42](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=522s)** matar a CPU ou GPU, e não há nada que
+- **[08:44](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=524s)** você possa fazer a respeito. Então,
+- **[08:46](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=526s)** provavelmente é o primeiro e último
+- **[08:48](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=528s)** reparo de laptop no canal, mas nunca se
+- **[08:50](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=530s)** sabe.
+- **[08:51](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=531s)** Vejo vocês no próximo vídeo. Obrigado
+- **[08:53](https://www.youtube.com/watch?v=NMPQw37w1Rw&t=533s)** por assistir.

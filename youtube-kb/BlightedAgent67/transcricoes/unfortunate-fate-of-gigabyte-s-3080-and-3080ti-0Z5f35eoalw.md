@@ -1,0 +1,126 @@
+# Unfortunate Fate of Gigabyte's 3080 and 3080ti
+
+- **Canal:** BlightedAgent67
+- **URL:** https://www.youtube.com/watch?v=0Z5f35eoalw
+
+---
+
+- **[00:00](https://www.youtube.com/watch?v=0Z5f35eoalw&t=0s)** Today, I'm repairing a Gigabyte 3080 Ti.
+- **[00:04](https://www.youtube.com/watch?v=0Z5f35eoalw&t=4s)** The Gigabyte 3080 and 3080 Tis have a
+- **[00:07](https://www.youtube.com/watch?v=0Z5f35eoalw&t=7s)** known issue with them. It's a factory
+- **[00:10](https://www.youtube.com/watch?v=0Z5f35eoalw&t=10s)** defect. There's an extra capacitor on
+- **[00:12](https://www.youtube.com/watch?v=0Z5f35eoalw&t=12s)** the back of the board in the feedback
+- **[00:15](https://www.youtube.com/watch?v=0Z5f35eoalw&t=15s)** circuit for the third VRM from the top.
+- **[00:18](https://www.youtube.com/watch?v=0Z5f35eoalw&t=18s)** And it puts too much stress on that one
+- **[00:20](https://www.youtube.com/watch?v=0Z5f35eoalw&t=20s)** MOSFET, shortening the life of this GPU.
+- **[00:24](https://www.youtube.com/watch?v=0Z5f35eoalw&t=24s)** Taking some measurements here,
+- **[00:26](https://www.youtube.com/watch?v=0Z5f35eoalw&t=26s)** I can see that this fuse is reading 10
+- **[00:28](https://www.youtube.com/watch?v=0Z5f35eoalw&t=28s)** kiloohms, so it's blown.
+- **[00:32](https://www.youtube.com/watch?v=0Z5f35eoalw&t=32s)** The other fuse is good.
+- **[00:35](https://www.youtube.com/watch?v=0Z5f35eoalw&t=35s)** And then taking the measurements of the
+- **[00:36](https://www.youtube.com/watch?v=0Z5f35eoalw&t=36s)** rest of the board here,
+- **[00:39](https://www.youtube.com/watch?v=0Z5f35eoalw&t=39s)** before the fuse,
+- **[00:41](https://www.youtube.com/watch?v=0Z5f35eoalw&t=41s)** and after the fuse, it's climbing, it's
+- **[00:44](https://www.youtube.com/watch?v=0Z5f35eoalw&t=44s)** healthy reading on the 12-V line, so
+- **[00:46](https://www.youtube.com/watch?v=0Z5f35eoalw&t=46s)** nothing's shorted.
+- **[00:50](https://www.youtube.com/watch?v=0Z5f35eoalw&t=50s)** Healthy reading on 12,
+- **[00:53](https://www.youtube.com/watch?v=0Z5f35eoalw&t=53s)** 5-V kiloohms,
+- **[00:56](https://www.youtube.com/watch?v=0Z5f35eoalw&t=56s)** 1.8-V kiloohms,
+- **[00:59](https://www.youtube.com/watch?v=0Z5f35eoalw&t=59s)** 12-V from the slot kiloohms, looking
+- **[01:01](https://www.youtube.com/watch?v=0Z5f35eoalw&t=61s)** good.
+- **[01:03](https://www.youtube.com/watch?v=0Z5f35eoalw&t=63s)** 3.3,
+- **[01:05](https://www.youtube.com/watch?v=0Z5f35eoalw&t=65s)** also good.
+- **[01:07](https://www.youtube.com/watch?v=0Z5f35eoalw&t=67s)** Memory,
+- **[01:10](https://www.youtube.com/watch?v=0Z5f35eoalw&t=70s)** good.
+- **[01:11](https://www.youtube.com/watch?v=0Z5f35eoalw&t=71s)** And PEX,
+- **[01:12](https://www.youtube.com/watch?v=0Z5f35eoalw&t=72s)** that's good.
+- **[01:13](https://www.youtube.com/watch?v=0Z5f35eoalw&t=73s)** Looking for like 5 to 10 ohms on PEX.
+- **[01:17](https://www.youtube.com/watch?v=0Z5f35eoalw&t=77s)** Since nothing's shorted, I'm going to go
+- **[01:18](https://www.youtube.com/watch?v=0Z5f35eoalw&t=78s)** ahead power the card and look under a
+- **[01:20](https://www.youtube.com/watch?v=0Z5f35eoalw&t=80s)** thermal camera.
+- **[01:22](https://www.youtube.com/watch?v=0Z5f35eoalw&t=82s)** There you can see
+- **[01:24](https://www.youtube.com/watch?v=0Z5f35eoalw&t=84s)** third VRM, third MOSFET lighting up.
+- **[01:28](https://www.youtube.com/watch?v=0Z5f35eoalw&t=88s)** So, that one's faulty, I'm going to have
+- **[01:29](https://www.youtube.com/watch?v=0Z5f35eoalw&t=89s)** to get that replaced.
+- **[01:31](https://www.youtube.com/watch?v=0Z5f35eoalw&t=91s)** Usually these MOSFETs fail short, short
+- **[01:33](https://www.youtube.com/watch?v=0Z5f35eoalw&t=93s)** 12-V, this one didn't for whatever
+- **[01:36](https://www.youtube.com/watch?v=0Z5f35eoalw&t=96s)** reason, but we still got to replace it.
+- **[01:38](https://www.youtube.com/watch?v=0Z5f35eoalw&t=98s)** I'm going to go ahead and replace the
+- **[01:39](https://www.youtube.com/watch?v=0Z5f35eoalw&t=99s)** fuse here first while I'm waiting for
+- **[01:41](https://www.youtube.com/watch?v=0Z5f35eoalw&t=101s)** the board to heat up.
+- **[01:44](https://www.youtube.com/watch?v=0Z5f35eoalw&t=104s)** I'm using cut-up pieces of soda can to
+- **[01:46](https://www.youtube.com/watch?v=0Z5f35eoalw&t=106s)** protect the electrolytic capacitors.
+- **[01:48](https://www.youtube.com/watch?v=0Z5f35eoalw&t=108s)** If you don't have any sort of heat
+- **[01:50](https://www.youtube.com/watch?v=0Z5f35eoalw&t=110s)** shielding while you're using the hot
+- **[01:51](https://www.youtube.com/watch?v=0Z5f35eoalw&t=111s)** air,
+- **[01:52](https://www.youtube.com/watch?v=0Z5f35eoalw&t=112s)** they can explode or bulge or short out
+- **[01:55](https://www.youtube.com/watch?v=0Z5f35eoalw&t=115s)** on you, so you got to make sure to do
+- **[01:56](https://www.youtube.com/watch?v=0Z5f35eoalw&t=116s)** that.
+- **[01:58](https://www.youtube.com/watch?v=0Z5f35eoalw&t=118s)** You can see there's a hole in the chip
+- **[02:00](https://www.youtube.com/watch?v=0Z5f35eoalw&t=120s)** along with solder that squeezed out from
+- **[02:02](https://www.youtube.com/watch?v=0Z5f35eoalw&t=122s)** underneath.
+- **[02:04](https://www.youtube.com/watch?v=0Z5f35eoalw&t=124s)** So, I got to use a grinding pen now to
+- **[02:06](https://www.youtube.com/watch?v=0Z5f35eoalw&t=126s)** grind off that whole corner so we can
+- **[02:08](https://www.youtube.com/watch?v=0Z5f35eoalw&t=128s)** desolder this chip.
+- **[02:11](https://www.youtube.com/watch?v=0Z5f35eoalw&t=131s)** Here it is after a little bit of
+- **[02:12](https://www.youtube.com/watch?v=0Z5f35eoalw&t=132s)** grinding.
+- **[02:14](https://www.youtube.com/watch?v=0Z5f35eoalw&t=134s)** I went ahead and did a little more after
+- **[02:16](https://www.youtube.com/watch?v=0Z5f35eoalw&t=136s)** this just to be sure it was detached
+- **[02:18](https://www.youtube.com/watch?v=0Z5f35eoalw&t=138s)** from the rest of the MOSFET.
+- **[02:20](https://www.youtube.com/watch?v=0Z5f35eoalw&t=140s)** Once the board is up to temperature, I
+- **[02:22](https://www.youtube.com/watch?v=0Z5f35eoalw&t=142s)** use the hot air to remove what was left
+- **[02:24](https://www.youtube.com/watch?v=0Z5f35eoalw&t=144s)** of the MOSFET.
+- **[02:25](https://www.youtube.com/watch?v=0Z5f35eoalw&t=145s)** Looks like I still need to do more
+- **[02:27](https://www.youtube.com/watch?v=0Z5f35eoalw&t=147s)** grinding. Part of the MOSFET still left
+- **[02:29](https://www.youtube.com/watch?v=0Z5f35eoalw&t=149s)** on the pad. I want to make sure that the
+- **[02:31](https://www.youtube.com/watch?v=0Z5f35eoalw&t=151s)** pads are flat so that the chip sits
+- **[02:33](https://www.youtube.com/watch?v=0Z5f35eoalw&t=153s)** flush to the board and all the legs are
+- **[02:35](https://www.youtube.com/watch?v=0Z5f35eoalw&t=155s)** soldered.
+- **[02:37](https://www.youtube.com/watch?v=0Z5f35eoalw&t=157s)** Here's what's left of our little MOSFET
+- **[02:39](https://www.youtube.com/watch?v=0Z5f35eoalw&t=159s)** here thanks to Gigabyte.
+- **[02:43](https://www.youtube.com/watch?v=0Z5f35eoalw&t=163s)** Now that the board's ready, I add a
+- **[02:44](https://www.youtube.com/watch?v=0Z5f35eoalw&t=164s)** little flux and some solder to make it
+- **[02:47](https://www.youtube.com/watch?v=0Z5f35eoalw&t=167s)** easier to solder on the new MOSFET.
+- **[02:49](https://www.youtube.com/watch?v=0Z5f35eoalw&t=169s)** Because I use leaded solder, I can use
+- **[02:51](https://www.youtube.com/watch?v=0Z5f35eoalw&t=171s)** lower temperatures and get this MOSFET
+- **[02:53](https://www.youtube.com/watch?v=0Z5f35eoalw&t=173s)** on there easier.
+- **[02:55](https://www.youtube.com/watch?v=0Z5f35eoalw&t=175s)** Now that I replaced the MOSFET, I'm
+- **[02:57](https://www.youtube.com/watch?v=0Z5f35eoalw&t=177s)** going to go ahead and take measurements
+- **[02:58](https://www.youtube.com/watch?v=0Z5f35eoalw&t=178s)** again.
+- **[03:00](https://www.youtube.com/watch?v=0Z5f35eoalw&t=180s)** Really checking 12 V and 5 V and make
+- **[03:02](https://www.youtube.com/watch?v=0Z5f35eoalw&t=182s)** sure there's no shorts.
+- **[03:06](https://www.youtube.com/watch?v=0Z5f35eoalw&t=186s)** Resistance has checked out, so I went
+- **[03:07](https://www.youtube.com/watch?v=0Z5f35eoalw&t=187s)** ahead and powered the board here. Want
+- **[03:09](https://www.youtube.com/watch?v=0Z5f35eoalw&t=189s)** to look under a thermal camera to make
+- **[03:11](https://www.youtube.com/watch?v=0Z5f35eoalw&t=191s)** sure it's not doing the same thing.
+- **[03:13](https://www.youtube.com/watch?v=0Z5f35eoalw&t=193s)** As you can see, that MOSFET is getting a
+- **[03:16](https://www.youtube.com/watch?v=0Z5f35eoalw&t=196s)** little brighter than the ones next to
+- **[03:18](https://www.youtube.com/watch?v=0Z5f35eoalw&t=198s)** it. And that's because that capacitor is
+- **[03:21](https://www.youtube.com/watch?v=0Z5f35eoalw&t=201s)** still there on the back of the board.
+- **[03:23](https://www.youtube.com/watch?v=0Z5f35eoalw&t=203s)** So, this is the capacitor here.
+- **[03:25](https://www.youtube.com/watch?v=0Z5f35eoalw&t=205s)** Say hello to my little friend.
+- **[03:28](https://www.youtube.com/watch?v=0Z5f35eoalw&t=208s)** Now the NVVDD MOSFETs should be heating
+- **[03:30](https://www.youtube.com/watch?v=0Z5f35eoalw&t=210s)** up equally.
+- **[03:32](https://www.youtube.com/watch?v=0Z5f35eoalw&t=212s)** And I'm going to go ahead and check with
+- **[03:33](https://www.youtube.com/watch?v=0Z5f35eoalw&t=213s)** an oscilloscope
+- **[03:35](https://www.youtube.com/watch?v=0Z5f35eoalw&t=215s)** at the output of the MOSFETs making sure
+- **[03:37](https://www.youtube.com/watch?v=0Z5f35eoalw&t=217s)** all the waveforms are the same, and they
+- **[03:39](https://www.youtube.com/watch?v=0Z5f35eoalw&t=219s)** are.
+- **[03:41](https://www.youtube.com/watch?v=0Z5f35eoalw&t=221s)** I tested off camera to make sure it
+- **[03:42](https://www.youtube.com/watch?v=0Z5f35eoalw&t=222s)** posted, and which it did. So, now I'm
+- **[03:45](https://www.youtube.com/watch?v=0Z5f35eoalw&t=225s)** cleaning it up and getting some new
+- **[03:47](https://www.youtube.com/watch?v=0Z5f35eoalw&t=227s)** thermal pads and thermal paste on.
+- **[03:49](https://www.youtube.com/watch?v=0Z5f35eoalw&t=229s)** And it should be ready to go.
+- **[03:51](https://www.youtube.com/watch?v=0Z5f35eoalw&t=231s)** Not all Gigabyte 3080, 3080 TIs have
+- **[03:54](https://www.youtube.com/watch?v=0Z5f35eoalw&t=234s)** this problem.
+- **[03:55](https://www.youtube.com/watch?v=0Z5f35eoalw&t=235s)** Just the earlier ones. I believe they
+- **[03:57](https://www.youtube.com/watch?v=0Z5f35eoalw&t=237s)** did fix this with the later revisions.
+- **[04:00](https://www.youtube.com/watch?v=0Z5f35eoalw&t=240s)** You can go watch forder fixes video on
+- **[04:03](https://www.youtube.com/watch?v=0Z5f35eoalw&t=243s)** this. I'll link in the description.
+- **[04:05](https://www.youtube.com/watch?v=0Z5f35eoalw&t=245s)** Unfortunately, my testing footage didn't
+- **[04:07](https://www.youtube.com/watch?v=0Z5f35eoalw&t=247s)** get all recorded, but here's the end of
+- **[04:09](https://www.youtube.com/watch?v=0Z5f35eoalw&t=249s)** a Black Myth Wukong run.
+- **[04:11](https://www.youtube.com/watch?v=0Z5f35eoalw&t=251s)** You can see all the temperatures here
+- **[04:12](https://www.youtube.com/watch?v=0Z5f35eoalw&t=252s)** and everything looks good.
+- **[04:14](https://www.youtube.com/watch?v=0Z5f35eoalw&t=254s)** Thanks for watching and I'll see you in
+- **[04:16](https://www.youtube.com/watch?v=0Z5f35eoalw&t=256s)** the next one.
