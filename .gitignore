@@ -17,3 +17,7 @@ fp-info-cache
 # Cache / logs locais
 *.log
 *.tmp
+
+# Ambiente virtual Python (ex: youtube-kb)
+.venv/
+__pycache__/

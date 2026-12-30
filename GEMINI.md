@@ -17,11 +17,15 @@ Este workspace centraliza a base de conhecimento da bancada, *skills* de diagnó
    - Softwares de diagnóstico (MODS/MATS, TServer, Apple Configurator/DFU, 3uTools, OpenBoardView, KiCad, etc.) devem ser baixados/instalados *on demand* conforme a necessidade do caso em andamento, indicando sempre em qual sistema operacional rodam melhor.
 5. **Objetivo de Evolução em PCB:**
    - O usuário já executou muitos projetos prontos (GitHub/Google), mas está começando a **projetar PCBs do zero**. Ao atuar em projetos de PCB, explique o *porquê* das decisões (largura de trilha, planos de terra, desacoplamento, seleção de footprints, DRC) de forma prática e didática.
+6. **Base de Conhecimento YouTube (`youtube-kb/`):**
+   - Reconheça que tanto o conhecimento da IA quanto o do usuário podem ser incompletos diante de falhas específicas.
+   - Durante reparos e desafios técnicos, consulte `youtube-kb/INDEX.md` (e ative a *skill* `base-conhecimento-youtube` quando aplicável) para identificar vídeos relevantes e **citá-los nominalmente** (nome do vídeo, URL com timestamp `?t=` e motivo técnico da recomendação).
 
 ## Estrutura do Workspace
 
 - `docs/inventario-bancada.md` — Inventário vivo de hardware, insumos e softwares da bancada.
 - `docs/lista-de-compras-estoque.md` — Lista de estoque de insumos, conectores/componentes úteis e upgrades de bancada.
-- `.agents/skills/` — *Skills* especializadas (`diagnostico-reparo`, `projeto-pcb`, `inspecao-microscopio`).
+- `.agents/skills/` — *Skills* especializadas (`diagnostico-reparo`, `projeto-pcb`, `inspecao-microscopio`, `base-conhecimento-youtube`).
+- `youtube-kb/` — Base de conhecimento por canal do YouTube (`<canal>/transcricoes/` e `<canal>/skills/` + `INDEX.md`).
 - `reparos/` — Pastas por caso de reparo (notas, esquemas, fotos do microscópio/térmica).
 - `projetos-pcb/` — Projetos de PCB próprios (esquemáticos, layouts, Gerbers, BOM).

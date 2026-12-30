@@ -14,6 +14,7 @@ Use esta *skill* sempre que o usuário trouxer um equipamento com defeito para d
 
 1. Crie ou use uma subpasta em `reparos/<marca-modelo-defeito>/` para salvar notas, esquemas/boardviews gratuitos baixados sob demanda e fotos do microscópio/térmica.
 2. Consulte `docs/inventario-bancada.md` para garantir que **nenhum passo** dependa de ferramentas pendentes (como osciloscópio, pré-aquecedor ou gravador de BIOS) sem antes avisar o usuário.
+3. Consulte `youtube-kb/INDEX.md`: se algum canal/vídeo tiver uma técnica ou padrão de falha aplicável ao caso, **cite nominalmente** o vídeo, o timestamp exato (`?t=`) e o motivo pelo qual aquela referência ajuda no reparo.
 
 ## 2. Sequência Padrão de Diagnóstico (Sem Energizar Primeiro!)
 
